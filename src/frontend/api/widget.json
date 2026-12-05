@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T05:08:41.764601+00:00",
+  "updated": "2026-12-05T15:03:52.895370+00:00",
   "top_stories": [
     {
       "article_id": "590eea54b4e62ba4d69fa4bd01caa2d0",
@@ -14,10 +14,10 @@
       "consensus_multi_dimensional_score": {
         "relevance_score": 0.92,
         "quality_score": 0.88,
-        "novelty_score": 0.81,
+        "novelty_score": 0.8,
         "impact_score": 0.9,
-        "overall_score": 0.8785000000000001,
-        "confidence_mean": 0.95
+        "overall_score": 0.876,
+        "confidence_mean": 0.93
       },
       "combined_deep_intelligence": {
         "analysis": {
@@ -48,7 +48,7 @@
         "confidence": 0.5,
         "recommendation": "CONDITIONAL",
         "agents_count": 1,
-        "consensus_timestamp": "2026-12-05T05:08:41.674893+00:00"
+        "consensus_timestamp": "2026-12-05T15:03:52.838636+00:00"
       },
       "final_consensus": {
         "algorithm": "weighted_combination",
@@ -59,9 +59,133 @@
           "initial_consensus": 0.4,
           "deep_intelligence": 0.6
         },
-        "timestamp": "2026-12-05T05:08:41.674895+00:00"
+        "timestamp": "2026-12-05T15:03:52.838638+00:00"
       },
       "article_type": "headline"
+    },
+    {
+      "article_id": "48c1ff8ed0b0a894d452e9b7e794fc3d",
+      "title": "AWS Trainium4 delivers the full value of 4-bit AI, with almost nothing wasted",
+      "source": "amazon_science",
+      "url": "https://www.amazon.science/blog/aws-trainium4-delivers-the-full-value-of-4-bit-ai-with-almost-nothing-wasted",
+      "published_date": "2026-12-04T00:13:54+00:00",
+      "category": "Industry",
+      "description": "Trainium4's in-hardware computed-permutation trellis coding reaches 98% of the theoretical precision limit, so developers get cheaper, faster tokens without the quality loss that low-precision formats usually bring.",
+      "author": "",
+      "content": "Trainium4's in-hardware computed-permutation trellis coding reaches 98% of the theoretical precision limit, so developers get cheaper, faster tokens without the quality loss that low-precision formats usually bring.",
+      "consensus_multi_dimensional_score": {
+        "relevance_score": 0.9,
+        "quality_score": 0.88,
+        "novelty_score": 0.85,
+        "impact_score": 0.93,
+        "overall_score": 0.8885000000000001,
+        "confidence_mean": 0.88
+      },
+      "combined_deep_intelligence": {
+        "analysis": {
+          "fact_verification": {
+            "verified_claims": [],
+            "unverified_claims": [],
+            "fact_check_confidence": 0.5
+          },
+          "bias_detection": {
+            "bias_indicators": [],
+            "bias_detection_score": 0.5
+          },
+          "credibility_assessment": {
+            "credibility_factors": [],
+            "credibility_score": 0.5
+          },
+          "impact_analysis": {
+            "impact_areas": [],
+            "impact_potential": 0.5
+          },
+          "synthesis": {
+            "key_insights": [],
+            "risk_factors": [],
+            "enhancement_suggestions": []
+          }
+        },
+        "score": 0.84,
+        "confidence": 0.87,
+        "recommendation": "ACCEPT",
+        "agents_count": 1,
+        "consensus_timestamp": "2026-12-05T15:03:52.832673+00:00"
+      },
+      "final_consensus": {
+        "algorithm": "weighted_combination",
+        "weighted_score": 0.704,
+        "combined_confidence": 0.722,
+        "decision": "ACCEPT",
+        "weights": {
+          "initial_consensus": 0.4,
+          "deep_intelligence": 0.6
+        },
+        "timestamp": "2026-12-05T15:03:52.832675+00:00"
+      },
+      "article_type": "article"
+    },
+    {
+      "article_id": "dea1e9193b04d6330c2c924e466b0c28",
+      "title": "Don’t Panic: AI Is Still Too Lazy to Improve Itself (For Now)",
+      "source": "wired_ai",
+      "url": "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/",
+      "published_date": "2026-12-02T19:38:13+00:00",
+      "category": "Media",
+      "description": "A new benchmark exposes some surprising weaknesses in the abilities of today’s most advanced models",
+      "author": "Will Knight",
+      "content": "A new benchmark exposes some surprising weaknesses in the abilities of today’s most advanced models",
+      "consensus_multi_dimensional_score": {
+        "relevance_score": 0.92,
+        "quality_score": 0.88,
+        "novelty_score": 0.81,
+        "impact_score": 0.9,
+        "overall_score": 0.8785000000000001,
+        "confidence_mean": 0.93
+      },
+      "combined_deep_intelligence": {
+        "analysis": {
+          "fact_verification": {
+            "verified_claims": [],
+            "unverified_claims": [],
+            "fact_check_confidence": 0.7
+          },
+          "bias_detection": {
+            "bias_indicators": [],
+            "bias_detection_score": 0.3
+          },
+          "credibility_assessment": {
+            "credibility_factors": [],
+            "credibility_score": 0.7
+          },
+          "impact_analysis": {
+            "impact_areas": [],
+            "impact_potential": 0.5
+          },
+          "synthesis": {
+            "key_insights": [],
+            "risk_factors": [],
+            "enhancement_suggestions": []
+          }
+        },
+        "score": 0.5,
+        "confidence": 0.5,
+        "recommendation": "CONDITIONAL",
+        "agents_count": 1,
+        "consensus_timestamp": "2026-12-05T15:03:52.838830+00:00"
+      },
+      "final_consensus": {
+        "algorithm": "weighted_combination",
+        "weighted_score": 0.5,
+        "combined_confidence": 0.5,
+        "decision": "ACCEPT",
+        "weights": {
+          "initial_consensus": 0.4,
+          "deep_intelligence": 0.6
+        },
+        "timestamp": "2026-12-05T15:03:52.838832+00:00"
+      },
+      "article_type": "article"
     },
     {
       "article_id": "043dd0fa143c7901b9616718e3017386",
@@ -74,11 +198,11 @@
       "author": "",
       "content": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
       "consensus_multi_dimensional_score": {
-        "relevance_score": 0.9,
+        "relevance_score": 0.92,
         "quality_score": 0.85,
         "novelty_score": 0.8,
-        "impact_score": 0.93,
-        "overall_score": 0.8685000000000002,
+        "impact_score": 0.94,
+        "overall_score": 0.8765000000000001,
         "confidence_mean": 0.88
       },
       "combined_deep_intelligence": {
@@ -106,104 +230,42 @@
             "enhancement_suggestions": []
           }
         },
-        "score": 0.82,
-        "confidence": 0.86,
+        "score": 0.78,
+        "confidence": 0.85,
         "recommendation": "ACCEPT",
         "agents_count": 1,
-        "consensus_timestamp": "2026-12-05T05:08:41.596435+00:00"
+        "consensus_timestamp": "2026-12-05T15:03:52.830143+00:00"
       },
       "final_consensus": {
         "algorithm": "weighted_combination",
-        "weighted_score": 0.692,
-        "combined_confidence": 0.716,
+        "weighted_score": 0.6679999999999999,
+        "combined_confidence": 0.71,
         "decision": "ACCEPT",
         "weights": {
           "initial_consensus": 0.4,
           "deep_intelligence": 0.6
         },
-        "timestamp": "2026-12-05T05:08:41.596437+00:00"
+        "timestamp": "2026-12-05T15:03:52.830146+00:00"
       },
       "article_type": "article"
     },
     {
-      "article_id": "1ec9301569ca1e46bf1e94d95d511b41",
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "source": "openai_blog",
-      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "published_date": "2026-12-04T00:00:00+00:00",
-      "category": "Industry",
-      "description": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "article_id": "a4e0c605141f9408b1a9774c38d19f01",
+      "title": "IBM quantum computer solves problem classical computers can’t in just 15 minutes",
+      "source": "sciencedaily_ai",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261123231244.htm",
+      "published_date": "2026-11-24T04:46:12+00:00",
+      "category": "Open Source",
+      "description": "IBM and University of Chicago researchers have demonstrated that a quantum computer can complete an extraordinarily complex calculation in just 15 minutes, beyond the practical reach of leading classical computing methods. A novel error-detection technique also allows scientists to establish confidence in the accuracy of the results, overcoming a major hurdle in quantum computing.",
       "author": "",
-      "content": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "content": "IBM and University of Chicago researchers have demonstrated that a quantum computer can complete an extraordinarily complex calculation in just 15 minutes, beyond the practical reach of leading classical computing methods. A novel error-detection technique also allows scientists to establish confidence in the accuracy of the results, overcoming a major hurdle in quantum computing.",
       "consensus_multi_dimensional_score": {
         "relevance_score": 0.9,
         "quality_score": 0.85,
         "novelty_score": 0.8,
-        "impact_score": 0.92,
-        "overall_score": 0.8665000000000002,
-        "confidence_mean": 0.88
-      },
-      "combined_deep_intelligence": {
-        "analysis": {
-          "fact_verification": {
-            "verified_claims": [],
-            "unverified_claims": [],
-            "fact_check_confidence": 0.5
-          },
-          "bias_detection": {
-            "bias_indicators": [],
-            "bias_detection_score": 0.5
-          },
-          "credibility_assessment": {
-            "credibility_factors": [],
-            "credibility_score": 0.5
-          },
-          "impact_analysis": {
-            "impact_areas": [],
-            "impact_potential": 0.5
-          },
-          "synthesis": {
-            "key_insights": [],
-            "risk_factors": [],
-            "enhancement_suggestions": []
-          }
-        },
-        "score": 0.88,
-        "confidence": 0.9,
-        "recommendation": "ACCEPT",
-        "agents_count": 1,
-        "consensus_timestamp": "2026-12-05T05:08:41.596263+00:00"
-      },
-      "final_consensus": {
-        "algorithm": "weighted_combination",
-        "weighted_score": 0.728,
-        "combined_confidence": 0.74,
-        "decision": "ACCEPT",
-        "weights": {
-          "initial_consensus": 0.4,
-          "deep_intelligence": 0.6
-        },
-        "timestamp": "2026-12-05T05:08:41.596264+00:00"
-      },
-      "article_type": "article"
-    },
-    {
-      "article_id": "0292c70cea431e6e54d684d0e0b66847",
-      "title": "Has AI cracked encryption? - The Latest",
-      "source": "guardian_ai",
-      "url": "https://www.theguardian.com/news/video/2026/dec/03/has-ai-cracked-encryption-the-latest",
-      "published_date": "2026-12-03T18:33:23+00:00",
-      "category": "Media",
-      "description": "Tech companies and governments are warning that AI breakthroughs could pose a serious threat to the encryption systems that protect sensitive information such as passwords, bank accounts and national intelligence. OpenAI, Anthropic and Google are among a coalition of major tech companies urging organisations to upgrade to more advanced encryption as soon as possible. It comes after the US National Security Agency issued an alert about the danger recent discoveries made by AI companies could...",
-      "author": "Presented by Michael Safi with Aisha Down ; producer Angus Neale ; senior producer Leonore Schick ; executive producer Zoe Hitch",
-      "content": "Tech companies and governments are warning that AI breakthroughs could pose a serious threat to the encryption systems that protect sensitive information such as passwords, bank accounts and national intelligence. OpenAI, Anthropic and Google are among a coalition of major tech companies urging organisations to upgrade to more advanced encryption as soon as possible. It comes after the US National Security Agency issued an alert about the danger recent discoveries made by AI companies could...",
-      "consensus_multi_dimensional_score": {
-        "relevance_score": 0.92,
-        "quality_score": 0.84,
-        "novelty_score": 0.77,
-        "impact_score": 0.9,
-        "overall_score": 0.8585,
-        "confidence_mean": 0.88
+        "impact_score": 0.88,
+        "overall_score": 0.8585000000000002,
+        "confidence_mean": 0.92
       },
       "combined_deep_intelligence": {
         "analysis": {
@@ -234,7 +296,7 @@
         "confidence": 0.5,
         "recommendation": "CONDITIONAL",
         "agents_count": 1,
-        "consensus_timestamp": "2026-12-05T05:08:41.674666+00:00"
+        "consensus_timestamp": "2026-12-05T15:03:52.842801+00:00"
       },
       "final_consensus": {
         "algorithm": "weighted_combination",
@@ -245,73 +307,11 @@
           "initial_consensus": 0.4,
           "deep_intelligence": 0.6
         },
-        "timestamp": "2026-12-05T05:08:41.674667+00:00"
-      },
-      "article_type": "article"
-    },
-    {
-      "article_id": "53b769e04ba735524ad7b7eac8916835",
-      "title": "‘No longer a drill’: has AI cracked encryption? – The Latest",
-      "source": "guardian_ai",
-      "url": "https://www.theguardian.com/news/audio/2026/dec/03/no-longer-a-drill-has-ai-cracked-encryption-the-latest",
-      "published_date": "2026-12-03T17:48:00+00:00",
-      "category": "Media",
-      "description": "Tech companies and governments are warning that AI breakthroughs could pose a serious threat to the encryption systems that protect sensitive information such as passwords, bank accounts and national intelligence.OpenAI, Anthropic and Google are among a coalition of major tech companies urging organisations to upgrade to more advanced encryption as soon as possible.It comes after the US National Security Agency issued an alert about the danger recent discoveries made by AI companies could pose...",
-      "author": "Presented by Michael Safi with Aisha Down; producer Angus Neale; senior producer Leonore Schick; executive producer Zoe Hitch",
-      "content": "Tech companies and governments are warning that AI breakthroughs could pose a serious threat to the encryption systems that protect sensitive information such as passwords, bank accounts and national intelligence.OpenAI, Anthropic and Google are among a coalition of major tech companies urging organisations to upgrade to more advanced encryption as soon as possible.It comes after the US National Security Agency issued an alert about the danger recent discoveries made by AI companies could pose...",
-      "consensus_multi_dimensional_score": {
-        "relevance_score": 0.92,
-        "quality_score": 0.84,
-        "novelty_score": 0.77,
-        "impact_score": 0.9,
-        "overall_score": 0.8585,
-        "confidence_mean": 0.88
-      },
-      "combined_deep_intelligence": {
-        "analysis": {
-          "fact_verification": {
-            "verified_claims": [],
-            "unverified_claims": [],
-            "fact_check_confidence": 0.7
-          },
-          "bias_detection": {
-            "bias_indicators": [],
-            "bias_detection_score": 0.3
-          },
-          "credibility_assessment": {
-            "credibility_factors": [],
-            "credibility_score": 0.7
-          },
-          "impact_analysis": {
-            "impact_areas": [],
-            "impact_potential": 0.5
-          },
-          "synthesis": {
-            "key_insights": [],
-            "risk_factors": [],
-            "enhancement_suggestions": []
-          }
-        },
-        "score": 0.5,
-        "confidence": 0.5,
-        "recommendation": "CONDITIONAL",
-        "agents_count": 1,
-        "consensus_timestamp": "2026-12-05T05:08:41.674693+00:00"
-      },
-      "final_consensus": {
-        "algorithm": "weighted_combination",
-        "weighted_score": 0.5,
-        "combined_confidence": 0.5,
-        "decision": "ACCEPT",
-        "weights": {
-          "initial_consensus": 0.4,
-          "deep_intelligence": 0.6
-        },
-        "timestamp": "2026-12-05T05:08:41.674694+00:00"
+        "timestamp": "2026-12-05T15:03:52.842803+00:00"
       },
       "article_type": "article"
     }
   ],
-  "total_count": 25,
+  "total_count": 22,
   "pipeline_version": "3.0_with_deep_intelligence"
 }
