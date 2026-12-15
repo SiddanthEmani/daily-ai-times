@@ -1,22 +1,84 @@
 {
-  "updated": "2026-12-14T23:59:09.093898+00:00",
+  "updated": "2026-12-15T17:31:15.285550+00:00",
   "top_stories": [
     {
-      "article_id": "bc4ef983f59a806e22828e89d75fb9ee",
-      "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
-      "source": "the_decoder",
-      "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
-      "published_date": "2026-12-14T20:08:32+00:00",
-      "category": "Media",
-      "description": "OpenAI's new \"Skydive\" adds much faster computer use to the ChatGPT app for macOS. Instead of analyzing one screenshot at a time, the AI watches a live feed of the screen. The article OpenAI launches Skydive to let ChatGPT control computers via live video appeared first on The Decoder.",
-      "author": "Matthias Bastian",
-      "content": "OpenAI's new \"Skydive\" adds much faster computer use to the ChatGPT app for macOS. Instead of analyzing one screenshot at a time, the AI watches a live feed of the screen. The article OpenAI launches Skydive to let ChatGPT control computers via live video appeared first on The Decoder.",
+      "article_id": "2bca3a5ceebddc6383399220c9f17857",
+      "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+      "source": "techcrunch_ai",
+      "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+      "published_date": "2026-12-15T12:41:58+00:00",
+      "category": "Industry",
+      "description": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues",
+      "author": "Ivan Mehta",
+      "content": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues",
       "consensus_multi_dimensional_score": {
-        "relevance_score": 0.92,
-        "quality_score": 0.78,
-        "novelty_score": 0.8,
-        "impact_score": 0.85,
-        "overall_score": 0.8410000000000001,
+        "relevance_score": 0.9,
+        "quality_score": 0.8,
+        "novelty_score": 0.7,
+        "impact_score": 0.9,
+        "overall_score": 0.8250000000000001,
+        "confidence_mean": 0.85
+      },
+      "combined_deep_intelligence": {
+        "analysis": {
+          "fact_verification": {
+            "verified_claims": [],
+            "unverified_claims": [],
+            "fact_check_confidence": 0.5
+          },
+          "bias_detection": {
+            "bias_indicators": [],
+            "bias_detection_score": 0.5
+          },
+          "credibility_assessment": {
+            "credibility_factors": [],
+            "credibility_score": 0.5
+          },
+          "impact_analysis": {
+            "impact_areas": [],
+            "impact_potential": 0.5
+          },
+          "synthesis": {
+            "key_insights": [],
+            "risk_factors": [],
+            "enhancement_suggestions": []
+          }
+        },
+        "score": 0.78,
+        "confidence": 0.85,
+        "recommendation": "ACCEPT",
+        "agents_count": 1,
+        "consensus_timestamp": "2026-12-15T17:31:15.190337+00:00"
+      },
+      "final_consensus": {
+        "algorithm": "weighted_combination",
+        "weighted_score": 0.6679999999999999,
+        "combined_confidence": 0.71,
+        "decision": "ACCEPT",
+        "weights": {
+          "initial_consensus": 0.4,
+          "deep_intelligence": 0.6
+        },
+        "timestamp": "2026-12-15T17:31:15.190338+00:00"
+      },
+      "article_type": "headline"
+    },
+    {
+      "article_id": "48c1ff8ed0b0a894d452e9b7e794fc3d",
+      "title": "AWS Trainium4 delivers the full value of 4-bit AI, with almost nothing wasted",
+      "source": "amazon_science",
+      "url": "https://www.amazon.science/blog/aws-trainium4-delivers-the-full-value-of-4-bit-ai-with-almost-nothing-wasted",
+      "published_date": "2026-12-04T00:13:54+00:00",
+      "category": "Industry",
+      "description": "Trainium4's in-hardware computed-permutation trellis coding reaches 98% of the theoretical precision limit, so developers get cheaper, faster tokens without the quality loss that low-precision formats usually bring.",
+      "author": "",
+      "content": "Trainium4's in-hardware computed-permutation trellis coding reaches 98% of the theoretical precision limit, so developers get cheaper, faster tokens without the quality loss that low-precision formats usually bring.",
+      "consensus_multi_dimensional_score": {
+        "relevance_score": 0.9,
+        "quality_score": 0.88,
+        "novelty_score": 0.85,
+        "impact_score": 0.92,
+        "overall_score": 0.8865000000000001,
         "confidence_mean": 0.88
       },
       "combined_deep_intelligence": {
@@ -24,15 +86,15 @@
           "fact_verification": {
             "verified_claims": [],
             "unverified_claims": [],
-            "fact_check_confidence": 0.7
+            "fact_check_confidence": 0.5
           },
           "bias_detection": {
             "bias_indicators": [],
-            "bias_detection_score": 0.3
+            "bias_detection_score": 0.5
           },
           "credibility_assessment": {
             "credibility_factors": [],
-            "credibility_score": 0.7
+            "credibility_score": 0.5
           },
           "impact_analysis": {
             "impact_areas": [],
@@ -44,104 +106,42 @@
             "enhancement_suggestions": []
           }
         },
-        "score": 0.5,
-        "confidence": 0.5,
-        "recommendation": "CONDITIONAL",
+        "score": 0.81,
+        "confidence": 0.85,
+        "recommendation": "ACCEPT",
         "agents_count": 1,
-        "consensus_timestamp": "2026-12-14T23:59:08.958964+00:00"
+        "consensus_timestamp": "2026-12-15T17:31:15.191289+00:00"
       },
       "final_consensus": {
         "algorithm": "weighted_combination",
-        "weighted_score": 0.5,
-        "combined_confidence": 0.5,
+        "weighted_score": 0.6859999999999999,
+        "combined_confidence": 0.71,
         "decision": "ACCEPT",
         "weights": {
           "initial_consensus": 0.4,
           "deep_intelligence": 0.6
         },
-        "timestamp": "2026-12-14T23:59:08.958967+00:00"
-      },
-      "article_type": "headline"
-    },
-    {
-      "article_id": "cb3842f2b79419d70c9b0f2f710a368b",
-      "title": "AI reveals a hidden weakness in the deadliest form of brain cancer",
-      "source": "sciencedaily_robotics",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261202080923.htm",
-      "published_date": "2026-12-08T12:30:59+00:00",
-      "category": "Open Source",
-      "description": "Scientists have cracked some of the hidden rules that allow glioblastoma cells to change their identities and evade treatment. By manipulating key molecular switches, researchers were able to make these aggressive cancer cells less dangerous, revealing a promising new direction for brain cancer therapy.",
-      "author": "",
-      "content": "Scientists have cracked some of the hidden rules that allow glioblastoma cells to change their identities and evade treatment. By manipulating key molecular switches, researchers were able to make these aggressive cancer cells less dangerous, revealing a promising new direction for brain cancer therapy.",
-      "consensus_multi_dimensional_score": {
-        "relevance_score": 0.95,
-        "quality_score": 0.9,
-        "novelty_score": 0.87,
-        "impact_score": 0.93,
-        "overall_score": 0.9135000000000001,
-        "confidence_mean": 0.95
-      },
-      "combined_deep_intelligence": {
-        "analysis": {
-          "fact_verification": {
-            "verified_claims": [],
-            "unverified_claims": [],
-            "fact_check_confidence": 0.7
-          },
-          "bias_detection": {
-            "bias_indicators": [],
-            "bias_detection_score": 0.3
-          },
-          "credibility_assessment": {
-            "credibility_factors": [],
-            "credibility_score": 0.7
-          },
-          "impact_analysis": {
-            "impact_areas": [],
-            "impact_potential": 0.5
-          },
-          "synthesis": {
-            "key_insights": [],
-            "risk_factors": [],
-            "enhancement_suggestions": []
-          }
-        },
-        "score": 0.5,
-        "confidence": 0.5,
-        "recommendation": "CONDITIONAL",
-        "agents_count": 1,
-        "consensus_timestamp": "2026-12-14T23:59:08.964274+00:00"
-      },
-      "final_consensus": {
-        "algorithm": "weighted_combination",
-        "weighted_score": 0.5,
-        "combined_confidence": 0.5,
-        "decision": "ACCEPT",
-        "weights": {
-          "initial_consensus": 0.4,
-          "deep_intelligence": 0.6
-        },
-        "timestamp": "2026-12-14T23:59:08.964276+00:00"
+        "timestamp": "2026-12-15T17:31:15.191290+00:00"
       },
       "article_type": "article"
     },
     {
-      "article_id": "33fb12690a95a6b60dc37764d07ea7f1",
-      "title": "AI uncovers hidden Ozempic side effects in 400,000 Reddit posts",
-      "source": "sciencedaily_robotics",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261209015451.htm",
-      "published_date": "2026-12-10T01:15:44+00:00",
+      "article_id": "8ca70aa426bb2d194aba193ef792cc38",
+      "title": "Building a Multimodal RAG Chatbot with Qwen3 Embedding and FAISS",
+      "source": "pyimagesearch",
+      "url": "https://pyimagesearch.com/2026/12/07/building-a-multimodal-rag-chatbot-with-qwen3-embedding-and-faiss/",
+      "published_date": "2026-12-07T13:45:00+00:00",
       "category": "Open Source",
-      "description": "Scientists used AI to analyze more than 400,000 Reddit posts, uncovering potentially overlooked symptoms among users of popular weight-loss and diabetes drugs such as Ozempic, Wegovy, Mounjaro, and Zepbound. Patients reported menstrual irregularities, chills, hot flashes, and other symptoms that may be underrepresented in clinical trials and official safety documents. Fatigue was also surprisingly common, ranking as the second most frequently reported complaint.",
-      "author": "",
-      "content": "Scientists used AI to analyze more than 400,000 Reddit posts, uncovering potentially overlooked symptoms among users of popular weight-loss and diabetes drugs such as Ozempic, Wegovy, Mounjaro, and Zepbound. Patients reported menstrual irregularities, chills, hot flashes, and other symptoms that may be underrepresented in clinical trials and official safety documents. Fatigue was also surprisingly common, ranking as the second most frequently reported complaint.",
+      "description": "Table of Contents Building a Multimodal RAG Chatbot with Qwen3 Embedding and FAISS Qwen3 Embedding Model Details Embedding and Reranker Architecture and Model Sizes Synthetic Data Generation and Multi-Stage Training Performance on MTEB Benchmarks How to Build a RAG Chatbot… The post Building a Multimodal RAG Chatbot with Qwen3 Embedding and FAISS appeared first on PyImageSearch.",
+      "author": "Puneet Mangla",
+      "content": "Table of Contents Building a Multimodal RAG Chatbot with Qwen3 Embedding and FAISS Qwen3 Embedding Model Details Embedding and Reranker Architecture and Model Sizes Synthetic Data Generation and Multi-Stage Training Performance on MTEB Benchmarks How to Build a RAG Chatbot… The post Building a Multimodal RAG Chatbot with Qwen3 Embedding and FAISS appeared first on PyImageSearch.",
       "consensus_multi_dimensional_score": {
         "relevance_score": 0.92,
-        "quality_score": 0.88,
-        "novelty_score": 0.85,
+        "quality_score": 0.85,
+        "novelty_score": 0.88,
         "impact_score": 0.9,
         "overall_score": 0.8885000000000001,
-        "confidence_mean": 0.94
+        "confidence_mean": 0.93
       },
       "combined_deep_intelligence": {
         "analysis": {
@@ -172,7 +172,7 @@
         "confidence": 0.5,
         "recommendation": "CONDITIONAL",
         "agents_count": 1,
-        "consensus_timestamp": "2026-12-14T23:59:08.964234+00:00"
+        "consensus_timestamp": "2026-12-15T17:31:15.196803+00:00"
       },
       "final_consensus": {
         "algorithm": "weighted_combination",
@@ -183,89 +183,89 @@
           "initial_consensus": 0.4,
           "deep_intelligence": 0.6
         },
-        "timestamp": "2026-12-14T23:59:08.964236+00:00"
+        "timestamp": "2026-12-15T17:31:15.196805+00:00"
       },
       "article_type": "article"
     },
     {
-      "article_id": "77140fd880c61972d9ab13fd5d30c2c1",
-      "title": "Elastic Security’s agentic AI for air-gapped SOCs with NVIDIA Nemotron",
-      "source": "elastic_blog",
-      "url": "https://www.elastic.co/blog/elastic-security-alertzero-nvidia-nemotron-3-ultra",
-      "published_date": "2026-12-01T00:00:00+00:00",
-      "category": "Open Source",
-      "description": "Elastic validated a reference architecture that runs AlertZero, Elastic Security’s agentic layer, on-premises, keeping security data and model inference in-house while analysts approve key actions.",
-      "author": "Rachael Wade,James Spiteri,Sumana Mannem",
-      "content": "Elastic validated a reference architecture that runs AlertZero, Elastic Security’s agentic layer, on-premises, keeping security data and model inference in-house while analysts approve key actions.",
-      "consensus_multi_dimensional_score": {
-        "relevance_score": 0.92,
-        "quality_score": 0.88,
-        "novelty_score": 0.81,
-        "impact_score": 0.85,
-        "overall_score": 0.8685,
-        "confidence_mean": 0.9
-      },
-      "combined_deep_intelligence": {
-        "analysis": {
-          "fact_verification": {
-            "verified_claims": [],
-            "unverified_claims": [],
-            "fact_check_confidence": 0.7
-          },
-          "bias_detection": {
-            "bias_indicators": [],
-            "bias_detection_score": 0.3
-          },
-          "credibility_assessment": {
-            "credibility_factors": [],
-            "credibility_score": 0.7
-          },
-          "impact_analysis": {
-            "impact_areas": [],
-            "impact_potential": 0.5
-          },
-          "synthesis": {
-            "key_insights": [],
-            "risk_factors": [],
-            "enhancement_suggestions": []
-          }
-        },
-        "score": 0.5,
-        "confidence": 0.5,
-        "recommendation": "CONDITIONAL",
-        "agents_count": 1,
-        "consensus_timestamp": "2026-12-14T23:59:08.962913+00:00"
-      },
-      "final_consensus": {
-        "algorithm": "weighted_combination",
-        "weighted_score": 0.5,
-        "combined_confidence": 0.5,
-        "decision": "ACCEPT",
-        "weights": {
-          "initial_consensus": 0.4,
-          "deep_intelligence": 0.6
-        },
-        "timestamp": "2026-12-14T23:59:08.962915+00:00"
-      },
-      "article_type": "article"
-    },
-    {
-      "article_id": "b8665762c8d7a5d3240556aadf4060eb",
-      "title": "NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin",
-      "source": "nvidia_developer",
-      "url": "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/",
-      "published_date": "2026-12-14T17:00:00+00:00",
+      "article_id": "708ad7a0836ac971ef18a430d9bab8d7",
+      "title": "Cloudflare Signs AI Deal Worth $8.6 Billion to Supply Dedicated CPU Infrastructure",
+      "source": "analytics_india_magazine",
+      "url": "https://analyticsindiamag.com/ai-news/cloudflare-signs-ai-deal-worth-86-billion-to-supply-dedicated-cpu-infrastructure",
+      "published_date": "2026-12-15T05:49:36+00:00",
       "category": "Industry",
-      "description": "In MLPerf Training v6.1, submissions using NVIDIA TensorRT LLM as the rollout engine achieved the fastest times to train on NVIDIA Vera Rubin at 56, 64, and...",
-      "author": "Zongfei Jing",
-      "content": "In MLPerf Training v6.1, submissions using NVIDIA TensorRT LLM as the rollout engine achieved the fastest times to train on NVIDIA Vera Rubin at 56, 64, and...",
+      "description": "The seven-year agreement includes $7.9 billion in dedicated CPU infrastructure and more than $750 million in cloud services.",
+      "author": "Yukta Baid",
+      "content": "The seven-year agreement includes $7.9 billion in dedicated CPU infrastructure and more than $750 million in cloud services.",
       "consensus_multi_dimensional_score": {
-        "relevance_score": 0.85,
-        "quality_score": 0.9,
-        "novelty_score": 0.75,
-        "impact_score": 0.9,
-        "overall_score": 0.8475,
-        "confidence_mean": 0.92
+        "relevance_score": 0.89,
+        "quality_score": 0.86,
+        "novelty_score": 0.82,
+        "impact_score": 0.93,
+        "overall_score": 0.873,
+        "confidence_mean": 0.87
+      },
+      "combined_deep_intelligence": {
+        "analysis": {
+          "fact_verification": {
+            "verified_claims": [],
+            "unverified_claims": [],
+            "fact_check_confidence": 0.5
+          },
+          "bias_detection": {
+            "bias_indicators": [],
+            "bias_detection_score": 0.5
+          },
+          "credibility_assessment": {
+            "credibility_factors": [],
+            "credibility_score": 0.5
+          },
+          "impact_analysis": {
+            "impact_areas": [],
+            "impact_potential": 0.5
+          },
+          "synthesis": {
+            "key_insights": [],
+            "risk_factors": [],
+            "enhancement_suggestions": []
+          }
+        },
+        "score": 0.8,
+        "confidence": 0.84,
+        "recommendation": "ACCEPT",
+        "agents_count": 1,
+        "consensus_timestamp": "2026-12-15T17:31:15.191472+00:00"
+      },
+      "final_consensus": {
+        "algorithm": "weighted_combination",
+        "weighted_score": 0.6799999999999999,
+        "combined_confidence": 0.704,
+        "decision": "ACCEPT",
+        "weights": {
+          "initial_consensus": 0.4,
+          "deep_intelligence": 0.6
+        },
+        "timestamp": "2026-12-15T17:31:15.191474+00:00"
+      },
+      "article_type": "article"
+    },
+    {
+      "article_id": "8c2be4e637854e9e68a987be98d748a4",
+      "title": "Preserving human understanding in the age of superintelligence",
+      "source": "openai_blog",
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "published_date": "2026-12-14T12:00:00+00:00",
+      "category": "Industry",
+      "description": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+      "author": "",
+      "content": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+      "consensus_multi_dimensional_score": {
+        "relevance_score": 0.9,
+        "quality_score": 0.85,
+        "novelty_score": 0.8,
+        "impact_score": 0.92,
+        "overall_score": 0.8665000000000002,
+        "confidence_mean": 0.88
       },
       "combined_deep_intelligence": {
         "analysis": {
@@ -293,21 +293,21 @@
           }
         },
         "score": 0.85,
-        "confidence": 0.9,
+        "confidence": 0.88,
         "recommendation": "ACCEPT",
         "agents_count": 1,
-        "consensus_timestamp": "2026-12-14T23:59:08.952254+00:00"
+        "consensus_timestamp": "2026-12-15T17:31:15.188933+00:00"
       },
       "final_consensus": {
         "algorithm": "weighted_combination",
         "weighted_score": 0.71,
-        "combined_confidence": 0.74,
+        "combined_confidence": 0.728,
         "decision": "ACCEPT",
         "weights": {
           "initial_consensus": 0.4,
           "deep_intelligence": 0.6
         },
-        "timestamp": "2026-12-14T23:59:08.952257+00:00"
+        "timestamp": "2026-12-15T17:31:15.188934+00:00"
       },
       "article_type": "article"
     }
