@@ -1,22 +1,84 @@
 {
-  "updated": "2026-12-18T12:03:47.528724+00:00",
+  "updated": "2026-12-18T21:46:36.882507+00:00",
   "top_stories": [
     {
-      "article_id": "20fe4c6970ae413966b8c1409cfff15f",
-      "title": "Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models",
+      "article_id": "39def0b01cbb1d9663b3b885e625f5c9",
+      "title": "Google Releases Gemini Decision 2, a Multimodal Model Scoring 79 on AA",
       "source": "marktechpost",
-      "url": "https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/",
-      "published_date": "2026-12-18T08:24:50+00:00",
+      "url": "https://www.marktechpost.com/2026/12/16/google-gemini-decision-2-multimodal-decision-model/",
+      "published_date": "2026-12-17T01:08:19+00:00",
       "category": "Industry",
-      "description": "Mistral AI released Mistral 5 Flash (422B total, 24B active) and Mistral 5 Nano (95B total, 6.7B active), open-weight MoE previews with 1M-token context, co-pretrained with NVIDIA. The post Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models appeared first on MarkTechPost.",
+      "description": "Google has released Gemini Decision 2, a multimodal decision model that returns probabilities instead of text. It scores 79 on the Artificial Analysis Decision Index and costs $0.10 per 1M input tokens, with free output. The post Google Releases Gemini Decision 2, a Multimodal Model Scoring 79 on AA appeared first on MarkTechPost.",
       "author": "Asif Razzaq",
-      "content": "Mistral AI released Mistral 5 Flash (422B total, 24B active) and Mistral 5 Nano (95B total, 6.7B active), open-weight MoE previews with 1M-token context, co-pretrained with NVIDIA. The post Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models appeared first on MarkTechPost.",
+      "content": "Google has released Gemini Decision 2, a multimodal decision model that returns probabilities instead of text. It scores 79 on the Artificial Analysis Decision Index and costs $0.10 per 1M input tokens, with free output. The post Google Releases Gemini Decision 2, a Multimodal Model Scoring 79 on AA appeared first on MarkTechPost.",
       "consensus_multi_dimensional_score": {
-        "relevance_score": 0.88,
-        "quality_score": 0.86,
-        "novelty_score": 0.82,
+        "relevance_score": 0.9,
+        "quality_score": 0.9,
+        "novelty_score": 0.8,
         "impact_score": 0.9,
-        "overall_score": 0.864,
+        "overall_score": 0.8750000000000001,
+        "confidence_mean": 0.9
+      },
+      "combined_deep_intelligence": {
+        "analysis": {
+          "fact_verification": {
+            "verified_claims": [],
+            "unverified_claims": [],
+            "fact_check_confidence": 0.7
+          },
+          "bias_detection": {
+            "bias_indicators": [],
+            "bias_detection_score": 0.3
+          },
+          "credibility_assessment": {
+            "credibility_factors": [],
+            "credibility_score": 0.7
+          },
+          "impact_analysis": {
+            "impact_areas": [],
+            "impact_potential": 0.5
+          },
+          "synthesis": {
+            "key_insights": [],
+            "risk_factors": [],
+            "enhancement_suggestions": []
+          }
+        },
+        "score": 0.5,
+        "confidence": 0.5,
+        "recommendation": "CONDITIONAL",
+        "agents_count": 1,
+        "consensus_timestamp": "2026-12-18T21:46:36.808122+00:00"
+      },
+      "final_consensus": {
+        "algorithm": "weighted_combination",
+        "weighted_score": 0.5,
+        "combined_confidence": 0.5,
+        "decision": "ACCEPT",
+        "weights": {
+          "initial_consensus": 0.4,
+          "deep_intelligence": 0.6
+        },
+        "timestamp": "2026-12-18T21:46:36.808124+00:00"
+      },
+      "article_type": "headline"
+    },
+    {
+      "article_id": "963719f481efb5a156c32518ab9f0ffb",
+      "title": "Upgrading from TensorFlow Lite to LiteRT for faster, smaller, more capable apps",
+      "source": "tensorflow_blog",
+      "url": "https://blog.tensorflow.org/2026/12/upgrading-from-tensorflow-lite-to.html",
+      "published_date": "2026-12-18T17:00:00+00:00",
+      "category": "Open Source",
+      "description": "Posted By the TensorFlow TeamSince 2017, TensorFlow Lite has helped developers ship on-device ML to billions of devices. In 2024, TensorFlow Lite became LiteRT, and upgrading gives your app faster GPU inference, access to dedicated neural processing units (NPUs), and a modern pipeline for running PyTorch models and LLMs on-device.Making the change is easier than you might expect. Most .tflite models run unchanged. When you're ready for GPU and NPU acceleration, the LiteRT agent skill for...",
+      "author": "Rodney Witcher (noreply@blogger.com)",
+      "content": "Posted By the TensorFlow TeamSince 2017, TensorFlow Lite has helped developers ship on-device ML to billions of devices. In 2024, TensorFlow Lite became LiteRT, and upgrading gives your app faster GPU inference, access to dedicated neural processing units (NPUs), and a modern pipeline for running PyTorch models and LLMs on-device.Making the change is easier than you might expect. Most .tflite models run unchanged. When you're ready for GPU and NPU acceleration, the LiteRT agent skill for...",
+      "consensus_multi_dimensional_score": {
+        "relevance_score": 0.95,
+        "quality_score": 0.9,
+        "novelty_score": 0.85,
+        "impact_score": 0.88,
+        "overall_score": 0.8985000000000001,
         "confidence_mean": 0.93
       },
       "combined_deep_intelligence": {
@@ -48,7 +110,7 @@
         "confidence": 0.5,
         "recommendation": "CONDITIONAL",
         "agents_count": 1,
-        "consensus_timestamp": "2026-12-18T12:03:47.381118+00:00"
+        "consensus_timestamp": "2026-12-18T21:46:36.812157+00:00"
       },
       "final_consensus": {
         "algorithm": "weighted_combination",
@@ -59,150 +121,26 @@
           "initial_consensus": 0.4,
           "deep_intelligence": 0.6
         },
-        "timestamp": "2026-12-18T12:03:47.381120+00:00"
-      },
-      "article_type": "headline"
-    },
-    {
-      "article_id": "5e26eeaceb62135355f91d71518760cb",
-      "title": "Introducing GPT‑6.3 Astra",
-      "source": "openai_blog",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "published_date": "2026-12-11T19:00:00+00:00",
-      "category": "Industry",
-      "description": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-      "author": "",
-      "content": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-      "consensus_multi_dimensional_score": {
-        "relevance_score": 0.9,
-        "quality_score": 0.88,
-        "novelty_score": 0.8,
-        "impact_score": 0.95,
-        "overall_score": 0.8799999999999999,
-        "confidence_mean": 0.9
-      },
-      "combined_deep_intelligence": {
-        "analysis": {
-          "fact_verification": {
-            "verified_claims": [],
-            "unverified_claims": [],
-            "fact_check_confidence": 0.5
-          },
-          "bias_detection": {
-            "bias_indicators": [],
-            "bias_detection_score": 0.5
-          },
-          "credibility_assessment": {
-            "credibility_factors": [],
-            "credibility_score": 0.5
-          },
-          "impact_analysis": {
-            "impact_areas": [],
-            "impact_potential": 0.5
-          },
-          "synthesis": {
-            "key_insights": [],
-            "risk_factors": [],
-            "enhancement_suggestions": []
-          }
-        },
-        "score": 0.85,
-        "confidence": 0.89,
-        "recommendation": "ACCEPT",
-        "agents_count": 1,
-        "consensus_timestamp": "2026-12-18T12:03:47.376970+00:00"
-      },
-      "final_consensus": {
-        "algorithm": "weighted_combination",
-        "weighted_score": 0.71,
-        "combined_confidence": 0.734,
-        "decision": "ACCEPT",
-        "weights": {
-          "initial_consensus": 0.4,
-          "deep_intelligence": 0.6
-        },
-        "timestamp": "2026-12-18T12:03:47.376973+00:00"
+        "timestamp": "2026-12-18T21:46:36.812159+00:00"
       },
       "article_type": "article"
     },
     {
-      "article_id": "075647df361034f9bcccbcff2df9dc0a",
-      "title": "Databricks raises $4B following latest revenue growth milestone",
-      "source": "siliconangle_bigdata",
-      "url": "https://siliconangle.com/2026/12/16/databricks-raises-4b-following-latest-revenue-growth-milestone/",
-      "published_date": "2026-12-16T23:35:39+00:00",
+      "article_id": "068472d0d1d1bf325e7c64e51e3040a5",
+      "title": "Accenture’s $12 Bn Cybersecurity Biz is Outgrowing Rest of the Company",
+      "source": "analytics_india_magazine",
+      "url": "https://analyticsindiamag.com/it-services/accentures-12-bn-cybersecurity-biz-is-outgrowing-rest-of-the-company",
+      "published_date": "2026-12-18T17:06:35+00:00",
       "category": "Industry",
-      "description": "Databricks Inc. today announced that it has raised $4 billion in funding at a $236 billion valuation. The investment comes just four months after the company’s previous multibillion-dollar round. Databricks disclosed at the time that its annualized recurring revenue topped $7 billion before the raise. According to the software maker, its ARR now exceeds $8 billion […] The post Databricks raises $4B following latest revenue growth milestone appeared first on SiliconANGLE.",
-      "author": "Maria Deutscher",
-      "content": "Databricks Inc. today announced that it has raised $4 billion in funding at a $236 billion valuation. The investment comes just four months after the company’s previous multibillion-dollar round. Databricks disclosed at the time that its annualized recurring revenue topped $7 billion before the raise. According to the software maker, its ARR now exceeds $8 billion […] The post Databricks raises $4B following latest revenue growth milestone appeared first on SiliconANGLE.",
+      "description": "Accenture's $12 billion cybersecurity business grew at a strong double-digit rate in Q1 FY27. Julie Sweet says incident response is fetching the IT giant bigger",
+      "author": "Mukundan Sivaraj",
+      "content": "Accenture's $12 billion cybersecurity business grew at a strong double-digit rate in Q1 FY27. Julie Sweet says incident response is fetching the IT giant bigger",
       "consensus_multi_dimensional_score": {
-        "relevance_score": 0.9,
-        "quality_score": 0.88,
-        "novelty_score": 0.75,
-        "impact_score": 0.92,
-        "overall_score": 0.8615,
-        "confidence_mean": 0.9
-      },
-      "combined_deep_intelligence": {
-        "analysis": {
-          "fact_verification": {
-            "verified_claims": [],
-            "unverified_claims": [],
-            "fact_check_confidence": 0.7
-          },
-          "bias_detection": {
-            "bias_indicators": [],
-            "bias_detection_score": 0.3
-          },
-          "credibility_assessment": {
-            "credibility_factors": [],
-            "credibility_score": 0.7
-          },
-          "impact_analysis": {
-            "impact_areas": [],
-            "impact_potential": 0.5
-          },
-          "synthesis": {
-            "key_insights": [],
-            "risk_factors": [],
-            "enhancement_suggestions": []
-          }
-        },
-        "score": 0.5,
-        "confidence": 0.5,
-        "recommendation": "CONDITIONAL",
-        "agents_count": 1,
-        "consensus_timestamp": "2026-12-18T12:03:47.382441+00:00"
-      },
-      "final_consensus": {
-        "algorithm": "weighted_combination",
-        "weighted_score": 0.5,
-        "combined_confidence": 0.5,
-        "decision": "ACCEPT",
-        "weights": {
-          "initial_consensus": 0.4,
-          "deep_intelligence": 0.6
-        },
-        "timestamp": "2026-12-18T12:03:47.382443+00:00"
-      },
-      "article_type": "article"
-    },
-    {
-      "article_id": "ba5c6b61e149b4bd3518e341596ee28f",
-      "title": "What’s New for Game Developers: DirectX Shader Model 6.10 and RTX Mega Geometry",
-      "source": "nvidia_developer",
-      "url": "https://developer.nvidia.com/blog/whats-new-for-game-developers-directx-shader-model-6-10-and-rtx-mega-geometry/",
-      "published_date": "2026-12-15T18:00:00+00:00",
-      "category": "Industry",
-      "description": "This roundup covers three updates for game developers working with neural rendering and detailed environments. Microsoft’s DirectX Agility SDK 1.621 makes...",
-      "author": "Phillip Singh",
-      "content": "This roundup covers three updates for game developers working with neural rendering and detailed environments. Microsoft’s DirectX Agility SDK 1.621 makes...",
-      "consensus_multi_dimensional_score": {
-        "relevance_score": 0.92,
-        "quality_score": 0.84,
-        "novelty_score": 0.8,
+        "relevance_score": 0.89,
+        "quality_score": 0.91,
+        "novelty_score": 0.85,
         "impact_score": 0.95,
-        "overall_score": 0.8759999999999999,
+        "overall_score": 0.897,
         "confidence_mean": 0.88
       },
       "combined_deep_intelligence": {
@@ -234,7 +172,7 @@
         "confidence": 0.5,
         "recommendation": "CONDITIONAL",
         "agents_count": 1,
-        "consensus_timestamp": "2026-12-18T12:03:47.379015+00:00"
+        "consensus_timestamp": "2026-12-18T21:46:36.806685+00:00"
       },
       "final_consensus": {
         "algorithm": "weighted_combination",
@@ -245,27 +183,27 @@
           "initial_consensus": 0.4,
           "deep_intelligence": 0.6
         },
-        "timestamp": "2026-12-18T12:03:47.379017+00:00"
+        "timestamp": "2026-12-18T21:46:36.806686+00:00"
       },
       "article_type": "article"
     },
     {
-      "article_id": "60896a3c0dd2e79e9378f4ddc5f56fda",
-      "title": "Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron",
-      "source": "nvidia_developer",
-      "url": "https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/",
-      "published_date": "2026-12-11T22:35:56+00:00",
-      "category": "Industry",
-      "description": "Third-party AI agents have opened a new channel for retailers to reach shoppers. But because those agents sit between the retailer and the shopper, a...",
-      "author": "Ruchika Kharwar",
-      "content": "Third-party AI agents have opened a new channel for retailers to reach shoppers. But because those agents sit between the retailer and the shopper, a...",
+      "article_id": "425a7a0c67e1928f6ed55b17a19eb7c3",
+      "title": "What's new in TensorFlow 2.22",
+      "source": "tensorflow_blog",
+      "url": "https://blog.tensorflow.org/2026/12/whats-new-in-tensorflow-222.html",
+      "published_date": "2026-12-09T21:00:00+00:00",
+      "category": "Open Source",
+      "description": "Posted by the TensorFlow teamTensorFlow 2.22 has been released! Highlights include Python 3.14 support, NVIDIA tensorflow-cuda13 packages, and cuDNN 9.10 / 9.12 and Intel oneDNN v3.14.1 upgrades. Find a complete list of changes in the release notes on GitHub.Community updatesFor this and future releases, we will continue to focus our resources exclusively towards fixing critical bugs and updating dependencies:Security and bug fixes: We are increasing efforts to quickly address security...",
+      "author": "Rodney Witcher (noreply@blogger.com)",
+      "content": "Posted by the TensorFlow teamTensorFlow 2.22 has been released! Highlights include Python 3.14 support, NVIDIA tensorflow-cuda13 packages, and cuDNN 9.10 / 9.12 and Intel oneDNN v3.14.1 upgrades. Find a complete list of changes in the release notes on GitHub.Community updatesFor this and future releases, we will continue to focus our resources exclusively towards fixing critical bugs and updating dependencies:Security and bug fixes: We are increasing efforts to quickly address security...",
       "consensus_multi_dimensional_score": {
-        "relevance_score": 0.91,
-        "quality_score": 0.85,
-        "novelty_score": 0.79,
-        "impact_score": 0.94,
-        "overall_score": 0.871,
-        "confidence_mean": 0.87
+        "relevance_score": 0.94,
+        "quality_score": 0.89,
+        "novelty_score": 0.84,
+        "impact_score": 0.86,
+        "overall_score": 0.8865,
+        "confidence_mean": 0.91
       },
       "combined_deep_intelligence": {
         "analysis": {
@@ -296,7 +234,7 @@
         "confidence": 0.5,
         "recommendation": "CONDITIONAL",
         "agents_count": 1,
-        "consensus_timestamp": "2026-12-18T12:03:47.379226+00:00"
+        "consensus_timestamp": "2026-12-18T21:46:36.812189+00:00"
       },
       "final_consensus": {
         "algorithm": "weighted_combination",
@@ -307,7 +245,69 @@
           "initial_consensus": 0.4,
           "deep_intelligence": 0.6
         },
-        "timestamp": "2026-12-18T12:03:47.379228+00:00"
+        "timestamp": "2026-12-18T21:46:36.812191+00:00"
+      },
+      "article_type": "article"
+    },
+    {
+      "article_id": "5e26eeaceb62135355f91d71518760cb",
+      "title": "Introducing GPT‑6.3 Astra",
+      "source": "openai_blog",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "published_date": "2026-12-11T19:00:00+00:00",
+      "category": "Industry",
+      "description": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "author": "",
+      "content": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "consensus_multi_dimensional_score": {
+        "relevance_score": 0.9,
+        "quality_score": 0.88,
+        "novelty_score": 0.85,
+        "impact_score": 0.94,
+        "overall_score": 0.8905000000000001,
+        "confidence_mean": 0.9
+      },
+      "combined_deep_intelligence": {
+        "analysis": {
+          "fact_verification": {
+            "verified_claims": [],
+            "unverified_claims": [],
+            "fact_check_confidence": 0.7
+          },
+          "bias_detection": {
+            "bias_indicators": [],
+            "bias_detection_score": 0.3
+          },
+          "credibility_assessment": {
+            "credibility_factors": [],
+            "credibility_score": 0.7
+          },
+          "impact_analysis": {
+            "impact_areas": [],
+            "impact_potential": 0.5
+          },
+          "synthesis": {
+            "key_insights": [],
+            "risk_factors": [],
+            "enhancement_suggestions": []
+          }
+        },
+        "score": 0.5,
+        "confidence": 0.5,
+        "recommendation": "CONDITIONAL",
+        "agents_count": 1,
+        "consensus_timestamp": "2026-12-18T21:46:36.803868+00:00"
+      },
+      "final_consensus": {
+        "algorithm": "weighted_combination",
+        "weighted_score": 0.5,
+        "combined_confidence": 0.5,
+        "decision": "ACCEPT",
+        "weights": {
+          "initial_consensus": 0.4,
+          "deep_intelligence": 0.6
+        },
+        "timestamp": "2026-12-18T21:46:36.803870+00:00"
       },
       "article_type": "article"
     }
