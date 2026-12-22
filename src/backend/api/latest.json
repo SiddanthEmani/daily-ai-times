@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-22T00:14:51.270805+00:00",
+  "generated_at": "2026-12-22T05:00:03.265262+00:00",
   "masthead": {
     "volume_number": 12,
     "volume_roman": "XII",
-    "issue_number": 2075
+    "issue_number": 2076
   },
   "articles": [
     {
@@ -16,6 +16,874 @@
       "description": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
       "author": "Julie Bort",
       "content": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+      "consensus_multi_dimensional_score": {
+        "relevance_score": 0.9,
+        "quality_score": 0.88,
+        "novelty_score": 0.8,
+        "impact_score": 0.92,
+        "overall_score": 0.874,
+        "confidence_mean": 0.85
+      },
+      "combined_deep_intelligence": {
+        "analysis": {
+          "fact_verification": {
+            "verified_claims": [],
+            "unverified_claims": [],
+            "fact_check_confidence": 0.7
+          },
+          "bias_detection": {
+            "bias_indicators": [],
+            "bias_detection_score": 0.3
+          },
+          "credibility_assessment": {
+            "credibility_factors": [],
+            "credibility_score": 0.7
+          },
+          "impact_analysis": {
+            "impact_areas": [],
+            "impact_potential": 0.5
+          },
+          "synthesis": {
+            "key_insights": [],
+            "risk_factors": [],
+            "enhancement_suggestions": []
+          }
+        },
+        "score": 0.5,
+        "confidence": 0.5,
+        "recommendation": "CONDITIONAL",
+        "agents_count": 1,
+        "consensus_timestamp": "2026-12-22T05:00:03.156865+00:00"
+      },
+      "final_consensus": {
+        "algorithm": "weighted_combination",
+        "weighted_score": 0.5,
+        "combined_confidence": 0.5,
+        "decision": "ACCEPT",
+        "weights": {
+          "initial_consensus": 0.4,
+          "deep_intelligence": 0.6
+        },
+        "timestamp": "2026-12-22T05:00:03.156868+00:00"
+      },
+      "article_type": "headline"
+    },
+    {
+      "article_id": "b368a70a14c8575ae08d0b733a4c40d7",
+      "title": "PyTorch 2.16 Release Blog",
+      "source": "pytorch_blog",
+      "url": "https://pytorch.org/blog/pytorch-2-16-release-blog/",
+      "published_date": "2026-12-17T17:45:48+00:00",
+      "category": "Open Source",
+      "description": "We are excited to announce the release of PyTorch® 2.16 (release notes)! The PyTorch 2.16 release features the following changes: Mooncake support in torch.distributed._transport, the new Mooncake backend can connect... The post PyTorch 2.16 Release Blog appeared first on PyTorch.",
+      "author": "PyTorch Foundation",
+      "content": "We are excited to announce the release of PyTorch® 2.16 (release notes)! The PyTorch 2.16 release features the following changes: Mooncake support in torch.distributed._transport, the new Mooncake backend can connect... The post PyTorch 2.16 Release Blog appeared first on PyTorch.",
+      "consensus_multi_dimensional_score": {
+        "relevance_score": 0.94,
+        "quality_score": 0.9,
+        "novelty_score": 0.85,
+        "impact_score": 0.92,
+        "overall_score": 0.9035000000000001,
+        "confidence_mean": 0.95
+      },
+      "combined_deep_intelligence": {
+        "analysis": {
+          "fact_verification": {
+            "verified_claims": [],
+            "unverified_claims": [],
+            "fact_check_confidence": 0.7
+          },
+          "bias_detection": {
+            "bias_indicators": [],
+            "bias_detection_score": 0.3
+          },
+          "credibility_assessment": {
+            "credibility_factors": [],
+            "credibility_score": 0.7
+          },
+          "impact_analysis": {
+            "impact_areas": [],
+            "impact_potential": 0.5
+          },
+          "synthesis": {
+            "key_insights": [],
+            "risk_factors": [],
+            "enhancement_suggestions": []
+          }
+        },
+        "score": 0.5,
+        "confidence": 0.5,
+        "recommendation": "CONDITIONAL",
+        "agents_count": 1,
+        "consensus_timestamp": "2026-12-22T05:00:03.166921+00:00"
+      },
+      "final_consensus": {
+        "algorithm": "weighted_combination",
+        "weighted_score": 0.5,
+        "combined_confidence": 0.5,
+        "decision": "ACCEPT",
+        "weights": {
+          "initial_consensus": 0.4,
+          "deep_intelligence": 0.6
+        },
+        "timestamp": "2026-12-22T05:00:03.166923+00:00"
+      },
+      "article_type": "article"
+    },
+    {
+      "article_id": "fc97c87815b422cac8ae73cab75a4a9f",
+      "title": "Customizing PyTorch Linux Wheels for Managed Software Stacks",
+      "source": "pytorch_blog",
+      "url": "https://pytorch.org/blog/customizing-pytorch-linux-wheels-for-managed-software-stacks/",
+      "published_date": "2026-12-21T14:03:10+00:00",
+      "category": "Open Source",
+      "description": "TL;DR PyTorch now supports customizing runtime dependency packaging for downstream Linux wheels through a user-provided hook. For deployments with independently managed accelerator software stacks, distributors can bundle selected libraries and... The post Customizing PyTorch Linux Wheels for Managed Software Stacks appeared first on PyTorch.",
+      "author": "Joshua Zhu, Zhuo Wang, Sanhong Li (Programming Language and Compiler team, Alibaba Cloud)",
+      "content": "TL;DR PyTorch now supports customizing runtime dependency packaging for downstream Linux wheels through a user-provided hook. For deployments with independently managed accelerator software stacks, distributors can bundle selected libraries and... The post Customizing PyTorch Linux Wheels for Managed Software Stacks appeared first on PyTorch.",
+      "consensus_multi_dimensional_score": {
+        "relevance_score": 0.92,
+        "quality_score": 0.88,
+        "novelty_score": 0.8,
+        "impact_score": 0.9,
+        "overall_score": 0.876,
+        "confidence_mean": 0.93
+      },
+      "combined_deep_intelligence": {
+        "analysis": {
+          "fact_verification": {
+            "verified_claims": [],
+            "unverified_claims": [],
+            "fact_check_confidence": 0.7
+          },
+          "bias_detection": {
+            "bias_indicators": [],
+            "bias_detection_score": 0.3
+          },
+          "credibility_assessment": {
+            "credibility_factors": [],
+            "credibility_score": 0.7
+          },
+          "impact_analysis": {
+            "impact_areas": [],
+            "impact_potential": 0.5
+          },
+          "synthesis": {
+            "key_insights": [],
+            "risk_factors": [],
+            "enhancement_suggestions": []
+          }
+        },
+        "score": 0.5,
+        "confidence": 0.5,
+        "recommendation": "CONDITIONAL",
+        "agents_count": 1,
+        "consensus_timestamp": "2026-12-22T05:00:03.166803+00:00"
+      },
+      "final_consensus": {
+        "algorithm": "weighted_combination",
+        "weighted_score": 0.5,
+        "combined_confidence": 0.5,
+        "decision": "ACCEPT",
+        "weights": {
+          "initial_consensus": 0.4,
+          "deep_intelligence": 0.6
+        },
+        "timestamp": "2026-12-22T05:00:03.166805+00:00"
+      },
+      "article_type": "article"
+    },
+    {
+      "article_id": "075647df361034f9bcccbcff2df9dc0a",
+      "title": "Databricks raises $4B following latest revenue growth milestone",
+      "source": "siliconangle_bigdata",
+      "url": "https://siliconangle.com/2026/12/16/databricks-raises-4b-following-latest-revenue-growth-milestone/",
+      "published_date": "2026-12-16T23:35:39+00:00",
+      "category": "Industry",
+      "description": "Databricks Inc. today announced that it has raised $4 billion in funding at a $236 billion valuation. The investment comes just four months after the company’s previous multibillion-dollar round. Databricks disclosed at the time that its annualized recurring revenue topped $7 billion before the raise. According to the software maker, its ARR now exceeds $8 billion […] The post Databricks raises $4B following latest revenue growth milestone appeared first on SiliconANGLE.",
+      "author": "Maria Deutscher",
+      "content": "Databricks Inc. today announced that it has raised $4 billion in funding at a $236 billion valuation. The investment comes just four months after the company’s previous multibillion-dollar round. Databricks disclosed at the time that its annualized recurring revenue topped $7 billion before the raise. According to the software maker, its ARR now exceeds $8 billion […] The post Databricks raises $4B following latest revenue growth milestone appeared first on SiliconANGLE.",
+      "consensus_multi_dimensional_score": {
+        "relevance_score": 0.9,
+        "quality_score": 0.88,
+        "novelty_score": 0.8,
+        "impact_score": 0.92,
+        "overall_score": 0.874,
+        "confidence_mean": 0.85
+      },
+      "combined_deep_intelligence": {
+        "analysis": {
+          "fact_verification": {
+            "verified_claims": [],
+            "unverified_claims": [],
+            "fact_check_confidence": 0.7
+          },
+          "bias_detection": {
+            "bias_indicators": [],
+            "bias_detection_score": 0.3
+          },
+          "credibility_assessment": {
+            "credibility_factors": [],
+            "credibility_score": 0.7
+          },
+          "impact_analysis": {
+            "impact_areas": [],
+            "impact_potential": 0.5
+          },
+          "synthesis": {
+            "key_insights": [],
+            "risk_factors": [],
+            "enhancement_suggestions": []
+          }
+        },
+        "score": 0.5,
+        "confidence": 0.5,
+        "recommendation": "CONDITIONAL",
+        "agents_count": 1,
+        "consensus_timestamp": "2026-12-22T05:00:03.162873+00:00"
+      },
+      "final_consensus": {
+        "algorithm": "weighted_combination",
+        "weighted_score": 0.5,
+        "combined_confidence": 0.5,
+        "decision": "ACCEPT",
+        "weights": {
+          "initial_consensus": 0.4,
+          "deep_intelligence": 0.6
+        },
+        "timestamp": "2026-12-22T05:00:03.162876+00:00"
+      },
+      "article_type": "article"
+    },
+    {
+      "article_id": "a71fdfa36fe2ad44ca8fdffe9f1e303e",
+      "title": "US Senate passes export-control bill amid Nvidia concerns",
+      "source": "guardian_ai",
+      "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+      "published_date": "2026-12-21T00:19:42+00:00",
+      "category": "Media",
+      "description": "Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chipsThe US Senate passed export-control legislation early ⁠on Sunday after pressure mounted on ​lawmakers to crack down on Chinese access to sensitive American technology as a scandal engulfs chipmaker Nvidia and its CEO.The Senate-passed bill – which is expected to be considered by the US House of Representatives on Monday – would give ⁠Congress power over advanced chip exports, impose new...",
+      "author": "Reuters",
+      "content": "Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chipsThe US Senate passed export-control legislation early ⁠on Sunday after pressure mounted on ​lawmakers to crack down on Chinese access to sensitive American technology as a scandal engulfs chipmaker Nvidia and its CEO.The Senate-passed bill – which is expected to be considered by the US House of Representatives on Monday – would give ⁠Congress power over advanced chip exports, impose new...",
+      "consensus_multi_dimensional_score": {
+        "relevance_score": 0.92,
+        "quality_score": 0.88,
+        "novelty_score": 0.7,
+        "impact_score": 0.9,
+        "overall_score": 0.8510000000000001,
+        "confidence_mean": 0.91
+      },
+      "combined_deep_intelligence": {
+        "analysis": {
+          "fact_verification": {
+            "verified_claims": [],
+            "unverified_claims": [],
+            "fact_check_confidence": 0.7
+          },
+          "bias_detection": {
+            "bias_indicators": [],
+            "bias_detection_score": 0.3
+          },
+          "credibility_assessment": {
+            "credibility_factors": [],
+            "credibility_score": 0.7
+          },
+          "impact_analysis": {
+            "impact_areas": [],
+            "impact_potential": 0.5
+          },
+          "synthesis": {
+            "key_insights": [],
+            "risk_factors": [],
+            "enhancement_suggestions": []
+          }
+        },
+        "score": 0.5,
+        "confidence": 0.5,
+        "recommendation": "CONDITIONAL",
+        "agents_count": 1,
+        "consensus_timestamp": "2026-12-22T05:00:03.165327+00:00"
+      },
+      "final_consensus": {
+        "algorithm": "weighted_combination",
+        "weighted_score": 0.5,
+        "combined_confidence": 0.5,
+        "decision": "ACCEPT",
+        "weights": {
+          "initial_consensus": 0.4,
+          "deep_intelligence": 0.6
+        },
+        "timestamp": "2026-12-22T05:00:03.165329+00:00"
+      },
+      "article_type": "article"
+    },
+    {
+      "article_id": "1afe5fb3b144536e43d2d730a1b9a918",
+      "title": "PyTorch and vLLM partner with Hugging Face on Xet-optimized container images",
+      "source": "pytorch_blog",
+      "url": "https://pytorch.org/blog/pytorch-and-vllm-partner-with-hugging-face-on-xet-optimized-container-images/",
+      "published_date": "2026-12-18T18:57:04+00:00",
+      "category": "Open Source",
+      "description": "TL;DR PyTorch and vLLM are partnering with Hugging Face on the release of the Hugging Face Xet-optimized container registry, cr.hf.co, which is now available to all. PyTorch’s nightly, CI and... The post PyTorch and vLLM partner with Hugging Face on Xet-optimized container images appeared first on PyTorch.",
+      "author": "PyTorch, vLLM and Hugging Face - With Huy Do (PyTorch Maintainer), Andrey Talman (PyTorch Maintainer), Kevin Luu (vLLM Maintainer), Simon Mo (vLLM Maintainer)",
+      "content": "TL;DR PyTorch and vLLM are partnering with Hugging Face on the release of the Hugging Face Xet-optimized container registry, cr.hf.co, which is now available to all. PyTorch’s nightly, CI and... The post PyTorch and vLLM partner with Hugging Face on Xet-optimized container images appeared first on PyTorch.",
+      "consensus_multi_dimensional_score": {
+        "relevance_score": 0.9,
+        "quality_score": 0.86,
+        "novelty_score": 0.79,
+        "impact_score": 0.88,
+        "overall_score": 0.8585,
+        "confidence_mean": 0.92
+      },
+      "combined_deep_intelligence": {
+        "analysis": {
+          "fact_verification": {
+            "verified_claims": [],
+            "unverified_claims": [],
+            "fact_check_confidence": 0.7
+          },
+          "bias_detection": {
+            "bias_indicators": [],
+            "bias_detection_score": 0.3
+          },
+          "credibility_assessment": {
+            "credibility_factors": [],
+            "credibility_score": 0.7
+          },
+          "impact_analysis": {
+            "impact_areas": [],
+            "impact_potential": 0.5
+          },
+          "synthesis": {
+            "key_insights": [],
+            "risk_factors": [],
+            "enhancement_suggestions": []
+          }
+        },
+        "score": 0.5,
+        "confidence": 0.5,
+        "recommendation": "CONDITIONAL",
+        "agents_count": 1,
+        "consensus_timestamp": "2026-12-22T05:00:03.166882+00:00"
+      },
+      "final_consensus": {
+        "algorithm": "weighted_combination",
+        "weighted_score": 0.5,
+        "combined_confidence": 0.5,
+        "decision": "ACCEPT",
+        "weights": {
+          "initial_consensus": 0.4,
+          "deep_intelligence": 0.6
+        },
+        "timestamp": "2026-12-22T05:00:03.166884+00:00"
+      },
+      "article_type": "article"
+    },
+    {
+      "article_id": "11bf7f6a124d932a2cd912b9925620bc",
+      "title": "AIhub blog post highlights 2026",
+      "source": "aihub",
+      "url": "https://aihub.org/2026/12/21/aihub-blog-post-highlights-2026/",
+      "published_date": "2026-12-21T11:30:48+00:00",
+      "category": "Open Source",
+      "description": "Over the course of the year, we’ve had the pleasure of working with many talented researchers from across the globe. As 2026 draws to a close, we take a look back at some of the blog posts from our contributors. Learning from logical constraints with lower- and upper-bound arithmetic circuits How can we train neural […]",
+      "author": "Lucy Smith",
+      "content": "Over the course of the year, we’ve had the pleasure of working with many talented researchers from across the globe. As 2026 draws to a close, we take a look back at some of the blog posts from our contributors. Learning from logical constraints with lower- and upper-bound arithmetic circuits How can we train neural […]",
+      "consensus_multi_dimensional_score": {
+        "relevance_score": 0.9,
+        "quality_score": 0.85,
+        "novelty_score": 0.8,
+        "impact_score": 0.88,
+        "overall_score": 0.8585000000000002,
+        "confidence_mean": 0.92
+      },
+      "combined_deep_intelligence": {
+        "analysis": {
+          "fact_verification": {
+            "verified_claims": [],
+            "unverified_claims": [],
+            "fact_check_confidence": 0.7
+          },
+          "bias_detection": {
+            "bias_indicators": [],
+            "bias_detection_score": 0.3
+          },
+          "credibility_assessment": {
+            "credibility_factors": [],
+            "credibility_score": 0.7
+          },
+          "impact_analysis": {
+            "impact_areas": [],
+            "impact_potential": 0.5
+          },
+          "synthesis": {
+            "key_insights": [],
+            "risk_factors": [],
+            "enhancement_suggestions": []
+          }
+        },
+        "score": 0.5,
+        "confidence": 0.5,
+        "recommendation": "CONDITIONAL",
+        "agents_count": 1,
+        "consensus_timestamp": "2026-12-22T05:00:03.167236+00:00"
+      },
+      "final_consensus": {
+        "algorithm": "weighted_combination",
+        "weighted_score": 0.5,
+        "combined_confidence": 0.5,
+        "decision": "ACCEPT",
+        "weights": {
+          "initial_consensus": 0.4,
+          "deep_intelligence": 0.6
+        },
+        "timestamp": "2026-12-22T05:00:03.167238+00:00"
+      },
+      "article_type": "article"
+    },
+    {
+      "article_id": "1787855a9766458dc3913ef6cfff1405",
+      "title": "Relational database startup ClickHouse raises $500M at $25B valuation",
+      "source": "siliconangle_bigdata",
+      "url": "https://siliconangle.com/2026/12/14/relational-database-startup-clickhouse-raises-500m-at-25b-valuation/",
+      "published_date": "2026-12-14T21:05:28+00:00",
+      "category": "Industry",
+      "description": "ClickHouse Inc., the developer of a popular open-source relational database, today announced that it has raised $500 million in late-stage funding. The Series E funding is the third nine-figure round that the company has closed in the past two years. It was led by Goldman Sachs with participation from QRT, Archerman Capital and 10 returning […] The post Relational database startup ClickHouse raises $500M at $25B valuation appeared first on SiliconANGLE.",
+      "author": "Maria Deutscher",
+      "content": "ClickHouse Inc., the developer of a popular open-source relational database, today announced that it has raised $500 million in late-stage funding. The Series E funding is the third nine-figure round that the company has closed in the past two years. It was led by Goldman Sachs with participation from QRT, Archerman Capital and 10 returning […] The post Relational database startup ClickHouse raises $500M at $25B valuation appeared first on SiliconANGLE.",
+      "consensus_multi_dimensional_score": {
+        "relevance_score": 0.88,
+        "quality_score": 0.86,
+        "novelty_score": 0.78,
+        "impact_score": 0.9,
+        "overall_score": 0.854,
+        "confidence_mean": 0.84
+      },
+      "combined_deep_intelligence": {
+        "analysis": {
+          "fact_verification": {
+            "verified_claims": [],
+            "unverified_claims": [],
+            "fact_check_confidence": 0.7
+          },
+          "bias_detection": {
+            "bias_indicators": [],
+            "bias_detection_score": 0.3
+          },
+          "credibility_assessment": {
+            "credibility_factors": [],
+            "credibility_score": 0.7
+          },
+          "impact_analysis": {
+            "impact_areas": [],
+            "impact_potential": 0.5
+          },
+          "synthesis": {
+            "key_insights": [],
+            "risk_factors": [],
+            "enhancement_suggestions": []
+          }
+        },
+        "score": 0.5,
+        "confidence": 0.5,
+        "recommendation": "CONDITIONAL",
+        "agents_count": 1,
+        "consensus_timestamp": "2026-12-22T05:00:03.162911+00:00"
+      },
+      "final_consensus": {
+        "algorithm": "weighted_combination",
+        "weighted_score": 0.5,
+        "combined_confidence": 0.5,
+        "decision": "ACCEPT",
+        "weights": {
+          "initial_consensus": 0.4,
+          "deep_intelligence": 0.6
+        },
+        "timestamp": "2026-12-22T05:00:03.162913+00:00"
+      },
+      "article_type": "article"
+    },
+    {
+      "article_id": "c0e28901ebcd78258ca18320bc37d212",
+      "title": "DARPA Lift Challenge doubles the stakes",
+      "source": "darpa_ai_research",
+      "url": "https://www.darpa.mil/news/2026/lift-challenge-2-prizes",
+      "published_date": "2026-12-16T19:08:24+00:00",
+      "category": "Government",
+      "description": "$13 million in prizes to revolutionize vertical-lift aviation.",
+      "author": "outreach@darpa.mil",
+      "content": "$13 million in prizes to revolutionize vertical-lift aviation.",
+      "consensus_multi_dimensional_score": {
+        "relevance_score": 0.9,
+        "quality_score": 0.8,
+        "novelty_score": 0.9,
+        "impact_score": 0.9,
+        "overall_score": 0.8750000000000001,
+        "confidence_mean": 0.9
+      },
+      "combined_deep_intelligence": {
+        "analysis": {
+          "fact_verification": {
+            "verified_claims": [],
+            "unverified_claims": [],
+            "fact_check_confidence": 0.7
+          },
+          "bias_detection": {
+            "bias_indicators": [],
+            "bias_detection_score": 0.3
+          },
+          "credibility_assessment": {
+            "credibility_factors": [],
+            "credibility_score": 0.7
+          },
+          "impact_analysis": {
+            "impact_areas": [],
+            "impact_potential": 0.5
+          },
+          "synthesis": {
+            "key_insights": [],
+            "risk_factors": [],
+            "enhancement_suggestions": []
+          }
+        },
+        "score": 0.5,
+        "confidence": 0.5,
+        "recommendation": "CONDITIONAL",
+        "agents_count": 1,
+        "consensus_timestamp": "2026-12-22T05:00:03.154403+00:00"
+      },
+      "final_consensus": {
+        "algorithm": "weighted_combination",
+        "weighted_score": 0.5,
+        "combined_confidence": 0.5,
+        "decision": "ACCEPT",
+        "weights": {
+          "initial_consensus": 0.4,
+          "deep_intelligence": 0.6
+        },
+        "timestamp": "2026-12-22T05:00:03.154407+00:00"
+      },
+      "article_type": "article"
+    },
+    {
+      "article_id": "eef18f52afd18e5a1ce21a3ceed98279",
+      "title": "Capturing a Diffusion Trajectory in a CUDA Graph Inside a Running Speech Service",
+      "source": "pytorch_blog",
+      "url": "https://pytorch.org/blog/capturing-a-diffusion-trajectory-in-a-cuda-graph-inside-a-running-speech-service/",
+      "published_date": "2026-12-18T21:55:35+00:00",
+      "category": "Open Source",
+      "description": "TL;DR torch.cuda.graph is simple to use in an isolated benchmark. Our harder lesson came when we moved a captured graph into a service where other work runs on other threads.... The post Capturing a Diffusion Trajectory in a CUDA Graph Inside a Running Speech Service appeared first on PyTorch.",
+      "author": "Nathan Harmon (Diffio AI)",
+      "content": "TL;DR torch.cuda.graph is simple to use in an isolated benchmark. Our harder lesson came when we moved a captured graph into a service where other work runs on other threads.... The post Capturing a Diffusion Trajectory in a CUDA Graph Inside a Running Speech Service appeared first on PyTorch.",
+      "consensus_multi_dimensional_score": {
+        "relevance_score": 0.89,
+        "quality_score": 0.85,
+        "novelty_score": 0.78,
+        "impact_score": 0.87,
+        "overall_score": 0.8485000000000001,
+        "confidence_mean": 0.91
+      },
+      "combined_deep_intelligence": {
+        "analysis": {
+          "fact_verification": {
+            "verified_claims": [],
+            "unverified_claims": [],
+            "fact_check_confidence": 0.7
+          },
+          "bias_detection": {
+            "bias_indicators": [],
+            "bias_detection_score": 0.3
+          },
+          "credibility_assessment": {
+            "credibility_factors": [],
+            "credibility_score": 0.7
+          },
+          "impact_analysis": {
+            "impact_areas": [],
+            "impact_potential": 0.5
+          },
+          "synthesis": {
+            "key_insights": [],
+            "risk_factors": [],
+            "enhancement_suggestions": []
+          }
+        },
+        "score": 0.5,
+        "confidence": 0.5,
+        "recommendation": "CONDITIONAL",
+        "agents_count": 1,
+        "consensus_timestamp": "2026-12-22T05:00:03.166843+00:00"
+      },
+      "final_consensus": {
+        "algorithm": "weighted_combination",
+        "weighted_score": 0.5,
+        "combined_confidence": 0.5,
+        "decision": "ACCEPT",
+        "weights": {
+          "initial_consensus": 0.4,
+          "deep_intelligence": 0.6
+        },
+        "timestamp": "2026-12-22T05:00:03.166845+00:00"
+      },
+      "article_type": "article"
+    },
+    {
+      "article_id": "ab14b2bde8570735de6e79539c13f1e4",
+      "title": "Why AI‑enabled scientific research is a double‑edged sword",
+      "source": "aihub",
+      "url": "https://aihub.org/2026/12/14/why-ai-enabled-scientific-research-is-a-double-edged-sword/",
+      "published_date": "2026-12-14T09:56:52+00:00",
+      "category": "Open Source",
+      "description": "Catherine Breslin / Silicon Closeup / Licenced by CC-BY 4.0 By James A. R. Marshall, University of Sheffield OpenAI has sparked a backlash in the mathematics community by apparently using AI to solve more than 700 longstanding maths problems in a short space of time. A recent open letter signed by 28 recipients of the […]",
+      "author": "The Conversation",
+      "content": "Catherine Breslin / Silicon Closeup / Licenced by CC-BY 4.0 By James A. R. Marshall, University of Sheffield OpenAI has sparked a backlash in the mathematics community by apparently using AI to solve more than 700 longstanding maths problems in a short space of time. A recent open letter signed by 28 recipients of the […]",
+      "consensus_multi_dimensional_score": {
+        "relevance_score": 0.88,
+        "quality_score": 0.84,
+        "novelty_score": 0.78,
+        "impact_score": 0.9,
+        "overall_score": 0.8490000000000001,
+        "confidence_mean": 0.93
+      },
+      "combined_deep_intelligence": {
+        "analysis": {
+          "fact_verification": {
+            "verified_claims": [],
+            "unverified_claims": [],
+            "fact_check_confidence": 0.7
+          },
+          "bias_detection": {
+            "bias_indicators": [],
+            "bias_detection_score": 0.3
+          },
+          "credibility_assessment": {
+            "credibility_factors": [],
+            "credibility_score": 0.7
+          },
+          "impact_analysis": {
+            "impact_areas": [],
+            "impact_potential": 0.5
+          },
+          "synthesis": {
+            "key_insights": [],
+            "risk_factors": [],
+            "enhancement_suggestions": []
+          }
+        },
+        "score": 0.5,
+        "confidence": 0.5,
+        "recommendation": "CONDITIONAL",
+        "agents_count": 1,
+        "consensus_timestamp": "2026-12-22T05:00:03.167461+00:00"
+      },
+      "final_consensus": {
+        "algorithm": "weighted_combination",
+        "weighted_score": 0.5,
+        "combined_confidence": 0.5,
+        "decision": "ACCEPT",
+        "weights": {
+          "initial_consensus": 0.4,
+          "deep_intelligence": 0.6
+        },
+        "timestamp": "2026-12-22T05:00:03.167463+00:00"
+      },
+      "article_type": "article"
+    },
+    {
+      "article_id": "b8665762c8d7a5d3240556aadf4060eb",
+      "title": "NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin",
+      "source": "nvidia_developer",
+      "url": "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/",
+      "published_date": "2026-12-14T17:00:00+00:00",
+      "category": "Industry",
+      "description": "In MLPerf Training v6.1, submissions using NVIDIA TensorRT LLM as the rollout engine achieved the fastest times to train on NVIDIA Vera Rubin at 56, 64, and...",
+      "author": "Zongfei Jing",
+      "content": "In MLPerf Training v6.1, submissions using NVIDIA TensorRT LLM as the rollout engine achieved the fastest times to train on NVIDIA Vera Rubin at 56, 64, and...",
+      "consensus_multi_dimensional_score": {
+        "relevance_score": 0.87,
+        "quality_score": 0.83,
+        "novelty_score": 0.76,
+        "impact_score": 0.91,
+        "overall_score": 0.8405000000000001,
+        "confidence_mean": 0.85
+      },
+      "combined_deep_intelligence": {
+        "analysis": {
+          "fact_verification": {
+            "verified_claims": [],
+            "unverified_claims": [],
+            "fact_check_confidence": 0.7
+          },
+          "bias_detection": {
+            "bias_indicators": [],
+            "bias_detection_score": 0.3
+          },
+          "credibility_assessment": {
+            "credibility_factors": [],
+            "credibility_score": 0.7
+          },
+          "impact_analysis": {
+            "impact_areas": [],
+            "impact_potential": 0.5
+          },
+          "synthesis": {
+            "key_insights": [],
+            "risk_factors": [],
+            "enhancement_suggestions": []
+          }
+        },
+        "score": 0.5,
+        "confidence": 0.5,
+        "recommendation": "CONDITIONAL",
+        "agents_count": 1,
+        "consensus_timestamp": "2026-12-22T05:00:03.158141+00:00"
+      },
+      "final_consensus": {
+        "algorithm": "weighted_combination",
+        "weighted_score": 0.5,
+        "combined_confidence": 0.5,
+        "decision": "ACCEPT",
+        "weights": {
+          "initial_consensus": 0.4,
+          "deep_intelligence": 0.6
+        },
+        "timestamp": "2026-12-22T05:00:03.158144+00:00"
+      },
+      "article_type": "article"
+    },
+    {
+      "article_id": "e68f63832bf245cb46b0cae4fc8479df",
+      "title": "Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra",
+      "source": "marktechpost",
+      "url": "https://www.marktechpost.com/2026/12/20/best-ai-agent-frameworks/",
+      "published_date": "2026-12-20T15:20:41+00:00",
+      "category": "Industry",
+      "description": "Key Takeaways LangGraph (1.3.5, MIT) is the most mature option for durable, checkpointed, human-in-the-loop graphs. OpenAI Agents SDK (0.28.0, MIT) is the leanest multi-agent loop, now with sandbox agents in Python and TypeScript. Pydantic AI (2.83.0, MIT) gives end-to-end type safety and plugs into 10 durable execution engines. Mastra (1.91.0, Apache 2.0 core) is the […] The post Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra appeared first on MarkTechPost.",
+      "author": "Michal Sutter",
+      "content": "Key Takeaways LangGraph (1.3.5, MIT) is the most mature option for durable, checkpointed, human-in-the-loop graphs. OpenAI Agents SDK (0.28.0, MIT) is the leanest multi-agent loop, now with sandbox agents in Python and TypeScript. Pydantic AI (2.83.0, MIT) gives end-to-end type safety and plugs into 10 durable execution engines. Mastra (1.91.0, Apache 2.0 core) is the […] The post Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra appeared first on MarkTechPost.",
+      "consensus_multi_dimensional_score": {
+        "relevance_score": 0.88,
+        "quality_score": 0.83,
+        "novelty_score": 0.77,
+        "impact_score": 0.85,
+        "overall_score": 0.8340000000000001,
+        "confidence_mean": 0.9
+      },
+      "combined_deep_intelligence": {
+        "analysis": {
+          "fact_verification": {
+            "verified_claims": [],
+            "unverified_claims": [],
+            "fact_check_confidence": 0.7
+          },
+          "bias_detection": {
+            "bias_indicators": [],
+            "bias_detection_score": 0.3
+          },
+          "credibility_assessment": {
+            "credibility_factors": [],
+            "credibility_score": 0.7
+          },
+          "impact_analysis": {
+            "impact_areas": [],
+            "impact_potential": 0.5
+          },
+          "synthesis": {
+            "key_insights": [],
+            "risk_factors": [],
+            "enhancement_suggestions": []
+          }
+        },
+        "score": 0.5,
+        "confidence": 0.5,
+        "recommendation": "CONDITIONAL",
+        "agents_count": 1,
+        "consensus_timestamp": "2026-12-22T05:00:03.161653+00:00"
+      },
+      "final_consensus": {
+        "algorithm": "weighted_combination",
+        "weighted_score": 0.5,
+        "combined_confidence": 0.5,
+        "decision": "ACCEPT",
+        "weights": {
+          "initial_consensus": 0.4,
+          "deep_intelligence": 0.6
+        },
+        "timestamp": "2026-12-22T05:00:03.161655+00:00"
+      },
+      "article_type": "article"
+    },
+    {
+      "article_id": "2470062520db80e8eff45148e8ff465c",
+      "title": "Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX",
+      "source": "nvidia_developer",
+      "url": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/",
+      "published_date": "2026-12-17T16:00:00+00:00",
+      "category": "Industry",
+      "description": "Diffusion models power many generative visual AI applications, including text-to-image, image editing, and video restoration. When a diffusion workload runs on...",
+      "author": "Victor Stone",
+      "content": "Diffusion models power many generative visual AI applications, including text-to-image, image editing, and video restoration. When a diffusion workload runs on...",
+      "consensus_multi_dimensional_score": {
+        "relevance_score": 0.88,
+        "quality_score": 0.82,
+        "novelty_score": 0.75,
+        "impact_score": 0.9,
+        "overall_score": 0.8365,
+        "confidence_mean": 0.84
+      },
+      "combined_deep_intelligence": {
+        "analysis": {
+          "fact_verification": {
+            "verified_claims": [],
+            "unverified_claims": [],
+            "fact_check_confidence": 0.7
+          },
+          "bias_detection": {
+            "bias_indicators": [],
+            "bias_detection_score": 0.3
+          },
+          "credibility_assessment": {
+            "credibility_factors": [],
+            "credibility_score": 0.7
+          },
+          "impact_analysis": {
+            "impact_areas": [],
+            "impact_potential": 0.5
+          },
+          "synthesis": {
+            "key_insights": [],
+            "risk_factors": [],
+            "enhancement_suggestions": []
+          }
+        },
+        "score": 0.5,
+        "confidence": 0.5,
+        "recommendation": "CONDITIONAL",
+        "agents_count": 1,
+        "consensus_timestamp": "2026-12-22T05:00:03.157902+00:00"
+      },
+      "final_consensus": {
+        "algorithm": "weighted_combination",
+        "weighted_score": 0.5,
+        "combined_confidence": 0.5,
+        "decision": "ACCEPT",
+        "weights": {
+          "initial_consensus": 0.4,
+          "deep_intelligence": 0.6
+        },
+        "timestamp": "2026-12-22T05:00:03.157904+00:00"
+      },
+      "article_type": "article"
+    },
+    {
+      "article_id": "72cec8230e7247e8d8c592c443f6e7f8",
+      "title": "OpenAI’s GPT-Live-1.2 Lets ChatGPT See, Listen, and Talk in Real-Time",
+      "source": "analytics_india_magazine",
+      "url": "https://analyticsindiamag.com/ai-news/openai-launches-gpt-live-12-a-model-that-can-see-listen-and-respond-simultaneously",
+      "published_date": "2026-12-19T13:38:06+00:00",
+      "category": "Industry",
+      "description": "OpenAI's new model introduces native full-duplex video capabilities, extending the audio architecture of its predecessor, GPT-Live-1, to visual inputs.",
+      "author": "Siddharth Jindal",
+      "content": "OpenAI's new model introduces native full-duplex video capabilities, extending the audio architecture of its predecessor, GPT-Live-1, to visual inputs.",
       "consensus_multi_dimensional_score": {
         "relevance_score": 0.88,
         "quality_score": 0.82,
@@ -50,1098 +918,41 @@
           }
         },
         "score": 0.82,
-        "confidence": 0.88,
+        "confidence": 0.9,
         "recommendation": "ACCEPT",
         "agents_count": 1,
-        "consensus_timestamp": "2026-12-22T00:14:51.163984+00:00"
+        "consensus_timestamp": "2026-12-22T05:00:03.159891+00:00"
       },
       "final_consensus": {
         "algorithm": "weighted_combination",
         "weighted_score": 0.692,
-        "combined_confidence": 0.728,
-        "decision": "ACCEPT",
-        "weights": {
-          "initial_consensus": 0.4,
-          "deep_intelligence": 0.6
-        },
-        "timestamp": "2026-12-22T00:14:51.163986+00:00"
-      },
-      "article_type": "headline"
-    },
-    {
-      "article_id": "6cb273d6da226b8e0bef4648df5e89d2",
-      "title": "Tiny wires that outperform copper could revolutionize computer chips",
-      "source": "sciencedaily_robotics",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261213004654.htm",
-      "published_date": "2026-12-14T11:31:17+00:00",
-      "category": "Open Source",
-      "description": "Stanford researchers have discovered that niobium phosphide becomes better at conducting electricity as it shrinks, defying the limitations of conventional copper wiring. The breakthrough could unlock a new generation of smaller, more powerful, and energy-efficient computer chips.",
-      "author": "",
-      "content": "Stanford researchers have discovered that niobium phosphide becomes better at conducting electricity as it shrinks, defying the limitations of conventional copper wiring. The breakthrough could unlock a new generation of smaller, more powerful, and energy-efficient computer chips.",
-      "consensus_multi_dimensional_score": {
-        "relevance_score": 0.92,
-        "quality_score": 0.86,
-        "novelty_score": 0.89,
-        "impact_score": 0.88,
-        "overall_score": 0.8895000000000001,
-        "confidence_mean": 0.93
-      },
-      "combined_deep_intelligence": {
-        "analysis": {
-          "fact_verification": {
-            "verified_claims": [],
-            "unverified_claims": [],
-            "fact_check_confidence": 0.7
-          },
-          "bias_detection": {
-            "bias_indicators": [],
-            "bias_detection_score": 0.3
-          },
-          "credibility_assessment": {
-            "credibility_factors": [],
-            "credibility_score": 0.7
-          },
-          "impact_analysis": {
-            "impact_areas": [],
-            "impact_potential": 0.5
-          },
-          "synthesis": {
-            "key_insights": [],
-            "risk_factors": [],
-            "enhancement_suggestions": []
-          }
-        },
-        "score": 0.5,
-        "confidence": 0.5,
-        "recommendation": "CONDITIONAL",
-        "agents_count": 1,
-        "consensus_timestamp": "2026-12-22T00:14:51.174375+00:00"
-      },
-      "final_consensus": {
-        "algorithm": "weighted_combination",
-        "weighted_score": 0.5,
-        "combined_confidence": 0.5,
-        "decision": "ACCEPT",
-        "weights": {
-          "initial_consensus": 0.4,
-          "deep_intelligence": 0.6
-        },
-        "timestamp": "2026-12-22T00:14:51.174377+00:00"
-      },
-      "article_type": "article"
-    },
-    {
-      "article_id": "963719f481efb5a156c32518ab9f0ffb",
-      "title": "Upgrading from TensorFlow Lite to LiteRT for faster, smaller, more capable apps",
-      "source": "tensorflow_blog",
-      "url": "https://blog.tensorflow.org/2026/12/upgrading-from-tensorflow-lite-to.html",
-      "published_date": "2026-12-18T17:00:00+00:00",
-      "category": "Open Source",
-      "description": "Posted By the TensorFlow TeamSince 2017, TensorFlow Lite has helped developers ship on-device ML to billions of devices. In 2024, TensorFlow Lite became LiteRT, and upgrading gives your app faster GPU inference, access to dedicated neural processing units (NPUs), and a modern pipeline for running PyTorch models and LLMs on-device.Making the change is easier than you might expect. Most .tflite models run unchanged. When you're ready for GPU and NPU acceleration, the LiteRT agent skill for...",
-      "author": "Rodney Witcher (noreply@blogger.com)",
-      "content": "Posted By the TensorFlow TeamSince 2017, TensorFlow Lite has helped developers ship on-device ML to billions of devices. In 2024, TensorFlow Lite became LiteRT, and upgrading gives your app faster GPU inference, access to dedicated neural processing units (NPUs), and a modern pipeline for running PyTorch models and LLMs on-device.Making the change is easier than you might expect. Most .tflite models run unchanged. When you're ready for GPU and NPU acceleration, the LiteRT agent skill for...",
-      "consensus_multi_dimensional_score": {
-        "relevance_score": 0.92,
-        "quality_score": 0.88,
-        "novelty_score": 0.81,
-        "impact_score": 0.85,
-        "overall_score": 0.8685,
-        "confidence_mean": 0.9
-      },
-      "combined_deep_intelligence": {
-        "analysis": {
-          "fact_verification": {
-            "verified_claims": [],
-            "unverified_claims": [],
-            "fact_check_confidence": 0.7
-          },
-          "bias_detection": {
-            "bias_indicators": [],
-            "bias_detection_score": 0.3
-          },
-          "credibility_assessment": {
-            "credibility_factors": [],
-            "credibility_score": 0.7
-          },
-          "impact_analysis": {
-            "impact_areas": [],
-            "impact_potential": 0.5
-          },
-          "synthesis": {
-            "key_insights": [],
-            "risk_factors": [],
-            "enhancement_suggestions": []
-          }
-        },
-        "score": 0.5,
-        "confidence": 0.5,
-        "recommendation": "CONDITIONAL",
-        "agents_count": 1,
-        "consensus_timestamp": "2026-12-22T00:14:51.172310+00:00"
-      },
-      "final_consensus": {
-        "algorithm": "weighted_combination",
-        "weighted_score": 0.5,
-        "combined_confidence": 0.5,
-        "decision": "ACCEPT",
-        "weights": {
-          "initial_consensus": 0.4,
-          "deep_intelligence": 0.6
-        },
-        "timestamp": "2026-12-22T00:14:51.172312+00:00"
-      },
-      "article_type": "article"
-    },
-    {
-      "article_id": "64e23df8207a0967904bcc3d73b16785",
-      "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "source": "openai_blog",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "published_date": "2026-12-18T08:00:00+00:00",
-      "category": "Industry",
-      "description": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-      "author": "",
-      "content": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-      "consensus_multi_dimensional_score": {
-        "relevance_score": 0.9,
-        "quality_score": 0.85,
-        "novelty_score": 0.8,
-        "impact_score": 0.95,
-        "overall_score": 0.8725,
-        "confidence_mean": 0.93
-      },
-      "combined_deep_intelligence": {
-        "analysis": {
-          "fact_verification": {
-            "verified_claims": [],
-            "unverified_claims": [],
-            "fact_check_confidence": 0.5
-          },
-          "bias_detection": {
-            "bias_indicators": [],
-            "bias_detection_score": 0.5
-          },
-          "credibility_assessment": {
-            "credibility_factors": [],
-            "credibility_score": 0.5
-          },
-          "impact_analysis": {
-            "impact_areas": [],
-            "impact_potential": 0.5
-          },
-          "synthesis": {
-            "key_insights": [],
-            "risk_factors": [],
-            "enhancement_suggestions": []
-          }
-        },
-        "score": 0.85,
-        "confidence": 0.9,
-        "recommendation": "ACCEPT",
-        "agents_count": 1,
-        "consensus_timestamp": "2026-12-22T00:14:51.162530+00:00"
-      },
-      "final_consensus": {
-        "algorithm": "weighted_combination",
-        "weighted_score": 0.71,
         "combined_confidence": 0.74,
         "decision": "ACCEPT",
         "weights": {
           "initial_consensus": 0.4,
           "deep_intelligence": 0.6
         },
-        "timestamp": "2026-12-22T00:14:51.162532+00:00"
+        "timestamp": "2026-12-22T05:00:03.159893+00:00"
       },
       "article_type": "article"
     },
     {
-      "article_id": "075647df361034f9bcccbcff2df9dc0a",
-      "title": "Databricks raises $4B following latest revenue growth milestone",
-      "source": "siliconangle_bigdata",
-      "url": "https://siliconangle.com/2026/12/16/databricks-raises-4b-following-latest-revenue-growth-milestone/",
-      "published_date": "2026-12-16T23:35:39+00:00",
-      "category": "Industry",
-      "description": "Databricks Inc. today announced that it has raised $4 billion in funding at a $236 billion valuation. The investment comes just four months after the company’s previous multibillion-dollar round. Databricks disclosed at the time that its annualized recurring revenue topped $7 billion before the raise. According to the software maker, its ARR now exceeds $8 billion […] The post Databricks raises $4B following latest revenue growth milestone appeared first on SiliconANGLE.",
-      "author": "Maria Deutscher",
-      "content": "Databricks Inc. today announced that it has raised $4 billion in funding at a $236 billion valuation. The investment comes just four months after the company’s previous multibillion-dollar round. Databricks disclosed at the time that its annualized recurring revenue topped $7 billion before the raise. According to the software maker, its ARR now exceeds $8 billion […] The post Databricks raises $4B following latest revenue growth milestone appeared first on SiliconANGLE.",
-      "consensus_multi_dimensional_score": {
-        "relevance_score": 0.88,
-        "quality_score": 0.85,
-        "novelty_score": 0.8,
-        "impact_score": 0.93,
-        "overall_score": 0.8625000000000002,
-        "confidence_mean": 0.88
-      },
-      "combined_deep_intelligence": {
-        "analysis": {
-          "fact_verification": {
-            "verified_claims": [],
-            "unverified_claims": [],
-            "fact_check_confidence": 0.7
-          },
-          "bias_detection": {
-            "bias_indicators": [],
-            "bias_detection_score": 0.3
-          },
-          "credibility_assessment": {
-            "credibility_factors": [],
-            "credibility_score": 0.7
-          },
-          "impact_analysis": {
-            "impact_areas": [],
-            "impact_potential": 0.5
-          },
-          "synthesis": {
-            "key_insights": [],
-            "risk_factors": [],
-            "enhancement_suggestions": []
-          }
-        },
-        "score": 0.5,
-        "confidence": 0.5,
-        "recommendation": "CONDITIONAL",
-        "agents_count": 1,
-        "consensus_timestamp": "2026-12-22T00:14:51.168227+00:00"
-      },
-      "final_consensus": {
-        "algorithm": "weighted_combination",
-        "weighted_score": 0.5,
-        "combined_confidence": 0.5,
-        "decision": "ACCEPT",
-        "weights": {
-          "initial_consensus": 0.4,
-          "deep_intelligence": 0.6
-        },
-        "timestamp": "2026-12-22T00:14:51.168229+00:00"
-      },
-      "article_type": "article"
-    },
-    {
-      "article_id": "87f701a2c2a5f26e8b9bc4c36c947bd7",
-      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "source": "openai_blog",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "published_date": "2026-12-21T00:00:00+00:00",
-      "category": "Industry",
-      "description": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-      "author": "",
-      "content": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-      "consensus_multi_dimensional_score": {
-        "relevance_score": 0.9,
-        "quality_score": 0.85,
-        "novelty_score": 0.75,
-        "impact_score": 0.9,
-        "overall_score": 0.8500000000000001,
-        "confidence_mean": 0.92
-      },
-      "combined_deep_intelligence": {
-        "analysis": {
-          "fact_verification": {
-            "verified_claims": [],
-            "unverified_claims": [],
-            "fact_check_confidence": 0.5
-          },
-          "bias_detection": {
-            "bias_indicators": [],
-            "bias_detection_score": 0.5
-          },
-          "credibility_assessment": {
-            "credibility_factors": [],
-            "credibility_score": 0.5
-          },
-          "impact_analysis": {
-            "impact_areas": [],
-            "impact_potential": 0.5
-          },
-          "synthesis": {
-            "key_insights": [],
-            "risk_factors": [],
-            "enhancement_suggestions": []
-          }
-        },
-        "score": 0.73,
-        "confidence": 0.8,
-        "recommendation": "CONDITIONAL",
-        "agents_count": 1,
-        "consensus_timestamp": "2026-12-22T00:14:51.162402+00:00"
-      },
-      "final_consensus": {
-        "algorithm": "weighted_combination",
-        "weighted_score": 0.638,
-        "combined_confidence": 0.6799999999999999,
-        "decision": "ACCEPT",
-        "weights": {
-          "initial_consensus": 0.4,
-          "deep_intelligence": 0.6
-        },
-        "timestamp": "2026-12-22T00:14:51.162404+00:00"
-      },
-      "article_type": "article"
-    },
-    {
-      "article_id": "074d32acf2d14d249d88cb8c4ddb11c3",
-      "title": "Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications",
-      "source": "azure_ai_blog",
-      "url": "https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/",
-      "published_date": "2026-12-09T18:00:00+00:00",
-      "category": "Industry",
-      "description": "Azure Storage is becoming the memory for AI. See what we announced at Microsoft Ignite 2026, from Azure Blob Storage Turbo tier and Blob over RDMA for GPUs to durable agent memory, Azure Elastic SAN Next Generation, and Azure Files scale for cloud-native and mission-critical workloads. The post Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications appeared first on Microsoft Azure Blog.",
-      "author": "Aung Oo",
-      "content": "Azure Storage is becoming the memory for AI. See what we announced at Microsoft Ignite 2026, from Azure Blob Storage Turbo tier and Blob over RDMA for GPUs to durable agent memory, Azure Elastic SAN Next Generation, and Azure Files scale for cloud-native and mission-critical workloads. The post Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications appeared first on Microsoft Azure Blog.",
-      "consensus_multi_dimensional_score": {
-        "relevance_score": 0.9,
-        "quality_score": 0.85,
-        "novelty_score": 0.75,
-        "impact_score": 0.9,
-        "overall_score": 0.8500000000000001,
-        "confidence_mean": 0.86
-      },
-      "combined_deep_intelligence": {
-        "analysis": {
-          "fact_verification": {
-            "verified_claims": [],
-            "unverified_claims": [],
-            "fact_check_confidence": 0.5
-          },
-          "bias_detection": {
-            "bias_indicators": [],
-            "bias_detection_score": 0.5
-          },
-          "credibility_assessment": {
-            "credibility_factors": [],
-            "credibility_score": 0.5
-          },
-          "impact_analysis": {
-            "impact_areas": [],
-            "impact_potential": 0.5
-          },
-          "synthesis": {
-            "key_insights": [],
-            "risk_factors": [],
-            "enhancement_suggestions": []
-          }
-        },
-        "score": 0.82,
-        "confidence": 0.86,
-        "recommendation": "ACCEPT",
-        "agents_count": 1,
-        "consensus_timestamp": "2026-12-22T00:14:51.163150+00:00"
-      },
-      "final_consensus": {
-        "algorithm": "weighted_combination",
-        "weighted_score": 0.692,
-        "combined_confidence": 0.716,
-        "decision": "ACCEPT",
-        "weights": {
-          "initial_consensus": 0.4,
-          "deep_intelligence": 0.6
-        },
-        "timestamp": "2026-12-22T00:14:51.163153+00:00"
-      },
-      "article_type": "article"
-    },
-    {
-      "article_id": "3782a15c900168d1ec0c4a7e41b642e9",
-      "title": "Formally verifying authorization decisions with Verus",
-      "source": "amazon_science",
-      "url": "https://www.amazon.science/blog/formally-verifying-authorization-decisions-with-verus",
-      "published_date": "2026-12-10T19:36:37+00:00",
-      "category": "Industry",
-      "description": "Mathematically proving that the Amazon Web Services authorization service does what it’s supposed to not only prevents bugs but enables more aggressive optimization and greater design flexibility.",
-      "author": "",
-      "content": "Mathematically proving that the Amazon Web Services authorization service does what it’s supposed to not only prevents bugs but enables more aggressive optimization and greater design flexibility.",
-      "consensus_multi_dimensional_score": {
-        "relevance_score": 0.87,
-        "quality_score": 0.86,
-        "novelty_score": 0.77,
-        "impact_score": 0.91,
-        "overall_score": 0.8505,
-        "confidence_mean": 0.87
-      },
-      "combined_deep_intelligence": {
-        "analysis": {
-          "fact_verification": {
-            "verified_claims": [],
-            "unverified_claims": [],
-            "fact_check_confidence": 0.7
-          },
-          "bias_detection": {
-            "bias_indicators": [],
-            "bias_detection_score": 0.3
-          },
-          "credibility_assessment": {
-            "credibility_factors": [],
-            "credibility_score": 0.7
-          },
-          "impact_analysis": {
-            "impact_areas": [],
-            "impact_potential": 0.5
-          },
-          "synthesis": {
-            "key_insights": [],
-            "risk_factors": [],
-            "enhancement_suggestions": []
-          }
-        },
-        "score": 0.5,
-        "confidence": 0.5,
-        "recommendation": "CONDITIONAL",
-        "agents_count": 1,
-        "consensus_timestamp": "2026-12-22T00:14:51.165812+00:00"
-      },
-      "final_consensus": {
-        "algorithm": "weighted_combination",
-        "weighted_score": 0.5,
-        "combined_confidence": 0.5,
-        "decision": "ACCEPT",
-        "weights": {
-          "initial_consensus": 0.4,
-          "deep_intelligence": 0.6
-        },
-        "timestamp": "2026-12-22T00:14:51.165814+00:00"
-      },
-      "article_type": "article"
-    },
-    {
-      "article_id": "2af1e0d9cd19abe946c0bf6eb4ef1312",
-      "title": "A stunning breakthrough could transform video calls into lifelike 3D holograms",
-      "source": "sciencedaily_robotics",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261211205619.htm",
-      "published_date": "2026-12-20T02:44:26+00:00",
-      "category": "Open Source",
-      "description": "Scientists have developed a real-time holographic communication system that captures and reproduces actual light waves rather than relying on computer-generated 3D approximations. The breakthrough could pave the way for remarkably lifelike holographic video calls and remote interactions that feel more like being there in person.",
-      "author": "",
-      "content": "Scientists have developed a real-time holographic communication system that captures and reproduces actual light waves rather than relying on computer-generated 3D approximations. The breakthrough could pave the way for remarkably lifelike holographic video calls and remote interactions that feel more like being there in person.",
-      "consensus_multi_dimensional_score": {
-        "relevance_score": 0.9,
-        "quality_score": 0.82,
-        "novelty_score": 0.84,
-        "impact_score": 0.87,
-        "overall_score": 0.859,
-        "confidence_mean": 0.91
-      },
-      "combined_deep_intelligence": {
-        "analysis": {
-          "fact_verification": {
-            "verified_claims": [],
-            "unverified_claims": [],
-            "fact_check_confidence": 0.7
-          },
-          "bias_detection": {
-            "bias_indicators": [],
-            "bias_detection_score": 0.3
-          },
-          "credibility_assessment": {
-            "credibility_factors": [],
-            "credibility_score": 0.7
-          },
-          "impact_analysis": {
-            "impact_areas": [],
-            "impact_potential": 0.5
-          },
-          "synthesis": {
-            "key_insights": [],
-            "risk_factors": [],
-            "enhancement_suggestions": []
-          }
-        },
-        "score": 0.5,
-        "confidence": 0.5,
-        "recommendation": "CONDITIONAL",
-        "agents_count": 1,
-        "consensus_timestamp": "2026-12-22T00:14:51.174441+00:00"
-      },
-      "final_consensus": {
-        "algorithm": "weighted_combination",
-        "weighted_score": 0.5,
-        "combined_confidence": 0.5,
-        "decision": "ACCEPT",
-        "weights": {
-          "initial_consensus": 0.4,
-          "deep_intelligence": 0.6
-        },
-        "timestamp": "2026-12-22T00:14:51.174443+00:00"
-      },
-      "article_type": "article"
-    },
-    {
-      "article_id": "08b65000989881a776b2b5d2e3cdc6d3",
-      "title": "A 72-year-old invention could unlock more powerful quantum computers",
-      "source": "sciencedaily_ai",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261215010444.htm",
-      "published_date": "2026-12-19T14:11:11+00:00",
-      "category": "Open Source",
-      "description": "A nearly forgotten technology invented before the laser could help overcome one of quantum computing’s biggest challenges. Scientists have developed a diamond-based microwave amplifier that boosts faint signals more than 1,000-fold while adding remarkably little noise. The device overcomes several limitations of existing amplifiers, potentially making quantum computers more accurate, reliable, and scalable.",
-      "author": "",
-      "content": "A nearly forgotten technology invented before the laser could help overcome one of quantum computing’s biggest challenges. Scientists have developed a diamond-based microwave amplifier that boosts faint signals more than 1,000-fold while adding remarkably little noise. The device overcomes several limitations of existing amplifiers, potentially making quantum computers more accurate, reliable, and scalable.",
-      "consensus_multi_dimensional_score": {
-        "relevance_score": 0.88,
-        "quality_score": 0.84,
-        "novelty_score": 0.82,
-        "impact_score": 0.86,
-        "overall_score": 0.851,
-        "confidence_mean": 0.94
-      },
-      "combined_deep_intelligence": {
-        "analysis": {
-          "fact_verification": {
-            "verified_claims": [],
-            "unverified_claims": [],
-            "fact_check_confidence": 0.7
-          },
-          "bias_detection": {
-            "bias_indicators": [],
-            "bias_detection_score": 0.3
-          },
-          "credibility_assessment": {
-            "credibility_factors": [],
-            "credibility_score": 0.7
-          },
-          "impact_analysis": {
-            "impact_areas": [],
-            "impact_potential": 0.5
-          },
-          "synthesis": {
-            "key_insights": [],
-            "risk_factors": [],
-            "enhancement_suggestions": []
-          }
-        },
-        "score": 0.5,
-        "confidence": 0.5,
-        "recommendation": "CONDITIONAL",
-        "agents_count": 1,
-        "consensus_timestamp": "2026-12-22T00:14:51.174670+00:00"
-      },
-      "final_consensus": {
-        "algorithm": "weighted_combination",
-        "weighted_score": 0.5,
-        "combined_confidence": 0.5,
-        "decision": "ACCEPT",
-        "weights": {
-          "initial_consensus": 0.4,
-          "deep_intelligence": 0.6
-        },
-        "timestamp": "2026-12-22T00:14:51.174672+00:00"
-      },
-      "article_type": "article"
-    },
-    {
-      "article_id": "474d4100926479a4363d9cf3d279347c",
-      "title": "Trusting the bytes: Automated formal verification at the machine code level",
-      "source": "amazon_science",
-      "url": "https://www.amazon.science/blog/trusting-the-bytes-automated-formal-verification-at-the-machine-code-level",
-      "published_date": "2026-12-16T21:39:50+00:00",
-      "category": "Industry",
-      "description": "LLMs are transforming formal verification into a tool that can validate code quickly and at scale, at both programming-language and machine level.",
-      "author": "",
-      "content": "LLMs are transforming formal verification into a tool that can validate code quickly and at scale, at both programming-language and machine level.",
-      "consensus_multi_dimensional_score": {
-        "relevance_score": 0.88,
-        "quality_score": 0.85,
-        "novelty_score": 0.74,
-        "impact_score": 0.9,
-        "overall_score": 0.8415,
-        "confidence_mean": 0.86
-      },
-      "combined_deep_intelligence": {
-        "analysis": {
-          "fact_verification": {
-            "verified_claims": [],
-            "unverified_claims": [],
-            "fact_check_confidence": 0.7
-          },
-          "bias_detection": {
-            "bias_indicators": [],
-            "bias_detection_score": 0.3
-          },
-          "credibility_assessment": {
-            "credibility_factors": [],
-            "credibility_score": 0.7
-          },
-          "impact_analysis": {
-            "impact_areas": [],
-            "impact_potential": 0.5
-          },
-          "synthesis": {
-            "key_insights": [],
-            "risk_factors": [],
-            "enhancement_suggestions": []
-          }
-        },
-        "score": 0.5,
-        "confidence": 0.5,
-        "recommendation": "CONDITIONAL",
-        "agents_count": 1,
-        "consensus_timestamp": "2026-12-22T00:14:51.165709+00:00"
-      },
-      "final_consensus": {
-        "algorithm": "weighted_combination",
-        "weighted_score": 0.5,
-        "combined_confidence": 0.5,
-        "decision": "ACCEPT",
-        "weights": {
-          "initial_consensus": 0.4,
-          "deep_intelligence": 0.6
-        },
-        "timestamp": "2026-12-22T00:14:51.165711+00:00"
-      },
-      "article_type": "article"
-    },
-    {
-      "article_id": "a8778c61e54d3385fcca1fd4bb507b49",
-      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-      "source": "deepmind_research",
-      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-      "published_date": "2026-12-10T13:59:25+00:00",
-      "category": "Industry",
-      "description": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
-      "author": "",
-      "content": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
-      "consensus_multi_dimensional_score": {
-        "relevance_score": 0.9,
-        "quality_score": 0.84,
-        "novelty_score": 0.7,
-        "impact_score": 0.92,
-        "overall_score": 0.8390000000000001,
-        "confidence_mean": 0.85
-      },
-      "combined_deep_intelligence": {
-        "analysis": {
-          "fact_verification": {
-            "verified_claims": [],
-            "unverified_claims": [],
-            "fact_check_confidence": 0.7
-          },
-          "bias_detection": {
-            "bias_indicators": [],
-            "bias_detection_score": 0.3
-          },
-          "credibility_assessment": {
-            "credibility_factors": [],
-            "credibility_score": 0.7
-          },
-          "impact_analysis": {
-            "impact_areas": [],
-            "impact_potential": 0.5
-          },
-          "synthesis": {
-            "key_insights": [],
-            "risk_factors": [],
-            "enhancement_suggestions": []
-          }
-        },
-        "score": 0.5,
-        "confidence": 0.5,
-        "recommendation": "CONDITIONAL",
-        "agents_count": 1,
-        "consensus_timestamp": "2026-12-22T00:14:51.165573+00:00"
-      },
-      "final_consensus": {
-        "algorithm": "weighted_combination",
-        "weighted_score": 0.5,
-        "combined_confidence": 0.5,
-        "decision": "ACCEPT",
-        "weights": {
-          "initial_consensus": 0.4,
-          "deep_intelligence": 0.6
-        },
-        "timestamp": "2026-12-22T00:14:51.165575+00:00"
-      },
-      "article_type": "article"
-    },
-    {
-      "article_id": "c0e28901ebcd78258ca18320bc37d212",
-      "title": "DARPA Lift Challenge doubles the stakes",
-      "source": "darpa_ai_research",
-      "url": "https://www.darpa.mil/news/2026/lift-challenge-2-prizes",
-      "published_date": "2026-12-16T19:08:24+00:00",
-      "category": "Government",
-      "description": "$13 million in prizes to revolutionize vertical-lift aviation.",
-      "author": "outreach@darpa.mil",
-      "content": "$13 million in prizes to revolutionize vertical-lift aviation.",
-      "consensus_multi_dimensional_score": {
-        "relevance_score": 0.9,
-        "quality_score": 0.82,
-        "novelty_score": 0.75,
-        "impact_score": 0.92,
-        "overall_score": 0.8465,
-        "confidence_mean": 0.88
-      },
-      "combined_deep_intelligence": {
-        "analysis": {
-          "fact_verification": {
-            "verified_claims": [],
-            "unverified_claims": [],
-            "fact_check_confidence": 0.5
-          },
-          "bias_detection": {
-            "bias_indicators": [],
-            "bias_detection_score": 0.5
-          },
-          "credibility_assessment": {
-            "credibility_factors": [],
-            "credibility_score": 0.5
-          },
-          "impact_analysis": {
-            "impact_areas": [],
-            "impact_potential": 0.5
-          },
-          "synthesis": {
-            "key_insights": [],
-            "risk_factors": [],
-            "enhancement_suggestions": []
-          }
-        },
-        "score": 0.77,
-        "confidence": 0.84,
-        "recommendation": "ACCEPT",
-        "agents_count": 1,
-        "consensus_timestamp": "2026-12-22T00:14:51.161857+00:00"
-      },
-      "final_consensus": {
-        "algorithm": "weighted_combination",
-        "weighted_score": 0.6619999999999999,
-        "combined_confidence": 0.704,
-        "decision": "ACCEPT",
-        "weights": {
-          "initial_consensus": 0.4,
-          "deep_intelligence": 0.6
-        },
-        "timestamp": "2026-12-22T00:14:51.161859+00:00"
-      },
-      "article_type": "article"
-    },
-    {
-      "article_id": "b368a70a14c8575ae08d0b733a4c40d7",
-      "title": "PyTorch 2.16 Release Blog",
-      "source": "pytorch_blog",
-      "url": "https://pytorch.org/blog/pytorch-2-16-release-blog/",
-      "published_date": "2026-12-17T17:45:48+00:00",
-      "category": "Open Source",
-      "description": "We are excited to announce the release of PyTorch® 2.16 (release notes)! The PyTorch 2.16 release features the following changes: Mooncake support in torch.distributed._transport, the new Mooncake backend can connect... The post PyTorch 2.16 Release Blog appeared first on PyTorch.",
-      "author": "PyTorch Foundation",
-      "content": "We are excited to announce the release of PyTorch® 2.16 (release notes)! The PyTorch 2.16 release features the following changes: Mooncake support in torch.distributed._transport, the new Mooncake backend can connect... The post PyTorch 2.16 Release Blog appeared first on PyTorch.",
-      "consensus_multi_dimensional_score": {
-        "relevance_score": 0.88,
-        "quality_score": 0.85,
-        "novelty_score": 0.72,
-        "impact_score": 0.9,
-        "overall_score": 0.8365000000000001,
-        "confidence_mean": 0.93
-      },
-      "combined_deep_intelligence": {
-        "analysis": {
-          "fact_verification": {
-            "verified_claims": [],
-            "unverified_claims": [],
-            "fact_check_confidence": 0.7
-          },
-          "bias_detection": {
-            "bias_indicators": [],
-            "bias_detection_score": 0.3
-          },
-          "credibility_assessment": {
-            "credibility_factors": [],
-            "credibility_score": 0.7
-          },
-          "impact_analysis": {
-            "impact_areas": [],
-            "impact_potential": 0.5
-          },
-          "synthesis": {
-            "key_insights": [],
-            "risk_factors": [],
-            "enhancement_suggestions": []
-          }
-        },
-        "score": 0.5,
-        "confidence": 0.5,
-        "recommendation": "CONDITIONAL",
-        "agents_count": 1,
-        "consensus_timestamp": "2026-12-22T00:14:51.172083+00:00"
-      },
-      "final_consensus": {
-        "algorithm": "weighted_combination",
-        "weighted_score": 0.5,
-        "combined_confidence": 0.5,
-        "decision": "ACCEPT",
-        "weights": {
-          "initial_consensus": 0.4,
-          "deep_intelligence": 0.6
-        },
-        "timestamp": "2026-12-22T00:14:51.172085+00:00"
-      },
-      "article_type": "article"
-    },
-    {
-      "article_id": "5e00650b8a2560b8f41978f8a39daeea",
-      "title": "From better models to faster inference with Etched",
-      "source": "openai_blog",
-      "url": "https://openai.com/index/faster-inference-with-etched",
-      "published_date": "2026-12-18T00:00:00+00:00",
-      "category": "Industry",
-      "description": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-      "author": "",
-      "content": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-      "consensus_multi_dimensional_score": {
-        "relevance_score": 0.88,
-        "quality_score": 0.84,
-        "novelty_score": 0.68,
-        "impact_score": 0.9,
-        "overall_score": 0.8240000000000001,
-        "confidence_mean": 0.9
-      },
-      "combined_deep_intelligence": {
-        "analysis": {
-          "fact_verification": {
-            "verified_claims": [],
-            "unverified_claims": [],
-            "fact_check_confidence": 0.5
-          },
-          "bias_detection": {
-            "bias_indicators": [],
-            "bias_detection_score": 0.5
-          },
-          "credibility_assessment": {
-            "credibility_factors": [],
-            "credibility_score": 0.5
-          },
-          "impact_analysis": {
-            "impact_areas": [],
-            "impact_potential": 0.5
-          },
-          "synthesis": {
-            "key_insights": [],
-            "risk_factors": [],
-            "enhancement_suggestions": []
-          }
-        },
-        "score": 0.78,
-        "confidence": 0.85,
-        "recommendation": "ACCEPT",
-        "agents_count": 1,
-        "consensus_timestamp": "2026-12-22T00:14:51.162630+00:00"
-      },
-      "final_consensus": {
-        "algorithm": "weighted_combination",
-        "weighted_score": 0.6679999999999999,
-        "combined_confidence": 0.71,
-        "decision": "ACCEPT",
-        "weights": {
-          "initial_consensus": 0.4,
-          "deep_intelligence": 0.6
-        },
-        "timestamp": "2026-12-22T00:14:51.162633+00:00"
-      },
-      "article_type": "article"
-    },
-    {
-      "article_id": "85a7426fa3ffc8ad0f1c63272116c136",
-      "title": "Generative Prompting with Diffusion for Recurring-Domain Continual Adaptation",
-      "source": "arxiv_cs_lg",
-      "url": "https://arxiv.org/abs/2612.29596",
-      "published_date": "2026-12-21T05:00:00+00:00",
-      "category": "Research",
-      "description": "arXiv:2612.29596v1 Announce Type: new Abstract: Continual Test-time Adaptation (TTA) addresses sequential out-of-distribution scenarios with unlabeled data but overlooks long-term and recurring in-distribution aspects of the real world. Therefore, we introduce Lifelong Continual Adaptation, which enables models to efficiently retrieve domain-specific knowledge when encountering in-distribution data streams with sequential and recurring domains. We found that optimization-based Continual TTA...",
-      "author": "Ziqiang Wang, Li Gu, Zhixiang Chi, Zhi Liu, Konstantinos N Plataniotis, Yang Wang",
-      "content": "arXiv:2612.29596v1 Announce Type: new Abstract: Continual Test-time Adaptation (TTA) addresses sequential out-of-distribution scenarios with unlabeled data but overlooks long-term and recurring in-distribution aspects of the real world. Therefore, we introduce Lifelong Continual Adaptation, which enables models to efficiently retrieve domain-specific knowledge when encountering in-distribution data streams with sequential and recurring domains. We found that optimization-based Continual TTA...",
-      "consensus_multi_dimensional_score": {
-        "relevance_score": 0.9,
-        "quality_score": 0.87,
-        "novelty_score": 0.78,
-        "impact_score": 0.88,
-        "overall_score": 0.8585000000000002,
-        "confidence_mean": 0.92
-      },
-      "combined_deep_intelligence": {
-        "analysis": {
-          "fact_verification": {
-            "verified_claims": [],
-            "unverified_claims": [],
-            "fact_check_confidence": 0.7
-          },
-          "bias_detection": {
-            "bias_indicators": [],
-            "bias_detection_score": 0.3
-          },
-          "credibility_assessment": {
-            "credibility_factors": [],
-            "credibility_score": 0.7
-          },
-          "impact_analysis": {
-            "impact_areas": [],
-            "impact_potential": 0.5
-          },
-          "synthesis": {
-            "key_insights": [],
-            "risk_factors": [],
-            "enhancement_suggestions": []
-          }
-        },
-        "score": 0.5,
-        "confidence": 0.5,
-        "recommendation": "CONDITIONAL",
-        "agents_count": 1,
-        "consensus_timestamp": "2026-12-22T00:14:51.176215+00:00"
-      },
-      "final_consensus": {
-        "algorithm": "weighted_combination",
-        "weighted_score": 0.5,
-        "combined_confidence": 0.5,
-        "decision": "ACCEPT",
-        "weights": {
-          "initial_consensus": 0.4,
-          "deep_intelligence": 0.6
-        },
-        "timestamp": "2026-12-22T00:14:51.176217+00:00"
-      },
-      "research_quality_score": 0.8,
-      "article_type": "research"
-    },
-    {
-      "article_id": "208ab2f422676f8b90713d96076c9ab8",
-      "title": "Action-coordinate world models for precise control from offline data",
-      "source": "arxiv_cs_lg",
-      "url": "https://arxiv.org/abs/2612.29612",
-      "published_date": "2026-12-21T05:00:00+00:00",
-      "category": "Research",
-      "description": "arXiv:2612.29612v1 Announce Type: new Abstract: World models are trained to predict and then used to plan. Where the task demands precision, the two objectives come apart: a model that fits its observations can still leave the planner without a route to the target. We study tasks in which objects have to be placed precisely to maximize a signal, although their positions are never observed directly and a context both displaces them and distorts every movement. For them, we introduce...",
-      "author": "Tobias Schm\\\"ahling, Edgar Wolf, Tobias Windisch",
-      "content": "arXiv:2612.29612v1 Announce Type: new Abstract: World models are trained to predict and then used to plan. Where the task demands precision, the two objectives come apart: a model that fits its observations can still leave the planner without a route to the target. We study tasks in which objects have to be placed precisely to maximize a signal, although their positions are never observed directly and a context both displaces them and distorts every movement. For them, we introduce...",
-      "consensus_multi_dimensional_score": {
-        "relevance_score": 0.88,
-        "quality_score": 0.84,
-        "novelty_score": 0.75,
-        "impact_score": 0.85,
-        "overall_score": 0.8315,
-        "confidence_mean": 0.9
-      },
-      "combined_deep_intelligence": {
-        "analysis": {
-          "fact_verification": {
-            "verified_claims": [],
-            "unverified_claims": [],
-            "fact_check_confidence": 0.7
-          },
-          "bias_detection": {
-            "bias_indicators": [],
-            "bias_detection_score": 0.3
-          },
-          "credibility_assessment": {
-            "credibility_factors": [],
-            "credibility_score": 0.7
-          },
-          "impact_analysis": {
-            "impact_areas": [],
-            "impact_potential": 0.5
-          },
-          "synthesis": {
-            "key_insights": [],
-            "risk_factors": [],
-            "enhancement_suggestions": []
-          }
-        },
-        "score": 0.5,
-        "confidence": 0.5,
-        "recommendation": "CONDITIONAL",
-        "agents_count": 1,
-        "consensus_timestamp": "2026-12-22T00:14:51.176249+00:00"
-      },
-      "final_consensus": {
-        "algorithm": "weighted_combination",
-        "weighted_score": 0.5,
-        "combined_confidence": 0.5,
-        "decision": "ACCEPT",
-        "weights": {
-          "initial_consensus": 0.4,
-          "deep_intelligence": 0.6
-        },
-        "timestamp": "2026-12-22T00:14:51.176250+00:00"
-      },
-      "research_quality_score": 0.8,
-      "article_type": "research"
-    },
-    {
-      "article_id": "d1c8cc660f766b640567da8a468eb967",
-      "title": "MOSAIC: Mode-Aware Prototypical NeuroSymbolic AI for Concept Learning",
-      "source": "arxiv_cs_lg",
-      "url": "https://arxiv.org/abs/2612.29621",
-      "published_date": "2026-12-21T05:00:00+00:00",
-      "category": "Research",
-      "description": "arXiv:2612.29621v1 Announce Type: new Abstract: NeuroSymbolic (NeSy) predictors need disentangled concepts to generalise robustly, yet under knowledge supervision alone they are prone to reasoning shortcuts (RSs): concept mappings that satisfy the knowledge with unintended semantics. Prototypical NeSy predictors mitigate RSs with minimal concept annotations, but ground each concept with a single prototype, which is limiting when a concept has several realisations, or modes, unknown a priori. We...",
-      "author": "Luca Andolfi, Lol\\'ezio Viora Marquet, Eleonora Giunchiglia",
-      "content": "arXiv:2612.29621v1 Announce Type: new Abstract: NeuroSymbolic (NeSy) predictors need disentangled concepts to generalise robustly, yet under knowledge supervision alone they are prone to reasoning shortcuts (RSs): concept mappings that satisfy the knowledge with unintended semantics. Prototypical NeSy predictors mitigate RSs with minimal concept annotations, but ground each concept with a single prototype, which is limiting when a concept has several realisations, or modes, unknown a priori. We...",
-      "consensus_multi_dimensional_score": {
-        "relevance_score": 0.83,
-        "quality_score": 0.8,
-        "novelty_score": 0.7,
-        "impact_score": 0.82,
-        "overall_score": 0.7879999999999999,
-        "confidence_mean": 0.87
-      },
-      "combined_deep_intelligence": {
-        "analysis": {
-          "fact_verification": {
-            "verified_claims": [],
-            "unverified_claims": [],
-            "fact_check_confidence": 0.7
-          },
-          "bias_detection": {
-            "bias_indicators": [],
-            "bias_detection_score": 0.3
-          },
-          "credibility_assessment": {
-            "credibility_factors": [],
-            "credibility_score": 0.7
-          },
-          "impact_analysis": {
-            "impact_areas": [],
-            "impact_potential": 0.5
-          },
-          "synthesis": {
-            "key_insights": [],
-            "risk_factors": [],
-            "enhancement_suggestions": []
-          }
-        },
-        "score": 0.5,
-        "confidence": 0.5,
-        "recommendation": "CONDITIONAL",
-        "agents_count": 1,
-        "consensus_timestamp": "2026-12-22T00:14:51.176315+00:00"
-      },
-      "final_consensus": {
-        "algorithm": "weighted_combination",
-        "weighted_score": 0.5,
-        "combined_confidence": 0.5,
-        "decision": "ACCEPT",
-        "weights": {
-          "initial_consensus": 0.4,
-          "deep_intelligence": 0.6
-        },
-        "timestamp": "2026-12-22T00:14:51.176316+00:00"
-      },
-      "research_quality_score": 0.8,
-      "article_type": "research"
-    },
-    {
-      "article_id": "06bd3f3b1fe85dc399f76f156f772b05",
-      "title": "Glassbox for a Black Box: Probing Small LLMs' Internal Signals for Better Verification and Reasoning",
+      "article_id": "8f53ad268713f52ce5015d1381ac85e2",
+      "title": "TriAD: A Tri-Mode Autoregressive-Diffusion Language Model",
       "source": "arxiv",
-      "url": "https://arxiv.org/abs/2612.29452",
+      "url": "https://arxiv.org/abs/2612.29567",
       "published_date": "2026-12-21T05:00:00+00:00",
       "category": "Research",
-      "description": "arXiv:2612.29452v1 Announce Type: new Abstract: Large language models (LLMs) can produce convincing reasoning traces that lead to incorrect answers. For black-box LLMs such as GPT, the internal states that may reveal such errors remain inaccessible. This raises a fundamental question: can a smaller open-weight white-box model detect an incorrect final answer by reading the reasoning traces? We introduce Glassbox, a verifier that predicts answer correctness from the internal activations of a...",
-      "author": "Mingyu Jin, Haoming Wang, Jie Cai, Woody Gan, Hui Shen, Jie Fu, Xi Ye, Mengnan Du, Jesse Thomason, Julian McAuley",
-      "content": "arXiv:2612.29452v1 Announce Type: new Abstract: Large language models (LLMs) can produce convincing reasoning traces that lead to incorrect answers. For black-box LLMs such as GPT, the internal states that may reveal such errors remain inaccessible. This raises a fundamental question: can a smaller open-weight white-box model detect an incorrect final answer by reading the reasoning traces? We introduce Glassbox, a verifier that predicts answer correctness from the internal activations of a...",
+      "description": "arXiv:2612.29567v1 Announce Type: new Abstract: Standard autoregressive (AR) decoding generates one token per sequence per forward pass, limiting throughput. Diffusion language models predict multiple tokens in parallel, but many AR-to-diffusion conversion methods rely on costly full fine-tuning. We investigate whether low-rank updates can recover diffusion performance on a frozen AR backbone. Approximating the weight updates via truncated singular value decomposition (SVD) preserves most of...",
+      "author": "Yong Liu, Yeonjoon Jung, Xiaoyou Wu, Yuxuan Lou, Scott Hoang, Ajay Jaiswal, Faith Ilhan, Han-byul Kim, Lauren Hannah, Richa Dixit, Minsik Cho, Cho-Jui Hsieh, Yingyan Celine Lin",
+      "content": "arXiv:2612.29567v1 Announce Type: new Abstract: Standard autoregressive (AR) decoding generates one token per sequence per forward pass, limiting throughput. Diffusion language models predict multiple tokens in parallel, but many AR-to-diffusion conversion methods rely on costly full fine-tuning. We investigate whether low-rank updates can recover diffusion performance on a frozen AR backbone. Approximating the weight updates via truncated singular value decomposition (SVD) preserves most of...",
       "consensus_multi_dimensional_score": {
-        "relevance_score": 0.84,
+        "relevance_score": 0.85,
         "quality_score": 0.78,
-        "novelty_score": 0.71,
-        "impact_score": 0.82,
-        "overall_score": 0.7885000000000001,
-        "confidence_mean": 0.89
+        "novelty_score": 0.72,
+        "impact_score": 0.8,
+        "overall_score": 0.79,
+        "confidence_mean": 0.88
       },
       "combined_deep_intelligence": {
         "analysis": {
@@ -1172,7 +983,7 @@
         "confidence": 0.5,
         "recommendation": "CONDITIONAL",
         "agents_count": 1,
-        "consensus_timestamp": "2026-12-22T00:14:51.175036+00:00"
+        "consensus_timestamp": "2026-12-22T05:00:03.170991+00:00"
       },
       "final_consensus": {
         "algorithm": "weighted_combination",
@@ -1183,322 +994,7 @@
           "initial_consensus": 0.4,
           "deep_intelligence": 0.6
         },
-        "timestamp": "2026-12-22T00:14:51.175038+00:00"
-      },
-      "research_quality_score": 0.8,
-      "article_type": "research"
-    },
-    {
-      "article_id": "03a5da511c64cbd3df59e56a00148ace",
-      "title": "A Bias-Variance Perspective on Diffusion Models and Flow Matching",
-      "source": "arxiv_stat_ml",
-      "url": "https://arxiv.org/abs/2612.30701",
-      "published_date": "2026-12-21T05:00:00+00:00",
-      "category": "Research",
-      "description": "arXiv:2612.30701v1 Announce Type: new Abstract: Diffusion models and flow matching can differ both in the velocity fields they target and in how accurately these fields are estimated from finite data. We study these differences through a bias-variance analysis of estimated velocity fields. For variance-preserving denoising score matching (VP-DSM) and independent straight-line flow matching (FM) estimators, we measure squared error relative to a common probability-flow reference after aligning...",
-      "author": "Riya Danait, Renyuan Xu, Rama Cont",
-      "content": "arXiv:2612.30701v1 Announce Type: new Abstract: Diffusion models and flow matching can differ both in the velocity fields they target and in how accurately these fields are estimated from finite data. We study these differences through a bias-variance analysis of estimated velocity fields. For variance-preserving denoising score matching (VP-DSM) and independent straight-line flow matching (FM) estimators, we measure squared error relative to a common probability-flow reference after aligning...",
-      "consensus_multi_dimensional_score": {
-        "relevance_score": 0.82,
-        "quality_score": 0.78,
-        "novelty_score": 0.71,
-        "impact_score": 0.81,
-        "overall_score": 0.7805,
-        "confidence_mean": 0.87
-      },
-      "combined_deep_intelligence": {
-        "analysis": {
-          "fact_verification": {
-            "verified_claims": [],
-            "unverified_claims": [],
-            "fact_check_confidence": 0.7
-          },
-          "bias_detection": {
-            "bias_indicators": [],
-            "bias_detection_score": 0.3
-          },
-          "credibility_assessment": {
-            "credibility_factors": [],
-            "credibility_score": 0.7
-          },
-          "impact_analysis": {
-            "impact_areas": [],
-            "impact_potential": 0.5
-          },
-          "synthesis": {
-            "key_insights": [],
-            "risk_factors": [],
-            "enhancement_suggestions": []
-          }
-        },
-        "score": 0.5,
-        "confidence": 0.5,
-        "recommendation": "CONDITIONAL",
-        "agents_count": 1,
-        "consensus_timestamp": "2026-12-22T00:14:51.176776+00:00"
-      },
-      "final_consensus": {
-        "algorithm": "weighted_combination",
-        "weighted_score": 0.5,
-        "combined_confidence": 0.5,
-        "decision": "ACCEPT",
-        "weights": {
-          "initial_consensus": 0.4,
-          "deep_intelligence": 0.6
-        },
-        "timestamp": "2026-12-22T00:14:51.176778+00:00"
-      },
-      "research_quality_score": 0.8,
-      "article_type": "research"
-    },
-    {
-      "article_id": "247a8e61d8416ea68419798cc128c9b3",
-      "title": "BRAID: Weaving Multiple Solution Branches in Multi-Modal PDEs",
-      "source": "arxiv_stat_ml",
-      "url": "https://arxiv.org/abs/2612.30443",
-      "published_date": "2026-12-21T05:00:00+00:00",
-      "category": "Research",
-      "description": "arXiv:2612.30443v1 Announce Type: new Abstract: Multi-modal PDEs induce a mixture-like distribution over solutions, because several isolated solution branches can satisfy the same governing equations under the same physical parameters. Standard physics-informed neural solvers, neural operators, and single-branch variational posteriors often fail in this setting, collapsing to one branch and underestimating uncertainty. We introduce BRAID (Branch-aware Amortized Inducing Diffusion), to our...",
-      "author": "Sawan Kumar, Souvik Chakraborty",
-      "content": "arXiv:2612.30443v1 Announce Type: new Abstract: Multi-modal PDEs induce a mixture-like distribution over solutions, because several isolated solution branches can satisfy the same governing equations under the same physical parameters. Standard physics-informed neural solvers, neural operators, and single-branch variational posteriors often fail in this setting, collapsing to one branch and underestimating uncertainty. We introduce BRAID (Branch-aware Amortized Inducing Diffusion), to our...",
-      "consensus_multi_dimensional_score": {
-        "relevance_score": 0.8,
-        "quality_score": 0.77,
-        "novelty_score": 0.73,
-        "impact_score": 0.79,
-        "overall_score": 0.773,
-        "confidence_mean": 0.86
-      },
-      "combined_deep_intelligence": {
-        "analysis": {
-          "fact_verification": {
-            "verified_claims": [],
-            "unverified_claims": [],
-            "fact_check_confidence": 0.7
-          },
-          "bias_detection": {
-            "bias_indicators": [],
-            "bias_detection_score": 0.3
-          },
-          "credibility_assessment": {
-            "credibility_factors": [],
-            "credibility_score": 0.7
-          },
-          "impact_analysis": {
-            "impact_areas": [],
-            "impact_potential": 0.5
-          },
-          "synthesis": {
-            "key_insights": [],
-            "risk_factors": [],
-            "enhancement_suggestions": []
-          }
-        },
-        "score": 0.5,
-        "confidence": 0.5,
-        "recommendation": "CONDITIONAL",
-        "agents_count": 1,
-        "consensus_timestamp": "2026-12-22T00:14:51.176710+00:00"
-      },
-      "final_consensus": {
-        "algorithm": "weighted_combination",
-        "weighted_score": 0.5,
-        "combined_confidence": 0.5,
-        "decision": "ACCEPT",
-        "weights": {
-          "initial_consensus": 0.4,
-          "deep_intelligence": 0.6
-        },
-        "timestamp": "2026-12-22T00:14:51.176712+00:00"
-      },
-      "research_quality_score": 0.8,
-      "article_type": "research"
-    },
-    {
-      "article_id": "f0f3a6693b48f7063c1e99141bbb4727",
-      "title": "AI’s slippery slope",
-      "source": "science_ai",
-      "url": "https://www.science.org/doi/abs/10.1126/science.aep0514?af=R",
-      "published_date": "2026-12-17T07:00:20+00:00",
-      "category": "Research",
-      "description": "Science, Volume 394, Issue 6830, Page 1374-1374, December 2026.",
-      "author": "Jordan Kennedy",
-      "content": "Science, Volume 394, Issue 6830, Page 1374-1374, December 2026.",
-      "consensus_multi_dimensional_score": {
-        "relevance_score": 0.78,
-        "quality_score": 0.81,
-        "novelty_score": 0.65,
-        "impact_score": 0.74,
-        "overall_score": 0.747,
-        "confidence_mean": 0.86
-      },
-      "combined_deep_intelligence": {
-        "analysis": {
-          "fact_verification": {
-            "verified_claims": [],
-            "unverified_claims": [],
-            "fact_check_confidence": 0.7
-          },
-          "bias_detection": {
-            "bias_indicators": [],
-            "bias_detection_score": 0.3
-          },
-          "credibility_assessment": {
-            "credibility_factors": [],
-            "credibility_score": 0.7
-          },
-          "impact_analysis": {
-            "impact_areas": [],
-            "impact_potential": 0.5
-          },
-          "synthesis": {
-            "key_insights": [],
-            "risk_factors": [],
-            "enhancement_suggestions": []
-          }
-        },
-        "score": 0.5,
-        "confidence": 0.5,
-        "recommendation": "CONDITIONAL",
-        "agents_count": 1,
-        "consensus_timestamp": "2026-12-22T00:14:51.176065+00:00"
-      },
-      "final_consensus": {
-        "algorithm": "weighted_combination",
-        "weighted_score": 0.5,
-        "combined_confidence": 0.5,
-        "decision": "ACCEPT",
-        "weights": {
-          "initial_consensus": 0.4,
-          "deep_intelligence": 0.6
-        },
-        "timestamp": "2026-12-22T00:14:51.176067+00:00"
-      },
-      "research_quality_score": 0.8,
-      "article_type": "research"
-    },
-    {
-      "article_id": "2d6c1c56ad157a5146a1d97f8e4d2819",
-      "title": "Selecting Weight Decay Parameters in a Single Pass",
-      "source": "arxiv_cs_lg",
-      "url": "https://arxiv.org/abs/2612.29615",
-      "published_date": "2026-12-21T05:00:00+00:00",
-      "category": "Research",
-      "description": "arXiv:2612.29615v1 Announce Type: new Abstract: We propose an algorithm that selects the parameter of Tikhonov regularization, or weight decay, in a single pass of gradient descent, instead of solving the regularized problem for many values. Taking inspiration from Morozov's discrepancy principle, we fix a threshold on the sub-optimality of the loss and look for the largest regularization parameter that satisfies it, alternately updating the model and the regularization parameters. We prove...",
-      "author": "Camille Castera, Yann Traonmilin, Jean-Fran\\c{c}ois Aujol",
-      "content": "arXiv:2612.29615v1 Announce Type: new Abstract: We propose an algorithm that selects the parameter of Tikhonov regularization, or weight decay, in a single pass of gradient descent, instead of solving the regularized problem for many values. Taking inspiration from Morozov's discrepancy principle, we fix a threshold on the sub-optimality of the loss and look for the largest regularization parameter that satisfies it, alternately updating the model and the regularization parameters. We prove...",
-      "consensus_multi_dimensional_score": {
-        "relevance_score": 0.8,
-        "quality_score": 0.77,
-        "novelty_score": 0.68,
-        "impact_score": 0.79,
-        "overall_score": 0.7605000000000001,
-        "confidence_mean": 0.85
-      },
-      "combined_deep_intelligence": {
-        "analysis": {
-          "fact_verification": {
-            "verified_claims": [],
-            "unverified_claims": [],
-            "fact_check_confidence": 0.7
-          },
-          "bias_detection": {
-            "bias_indicators": [],
-            "bias_detection_score": 0.3
-          },
-          "credibility_assessment": {
-            "credibility_factors": [],
-            "credibility_score": 0.7
-          },
-          "impact_analysis": {
-            "impact_areas": [],
-            "impact_potential": 0.5
-          },
-          "synthesis": {
-            "key_insights": [],
-            "risk_factors": [],
-            "enhancement_suggestions": []
-          }
-        },
-        "score": 0.5,
-        "confidence": 0.5,
-        "recommendation": "CONDITIONAL",
-        "agents_count": 1,
-        "consensus_timestamp": "2026-12-22T00:14:51.176281+00:00"
-      },
-      "final_consensus": {
-        "algorithm": "weighted_combination",
-        "weighted_score": 0.5,
-        "combined_confidence": 0.5,
-        "decision": "ACCEPT",
-        "weights": {
-          "initial_consensus": 0.4,
-          "deep_intelligence": 0.6
-        },
-        "timestamp": "2026-12-22T00:14:51.176283+00:00"
-      },
-      "research_quality_score": 0.8,
-      "article_type": "research"
-    },
-    {
-      "article_id": "4bf7ccfa11369dadf02a0e598284c24e",
-      "title": "ChronoSync: Recovering Long-Horizon Coupled Dynamics via Cross-Field Synchronization of Decoupled Diffusion Models",
-      "source": "arxiv_stat_ml",
-      "url": "https://arxiv.org/abs/2612.30031",
-      "published_date": "2026-12-21T05:00:00+00:00",
-      "category": "Research",
-      "description": "arXiv:2612.30031v1 Announce Type: new Abstract: Long-horizon prediction of coupled multiphysics PDEs is challenging even when fully coupled trajectories are available for training. We study a harder setting in which the target joint dynamics are unavailable during training and only decoupled conditional trajectories for individual physical fields are observed. We introduce ChronoSync, an inference algorithm that recovers coupled dynamics by synchronizing independently trained conditional...",
-      "author": "Somayajulu L. N. Dhulipala, Nicholas J. Forman, Purna Vindhya Kota, Himanshu Sharma, Deep Ray",
-      "content": "arXiv:2612.30031v1 Announce Type: new Abstract: Long-horizon prediction of coupled multiphysics PDEs is challenging even when fully coupled trajectories are available for training. We study a harder setting in which the target joint dynamics are unavailable during training and only decoupled conditional trajectories for individual physical fields are observed. We introduce ChronoSync, an inference algorithm that recovers coupled dynamics by synchronizing independently trained conditional...",
-      "consensus_multi_dimensional_score": {
-        "relevance_score": 0.81,
-        "quality_score": 0.75,
-        "novelty_score": 0.7,
-        "impact_score": 0.78,
-        "overall_score": 0.7615,
-        "confidence_mean": 0.85
-      },
-      "combined_deep_intelligence": {
-        "analysis": {
-          "fact_verification": {
-            "verified_claims": [],
-            "unverified_claims": [],
-            "fact_check_confidence": 0.7
-          },
-          "bias_detection": {
-            "bias_indicators": [],
-            "bias_detection_score": 0.3
-          },
-          "credibility_assessment": {
-            "credibility_factors": [],
-            "credibility_score": 0.7
-          },
-          "impact_analysis": {
-            "impact_areas": [],
-            "impact_potential": 0.5
-          },
-          "synthesis": {
-            "key_insights": [],
-            "risk_factors": [],
-            "enhancement_suggestions": []
-          }
-        },
-        "score": 0.5,
-        "confidence": 0.5,
-        "recommendation": "CONDITIONAL",
-        "agents_count": 1,
-        "consensus_timestamp": "2026-12-22T00:14:51.176544+00:00"
-      },
-      "final_consensus": {
-        "algorithm": "weighted_combination",
-        "weighted_score": 0.5,
-        "combined_confidence": 0.5,
-        "decision": "ACCEPT",
-        "weights": {
-          "initial_consensus": 0.4,
-          "deep_intelligence": 0.6
-        },
-        "timestamp": "2026-12-22T00:14:51.176546+00:00"
+        "timestamp": "2026-12-22T05:00:03.170993+00:00"
       },
       "research_quality_score": 0.8,
       "article_type": "research"
@@ -1514,11 +1010,200 @@
       "author": "Chin-Chia Michael Yeh, Minghua Xu, Leo Arnal, Mukul Goyal, Jingze Sun, Yuhan Ellen Song, Surya Vamsi Kurella, Aravind Padmasanan, Udaya Prasad Vakalapudi, Abhinav Ayush, Praneet Pabolu, Kristal Curtis, Joseph Ross, Abhinav Mathur, Liang Gou",
       "content": "arXiv:2612.29573v1 Announce Type: new Abstract: Time series foundation models (TSFMs) offer strong zero-shot forecasting across domains. Their ability to transfer without task-specific training makes them attractive for sparse irregular forecasting, yet they are typically applied to regularly sampled sequences. Inspired by temporal point process modeling, we study an inference-time event-sequence interface that represents each observed event by its value and inter-event interval, enabling...",
       "consensus_multi_dimensional_score": {
+        "relevance_score": 0.82,
+        "quality_score": 0.77,
+        "novelty_score": 0.7,
+        "impact_score": 0.78,
+        "overall_score": 0.7695,
+        "confidence_mean": 0.87
+      },
+      "combined_deep_intelligence": {
+        "analysis": {
+          "fact_verification": {
+            "verified_claims": [],
+            "unverified_claims": [],
+            "fact_check_confidence": 0.7
+          },
+          "bias_detection": {
+            "bias_indicators": [],
+            "bias_detection_score": 0.3
+          },
+          "credibility_assessment": {
+            "credibility_factors": [],
+            "credibility_score": 0.7
+          },
+          "impact_analysis": {
+            "impact_areas": [],
+            "impact_potential": 0.5
+          },
+          "synthesis": {
+            "key_insights": [],
+            "risk_factors": [],
+            "enhancement_suggestions": []
+          }
+        },
+        "score": 0.5,
+        "confidence": 0.5,
+        "recommendation": "CONDITIONAL",
+        "agents_count": 1,
+        "consensus_timestamp": "2026-12-22T05:00:03.171069+00:00"
+      },
+      "final_consensus": {
+        "algorithm": "weighted_combination",
+        "weighted_score": 0.5,
+        "combined_confidence": 0.5,
+        "decision": "ACCEPT",
+        "weights": {
+          "initial_consensus": 0.4,
+          "deep_intelligence": 0.6
+        },
+        "timestamp": "2026-12-22T05:00:03.171072+00:00"
+      },
+      "research_quality_score": 0.8,
+      "article_type": "research"
+    },
+    {
+      "article_id": "1a1306caaba1923fddeb12c3b3e16ee8",
+      "title": "Cannot Forget, Cannot Stop: Rounding to Nearest Stalls the Recurrent State of Hybrid Reasoning Models",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.29580",
+      "published_date": "2026-12-21T05:00:00+00:00",
+      "category": "Research",
+      "description": "arXiv:2612.29580v1 Announce Type: new Abstract: Serving engines such as vLLM often store the recurrent state of hybrid language models in bf16 to save memory. On problems from recent math competitions, all ten reasoning models we test hit the token limit more often with bf16 than with fp32. At budgets up to 32K tokens, accuracy drops by up to 9.2 points where vLLM defaults to bf16 and 20 points when bf16 is chosen manually or via deployment recipes. The cause is rounding to nearest, which...",
+      "author": "Yingzhe Qin, Ming Shao",
+      "content": "arXiv:2612.29580v1 Announce Type: new Abstract: Serving engines such as vLLM often store the recurrent state of hybrid language models in bf16 to save memory. On problems from recent math competitions, all ten reasoning models we test hit the token limit more often with bf16 than with fp32. At budgets up to 32K tokens, accuracy drops by up to 9.2 points where vLLM defaults to bf16 and 20 points when bf16 is chosen manually or via deployment recipes. The cause is rounding to nearest, which...",
+      "consensus_multi_dimensional_score": {
         "relevance_score": 0.81,
+        "quality_score": 0.75,
+        "novelty_score": 0.69,
+        "impact_score": 0.77,
+        "overall_score": 0.757,
+        "confidence_mean": 0.86
+      },
+      "combined_deep_intelligence": {
+        "analysis": {
+          "fact_verification": {
+            "verified_claims": [],
+            "unverified_claims": [],
+            "fact_check_confidence": 0.7
+          },
+          "bias_detection": {
+            "bias_indicators": [],
+            "bias_detection_score": 0.3
+          },
+          "credibility_assessment": {
+            "credibility_factors": [],
+            "credibility_score": 0.7
+          },
+          "impact_analysis": {
+            "impact_areas": [],
+            "impact_potential": 0.5
+          },
+          "synthesis": {
+            "key_insights": [],
+            "risk_factors": [],
+            "enhancement_suggestions": []
+          }
+        },
+        "score": 0.5,
+        "confidence": 0.5,
+        "recommendation": "CONDITIONAL",
+        "agents_count": 1,
+        "consensus_timestamp": "2026-12-22T05:00:03.171152+00:00"
+      },
+      "final_consensus": {
+        "algorithm": "weighted_combination",
+        "weighted_score": 0.5,
+        "combined_confidence": 0.5,
+        "decision": "ACCEPT",
+        "weights": {
+          "initial_consensus": 0.4,
+          "deep_intelligence": 0.6
+        },
+        "timestamp": "2026-12-22T05:00:03.171154+00:00"
+      },
+      "research_quality_score": 0.8,
+      "article_type": "research"
+    },
+    {
+      "article_id": "df74c0fb6703789c93a5e12f91b6ab51",
+      "title": "LLMs Judge You Harshly When You Speak Figuratively",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.29571",
+      "published_date": "2026-12-21T05:00:00+00:00",
+      "category": "Research",
+      "description": "arXiv:2612.29571v1 Announce Type: new Abstract: LLMs are increasingly used to judge people and their work, from moral advice to scientific paper review. We show that these judgments become harsher when the question is phrased figuratively. Given a moral scenario, we rewrite only the question as metaphor, hyperbole, simile and sarcasm, verified by human annotators to preserve the same meaning. We then evaluate nine models from six families, including both open-source and proprietary...",
+      "author": "Saptarshi Ghosh, Daniel Vennemeyer, Tianyu Jiang",
+      "content": "arXiv:2612.29571v1 Announce Type: new Abstract: LLMs are increasingly used to judge people and their work, from moral advice to scientific paper review. We show that these judgments become harsher when the question is phrased figuratively. Given a moral scenario, we rewrite only the question as metaphor, hyperbole, simile and sarcasm, verified by human annotators to preserve the same meaning. We then evaluate nine models from six families, including both open-source and proprietary...",
+      "consensus_multi_dimensional_score": {
+        "relevance_score": 0.8,
         "quality_score": 0.74,
         "novelty_score": 0.68,
-        "impact_score": 0.77,
-        "overall_score": 0.752,
+        "impact_score": 0.75,
+        "overall_score": 0.745,
+        "confidence_mean": 0.86
+      },
+      "combined_deep_intelligence": {
+        "analysis": {
+          "fact_verification": {
+            "verified_claims": [],
+            "unverified_claims": [],
+            "fact_check_confidence": 0.7
+          },
+          "bias_detection": {
+            "bias_indicators": [],
+            "bias_detection_score": 0.3
+          },
+          "credibility_assessment": {
+            "credibility_factors": [],
+            "credibility_score": 0.7
+          },
+          "impact_analysis": {
+            "impact_areas": [],
+            "impact_potential": 0.5
+          },
+          "synthesis": {
+            "key_insights": [],
+            "risk_factors": [],
+            "enhancement_suggestions": []
+          }
+        },
+        "score": 0.5,
+        "confidence": 0.5,
+        "recommendation": "CONDITIONAL",
+        "agents_count": 1,
+        "consensus_timestamp": "2026-12-22T05:00:03.171029+00:00"
+      },
+      "final_consensus": {
+        "algorithm": "weighted_combination",
+        "weighted_score": 0.5,
+        "combined_confidence": 0.5,
+        "decision": "ACCEPT",
+        "weights": {
+          "initial_consensus": 0.4,
+          "deep_intelligence": 0.6
+        },
+        "timestamp": "2026-12-22T05:00:03.171031+00:00"
+      },
+      "research_quality_score": 0.8,
+      "article_type": "research"
+    },
+    {
+      "article_id": "27af70b33cd51240e5a57a79981a46d9",
+      "title": "Understanding Before Forecasting: Multi-City Urban Dynamics Prediction with Vision-Language Model",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.29577",
+      "published_date": "2026-12-21T05:00:00+00:00",
+      "category": "Research",
+      "description": "arXiv:2612.29577v1 Announce Type: new Abstract: Multi-city urban dynamics prediction requires capturing fine-grained spatial-temporal patterns across heterogeneous cities while effectively transferring knowledge across diverse urban environments. Vision-language models (VLMs), with their large-scale pretraining, multimodal representation, and generalization capabilities, offer a potential opportunity for this task. However, VLMs lack domain-specific knowledge of spatial-temporal urban dynamics...",
+      "author": "Yuhang Liu, Xinbo Zhao, Yongxiang Cai, Zhaohan Xi, Xin Zhang, Lei Le, Yingxue Zhang",
+      "content": "arXiv:2612.29577v1 Announce Type: new Abstract: Multi-city urban dynamics prediction requires capturing fine-grained spatial-temporal patterns across heterogeneous cities while effectively transferring knowledge across diverse urban environments. Vision-language models (VLMs), with their large-scale pretraining, multimodal representation, and generalization capabilities, offer a potential opportunity for this task. However, VLMs lack domain-specific knowledge of spatial-temporal urban dynamics...",
+      "consensus_multi_dimensional_score": {
+        "relevance_score": 0.79,
+        "quality_score": 0.73,
+        "novelty_score": 0.65,
+        "impact_score": 0.72,
+        "overall_score": 0.726,
         "confidence_mean": 0.85
       },
       "combined_deep_intelligence": {
@@ -1550,7 +1235,7 @@
         "confidence": 0.5,
         "recommendation": "CONDITIONAL",
         "agents_count": 1,
-        "consensus_timestamp": "2026-12-22T00:14:51.175497+00:00"
+        "consensus_timestamp": "2026-12-22T05:00:03.171112+00:00"
       },
       "final_consensus": {
         "algorithm": "weighted_combination",
@@ -1561,7 +1246,322 @@
           "initial_consensus": 0.4,
           "deep_intelligence": 0.6
         },
-        "timestamp": "2026-12-22T00:14:51.175499+00:00"
+        "timestamp": "2026-12-22T05:00:03.171114+00:00"
+      },
+      "research_quality_score": 0.8,
+      "article_type": "research"
+    },
+    {
+      "article_id": "11f6e84aad40e7d25daf3910180e7519",
+      "title": "RNA-guided type III-E CRISPR-Cas protease activates a pore-forming antiphage defense",
+      "source": "science_ai",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aej0732?af=R",
+      "published_date": "2026-12-17T07:00:20+00:00",
+      "category": "Research",
+      "description": "Science, Volume 394, Issue 6830, Page 1324-1329, December 2026.",
+      "author": "Jiancheng An, Jiayan Zhang, Kotaro Chihara, Yukari Isayama, Satoshi Hiraoka, Maki Sugaya, Tomomi Sumida, Kotaro Kiga, Kazuki Kato",
+      "content": "Science, Volume 394, Issue 6830, Page 1324-1329, December 2026.",
+      "consensus_multi_dimensional_score": {
+        "relevance_score": 0.55,
+        "quality_score": 0.85,
+        "novelty_score": 0.82,
+        "impact_score": 0.7,
+        "overall_score": 0.7225,
+        "confidence_mean": 0.92
+      },
+      "combined_deep_intelligence": {
+        "analysis": {
+          "fact_verification": {
+            "verified_claims": [],
+            "unverified_claims": [],
+            "fact_check_confidence": 0.7
+          },
+          "bias_detection": {
+            "bias_indicators": [],
+            "bias_detection_score": 0.3
+          },
+          "credibility_assessment": {
+            "credibility_factors": [],
+            "credibility_score": 0.7
+          },
+          "impact_analysis": {
+            "impact_areas": [],
+            "impact_potential": 0.5
+          },
+          "synthesis": {
+            "key_insights": [],
+            "risk_factors": [],
+            "enhancement_suggestions": []
+          }
+        },
+        "score": 0.5,
+        "confidence": 0.5,
+        "recommendation": "CONDITIONAL",
+        "agents_count": 1,
+        "consensus_timestamp": "2026-12-22T05:00:03.171501+00:00"
+      },
+      "final_consensus": {
+        "algorithm": "weighted_combination",
+        "weighted_score": 0.5,
+        "combined_confidence": 0.5,
+        "decision": "ACCEPT",
+        "weights": {
+          "initial_consensus": 0.4,
+          "deep_intelligence": 0.6
+        },
+        "timestamp": "2026-12-22T05:00:03.171504+00:00"
+      },
+      "research_quality_score": 0.8,
+      "article_type": "research"
+    },
+    {
+      "article_id": "06f08787f53ad574ffcb51bc9d63bc7e",
+      "title": "FLiTo: Fast High-Fidelity 3D Generation via Image Supervision",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.29504",
+      "published_date": "2026-12-21T05:00:00+00:00",
+      "category": "Research",
+      "description": "arXiv:2612.29504v1 Announce Type: new Abstract: Recent advances in latent 3D generative modeling have enabled high-quality 3D content generation from images. However, state-of-the-art models typically require many generation steps, resulting in substantial inference cost and limiting their use in interactive applications. While distillation can reduce the number of sampling steps, generation quality degrades significantly in the few-step regime, particularly for single-step generation. In this...",
+      "author": "Dorian Chan, Niki Nezakati, Muhammed Kocabas, Vishwanath Saragadam, Oncel Tuzel, Jen-Hao Rick Chang",
+      "content": "arXiv:2612.29504v1 Announce Type: new Abstract: Recent advances in latent 3D generative modeling have enabled high-quality 3D content generation from images. However, state-of-the-art models typically require many generation steps, resulting in substantial inference cost and limiting their use in interactive applications. While distillation can reduce the number of sampling steps, generation quality degrades significantly in the few-step regime, particularly for single-step generation. In this...",
+      "consensus_multi_dimensional_score": {
+        "relevance_score": 0.77,
+        "quality_score": 0.72,
+        "novelty_score": 0.66,
+        "impact_score": 0.74,
+        "overall_score": 0.724,
+        "confidence_mean": 0.83
+      },
+      "combined_deep_intelligence": {
+        "analysis": {
+          "fact_verification": {
+            "verified_claims": [],
+            "unverified_claims": [],
+            "fact_check_confidence": 0.7
+          },
+          "bias_detection": {
+            "bias_indicators": [],
+            "bias_detection_score": 0.3
+          },
+          "credibility_assessment": {
+            "credibility_factors": [],
+            "credibility_score": 0.7
+          },
+          "impact_analysis": {
+            "impact_areas": [],
+            "impact_potential": 0.5
+          },
+          "synthesis": {
+            "key_insights": [],
+            "risk_factors": [],
+            "enhancement_suggestions": []
+          }
+        },
+        "score": 0.5,
+        "confidence": 0.5,
+        "recommendation": "CONDITIONAL",
+        "agents_count": 1,
+        "consensus_timestamp": "2026-12-22T05:00:03.170787+00:00"
+      },
+      "final_consensus": {
+        "algorithm": "weighted_combination",
+        "weighted_score": 0.5,
+        "combined_confidence": 0.5,
+        "decision": "ACCEPT",
+        "weights": {
+          "initial_consensus": 0.4,
+          "deep_intelligence": 0.6
+        },
+        "timestamp": "2026-12-22T05:00:03.170789+00:00"
+      },
+      "research_quality_score": 0.8,
+      "article_type": "research"
+    },
+    {
+      "article_id": "06bd3f3b1fe85dc399f76f156f772b05",
+      "title": "Glassbox for a Black Box: Probing Small LLMs' Internal Signals for Better Verification and Reasoning",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.29452",
+      "published_date": "2026-12-21T05:00:00+00:00",
+      "category": "Research",
+      "description": "arXiv:2612.29452v1 Announce Type: new Abstract: Large language models (LLMs) can produce convincing reasoning traces that lead to incorrect answers. For black-box LLMs such as GPT, the internal states that may reveal such errors remain inaccessible. This raises a fundamental question: can a smaller open-weight white-box model detect an incorrect final answer by reading the reasoning traces? We introduce Glassbox, a verifier that predicts answer correctness from the internal activations of a...",
+      "author": "Mingyu Jin, Haoming Wang, Jie Cai, Woody Gan, Hui Shen, Jie Fu, Xi Ye, Mengnan Du, Jesse Thomason, Julian McAuley",
+      "content": "arXiv:2612.29452v1 Announce Type: new Abstract: Large language models (LLMs) can produce convincing reasoning traces that lead to incorrect answers. For black-box LLMs such as GPT, the internal states that may reveal such errors remain inaccessible. This raises a fundamental question: can a smaller open-weight white-box model detect an incorrect final answer by reading the reasoning traces? We introduce Glassbox, a verifier that predicts answer correctness from the internal activations of a...",
+      "consensus_multi_dimensional_score": {
+        "relevance_score": 0.78,
+        "quality_score": 0.71,
+        "novelty_score": 0.65,
+        "impact_score": 0.73,
+        "overall_score": 0.72,
+        "confidence_mean": 0.82
+      },
+      "combined_deep_intelligence": {
+        "analysis": {
+          "fact_verification": {
+            "verified_claims": [],
+            "unverified_claims": [],
+            "fact_check_confidence": 0.7
+          },
+          "bias_detection": {
+            "bias_indicators": [],
+            "bias_detection_score": 0.3
+          },
+          "credibility_assessment": {
+            "credibility_factors": [],
+            "credibility_score": 0.7
+          },
+          "impact_analysis": {
+            "impact_areas": [],
+            "impact_potential": 0.5
+          },
+          "synthesis": {
+            "key_insights": [],
+            "risk_factors": [],
+            "enhancement_suggestions": []
+          }
+        },
+        "score": 0.5,
+        "confidence": 0.5,
+        "recommendation": "CONDITIONAL",
+        "agents_count": 1,
+        "consensus_timestamp": "2026-12-22T05:00:03.170443+00:00"
+      },
+      "final_consensus": {
+        "algorithm": "weighted_combination",
+        "weighted_score": 0.5,
+        "combined_confidence": 0.5,
+        "decision": "ACCEPT",
+        "weights": {
+          "initial_consensus": 0.4,
+          "deep_intelligence": 0.6
+        },
+        "timestamp": "2026-12-22T05:00:03.170446+00:00"
+      },
+      "research_quality_score": 0.8,
+      "article_type": "research"
+    },
+    {
+      "article_id": "bccfcb22280a26f0b926c56bfb44d535",
+      "title": "Consilient persona induction from observed behaviour for user simulation by language models",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.29581",
+      "published_date": "2026-12-21T05:00:00+00:00",
+      "category": "Research",
+      "description": "arXiv:2612.29581v1 Announce Type: new Abstract: Language models are nowadays used to generate so-called silicon samples by simulating users from personas which are short textual descriptions of users induced from their behavioural history. A persona can, however, match the history yet predict poorly in new contexts if competing explanations fit the history. For example, a user who reads political articles by one journalist may like politics or that journalist; only articles separating topic...",
+      "author": "Keertana Chidambaram, Myungha Jang, Adith Swaminathan, Nathan Kallus",
+      "content": "arXiv:2612.29581v1 Announce Type: new Abstract: Language models are nowadays used to generate so-called silicon samples by simulating users from personas which are short textual descriptions of users induced from their behavioural history. A persona can, however, match the history yet predict poorly in new contexts if competing explanations fit the history. For example, a user who reads political articles by one journalist may like politics or that journalist; only articles separating topic...",
+      "consensus_multi_dimensional_score": {
+        "relevance_score": 0.78,
+        "quality_score": 0.71,
+        "novelty_score": 0.64,
+        "impact_score": 0.7,
+        "overall_score": 0.7115,
+        "confidence_mean": 0.84
+      },
+      "combined_deep_intelligence": {
+        "analysis": {
+          "fact_verification": {
+            "verified_claims": [],
+            "unverified_claims": [],
+            "fact_check_confidence": 0.7
+          },
+          "bias_detection": {
+            "bias_indicators": [],
+            "bias_detection_score": 0.3
+          },
+          "credibility_assessment": {
+            "credibility_factors": [],
+            "credibility_score": 0.7
+          },
+          "impact_analysis": {
+            "impact_areas": [],
+            "impact_potential": 0.5
+          },
+          "synthesis": {
+            "key_insights": [],
+            "risk_factors": [],
+            "enhancement_suggestions": []
+          }
+        },
+        "score": 0.5,
+        "confidence": 0.5,
+        "recommendation": "CONDITIONAL",
+        "agents_count": 1,
+        "consensus_timestamp": "2026-12-22T05:00:03.171190+00:00"
+      },
+      "final_consensus": {
+        "algorithm": "weighted_combination",
+        "weighted_score": 0.5,
+        "combined_confidence": 0.5,
+        "decision": "ACCEPT",
+        "weights": {
+          "initial_consensus": 0.4,
+          "deep_intelligence": 0.6
+        },
+        "timestamp": "2026-12-22T05:00:03.171192+00:00"
+      },
+      "research_quality_score": 0.8,
+      "article_type": "research"
+    },
+    {
+      "article_id": "fa458e2f310385c97686def3d94762c9",
+      "title": "InstantGS: Redesigning 3D Gaussian Splatting for Subsecond Training",
+      "source": "arxiv",
+      "url": "https://arxiv.org/abs/2612.29510",
+      "published_date": "2026-12-21T05:00:00+00:00",
+      "category": "Research",
+      "description": "arXiv:2612.29510v1 Announce Type: new Abstract: 3D Gaussian Splatting (3DGS) renders photorealistic scenes in real time, yet per-scene training remains a bottleneck for interactive reconstruction. We present InstantGS, a system that enables subsecond training without pretrained reconstruction models through a coordinated redesign of 3DGS optimization and GPU execution. We introduce evidence-guided density control, which selectively creates and prunes Gaussians using statistics accumulated...",
+      "author": "Jongyoon Kim, Jungdam Won",
+      "content": "arXiv:2612.29510v1 Announce Type: new Abstract: 3D Gaussian Splatting (3DGS) renders photorealistic scenes in real time, yet per-scene training remains a bottleneck for interactive reconstruction. We present InstantGS, a system that enables subsecond training without pretrained reconstruction models through a coordinated redesign of 3DGS optimization and GPU execution. We introduce evidence-guided density control, which selectively creates and prunes Gaussians using statistics accumulated...",
+      "consensus_multi_dimensional_score": {
+        "relevance_score": 0.76,
+        "quality_score": 0.71,
+        "novelty_score": 0.64,
+        "impact_score": 0.72,
+        "overall_score": 0.7095,
+        "confidence_mean": 0.82
+      },
+      "combined_deep_intelligence": {
+        "analysis": {
+          "fact_verification": {
+            "verified_claims": [],
+            "unverified_claims": [],
+            "fact_check_confidence": 0.7
+          },
+          "bias_detection": {
+            "bias_indicators": [],
+            "bias_detection_score": 0.3
+          },
+          "credibility_assessment": {
+            "credibility_factors": [],
+            "credibility_score": 0.7
+          },
+          "impact_analysis": {
+            "impact_areas": [],
+            "impact_potential": 0.5
+          },
+          "synthesis": {
+            "key_insights": [],
+            "risk_factors": [],
+            "enhancement_suggestions": []
+          }
+        },
+        "score": 0.5,
+        "confidence": 0.5,
+        "recommendation": "CONDITIONAL",
+        "agents_count": 1,
+        "consensus_timestamp": "2026-12-22T05:00:03.170827+00:00"
+      },
+      "final_consensus": {
+        "algorithm": "weighted_combination",
+        "weighted_score": 0.5,
+        "combined_confidence": 0.5,
+        "decision": "ACCEPT",
+        "weights": {
+          "initial_consensus": 0.4,
+          "deep_intelligence": 0.6
+        },
+        "timestamp": "2026-12-22T05:00:03.170830+00:00"
       },
       "research_quality_score": 0.8,
       "article_type": "research"
@@ -1570,7 +1570,7 @@
   "count": 25,
   "pipeline_info": {
     "version": "3.0_with_deep_intelligence",
-    "processing_time": 1259.8511571884155,
+    "processing_time": 1471.866328239441,
     "components": [
       "collection",
       "bulk_scoring",
@@ -1588,11 +1588,11 @@
       "research_papers": 10
     },
     "classification_metadata": {
-      "total_processed": 422,
+      "total_processed": 396,
       "candidates": {
-        "headlines": 24,
-        "articles": 349,
-        "research_papers": 49
+        "headlines": 25,
+        "articles": 344,
+        "research_papers": 27
       },
       "selected": {
         "headlines": 1,
