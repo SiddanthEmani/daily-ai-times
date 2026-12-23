@@ -54,7 +54,7 @@ export function storyCardHTML(story, idx, { focused = false } = {}) {
 // rotated labels hang down-left from their column's centre, so the chart
 // reserves height for the longest label and left padding for the first one
 // (both in `ch` of the monospace label font).
-function barChartHTML(title, chip, rows) {
+function barChartHTML(title, chip, rows, source = null) {
     const max = Math.max(...rows.map(r => r.value), 1);
     const maxLen = Math.max(...rows.map(r => String(r.label).length), 1);
     const firstLen = rows.length ? String(rows[0].label).length : 0;
@@ -72,14 +72,22 @@ function barChartHTML(title, chip, rows) {
             <div class="box-title"><span>${escapeHTML(title)}</span><span class="chip">${escapeHTML(chip)}</span></div>
             <div class="col-chart-wrap">
                 <div class="col-chart" style="--n:${rows.length};--max-len:${maxLen};--first-len:${firstLen}">${cols}</div>
-            </div>
+            </div>${sourceHTML(source)}
         </aside>
     `;
 }
 
-export function benchmarksChartHTML(rows, chip) {
-    const data = Array.isArray(rows) && rows.length ? rows : BENCHMARKS;
-    return barChartHTML('Benchmark Leaderboard', chip || 'INTELLIGENCE INDEX', data);
+// Attribution line under a chart; only http(s) links are rendered.
+function sourceHTML(source) {
+    if (!source || !source.label || !/^https?:\/\//i.test(source.url || '')) return '';
+    return `
+            <div class="chart-source">Source: <a href="${escapeHTML(source.url)}" target="_blank" rel="noopener">${escapeHTML(source.label)}</a></div>`;
+}
+
+export function benchmarksChartHTML(rows, chip, source = null) {
+    const live = Array.isArray(rows) && rows.length;
+    const data = live ? rows : BENCHMARKS;
+    return barChartHTML('Benchmark Leaderboard', chip || 'INTELLIGENCE INDEX', data, live ? source : null);
 }
 
 // rows come from the live capex feed (app.js loadCapex → api/capex.json); any

@@ -2,8 +2,13 @@ name: Update Benchmark Leaderboard
 
 on:
   schedule:
-    - cron: '0 6 * * *'  # Once daily - the model leaderboard changes slowly and this stays within Artificial Analysis' free-tier limits
+    - cron: '0 6,18 * * *'  # Twice daily - new models show up within half a day while staying well inside Artificial Analysis' free tier
   workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths:  # regenerate immediately when the collector logic changes
+      - 'src/backend/collectors/leaderboard_collector.py'
+      - '.github/workflows/update-leaderboard.yml'
 
 permissions:
   contents: write

@@ -83,7 +83,7 @@ python src/backend/orchestrator.py
    - `GROQ_API_KEY` - Required for AI processing
    - `GOOGLE_ANALYTICS_ID` - Optional analytics
    - `ALPHA_VANTAGE_API_KEY` - Optional, powers the live masthead ticker (falls back to static placeholder quotes if unset)
-   - `ARTIFICIAL_ANALYSIS_API_KEY` - Optional, powers the live benchmark leaderboard chart via the [Artificial Analysis API](https://artificialanalysis.ai/api) (falls back to static placeholder figures if unset)
+   - `ARTIFICIAL_ANALYSIS_API_KEY` - Optional, powers the live benchmark leaderboard chart via the [Artificial Analysis Data API](https://artificialanalysis.ai/data-api) free endpoint (`/api/v2/language/models/free`), refreshed twice daily. If a refresh fails, the last good `leaderboard.json` stays live and the workflow run fails so it gets noticed; with no key set, the chart uses static placeholder figures
    - _No secret is needed for the **Data Center Capex** chart — it uses the keyless [SEC EDGAR API](https://www.sec.gov/search-filings/edgar-application-programming-interfaces) plus a committed curated file (see below)._
 3. **Enable GitHub Pages** with "GitHub Actions" source
 4. **Test locally** before pushing changes
