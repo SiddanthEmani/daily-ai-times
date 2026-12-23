@@ -35,7 +35,8 @@ jobs:
 
   e2e:
     name: Playwright smoke
-    runs-on: ubuntu-latest
+    # Pinned: ubuntu-latest now resolves to 26.04, where Playwright 1.59 can't install Chromium.
+    runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
