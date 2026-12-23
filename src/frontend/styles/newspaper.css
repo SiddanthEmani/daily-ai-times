@@ -382,6 +382,8 @@ html[data-theme="dark"] .theme-toggle .icon-moon { display: none; }
 .charts-section { display: flex; flex-direction: column; }
 .chart-box { margin: 16px 0 0; min-width: 0; }
 .col-chart-wrap { container-type: inline-size; }
+.chart-source { margin-top: 8px; font-size: 11px; letter-spacing: 0.04em; opacity: 0.7; }
+.chart-source a { color: inherit; }
 .col-chart {
   --label-font: 9.5px;
   display: grid; grid-template-columns: repeat(var(--n), minmax(0, 1fr)); gap: 0;

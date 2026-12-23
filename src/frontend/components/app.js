@@ -32,6 +32,7 @@ const state = {
     tickerQuotes: null,
     leaderboard: null,
     leaderboardChip: null,
+    leaderboardSource: null,
     capex: null,
     capexChip: null,
 };
@@ -119,13 +120,17 @@ async function loadLeaderboard() {
         const res = await fetch(url, { signal: controller.signal });
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         const data = await res.json();
+        const source = data.source && typeof data.source.label === 'string' && typeof data.source.url === 'string'
+            ? { label: data.source.label, url: data.source.url }
+            : null;
         return {
             models: Array.isArray(data.models) ? data.models : null,
             chip: typeof data.chip === 'string' ? data.chip : null,
+            source,
         };
     } catch (err) {
         console.warn('Leaderboard load failed, using fallback figures:', err);
-        return { models: null, chip: null };
+        return { models: null, chip: null, source: null };
     } finally {
         clearTimeout(timer);
     }
@@ -198,7 +203,7 @@ function buildPageMarkup() {
     // give it a home in the sidebar instead so playback isn't orphaned.
     if (!showAbove) sidebarItems.push({ kind: 'raw', html: '<div id="audio-placeholder" class="audio-box"></div>' });
     if (showAbove) {
-        sidebarItems.push({ kind: 'raw', html: benchmarksChartHTML(state.leaderboard, state.leaderboardChip) });
+        sidebarItems.push({ kind: 'raw', html: benchmarksChartHTML(state.leaderboard, state.leaderboardChip, state.leaderboardSource) });
         sidebarItems.push({ kind: 'raw', html: capexChartHTML(state.capex, state.capexChip) });
     }
 
@@ -448,6 +453,7 @@ async function main() {
         state.tickerQuotes = tickerQuotes;
         state.leaderboard = leaderboard.models;
         state.leaderboardChip = leaderboard.chip;
+        state.leaderboardSource = leaderboard.source;
         state.capex = capex.companies;
         state.capexChip = capex.chip;
         state.partitioned = partition(stories);

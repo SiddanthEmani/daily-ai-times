@@ -12,6 +12,12 @@ slowly) and stays well within the Artificial Analysis free-tier limits.
 Requires the ARTIFICIAL_ANALYSIS_API_KEY environment variable (a free key from
 https://artificialanalysis.ai/api). When unset the collector no-ops and the
 frontend chart falls back to its static built-in figures.
+
+Failure policy: if the key is set but the fetch or parse fails, the existing
+leaderboard.json (the last good snapshot) is left untouched AND the process
+exits non-zero, so the scheduled workflow run goes red instead of silently
+serving stale data. (The old /api/v2/data/llms/models path started answering
+410 Gone and the job kept "succeeding" for weeks.)
 """
 
 import json
@@ -27,9 +33,14 @@ from pathlib import Path
 logging.basicConfig(level=logging.INFO, format='%(levelname)s: %(message)s')
 logger = logging.getLogger(__name__)
 
-# Official Artificial Analysis API - list of LLM models with evaluations,
-# performance and pricing. Authenticated via the x-api-key header.
-MODELS_URL = 'https://artificialanalysis.ai/api/v2/data/llms/models'
+# Official Artificial Analysis Data API - free-tier list of language models
+# with their evaluations. Authenticated via the x-api-key header and paginated
+# (?page=N, 1-indexed). Override with ARTIFICIAL_ANALYSIS_MODELS_URL if the
+# path moves again (e.g. to the Pro /api/v2/language/models list).
+DEFAULT_MODELS_URL = 'https://artificialanalysis.ai/api/v2/language/models/free'
+SOURCE_LABEL = 'Artificial Analysis'
+SOURCE_URL = 'https://artificialanalysis.ai/'
+MAX_PAGES = 25  # Safety cap on pagination; the free list is a handful of pages.
 
 # Candidate keys for the score that powers the chart, tried in order. The
 # Artificial Analysis Intelligence Index is the headline composite score; the
@@ -110,28 +121,64 @@ def _extract_creator(model: dict) -> str | None:
     return creator if isinstance(creator, str) and creator.strip() else None
 
 
-def fetch_models(api_key: str) -> list | None:
-    """GET the models list from the Artificial Analysis API. Returns the raw
-    list of model records, or None on any failure."""
-    request = urllib.request.Request(
-        MODELS_URL,
-        headers={'x-api-key': api_key, 'User-Agent': USER_AGENT},
-    )
-    try:
-        with urllib.request.urlopen(request, timeout=REQUEST_TIMEOUT_SECONDS) as resp:
-            payload = json.loads(resp.read().decode('utf-8'))
-    except (urllib.error.URLError, TimeoutError, json.JSONDecodeError) as err:
-        logger.warning('Failed to fetch leaderboard: %s', err)
-        return None
+def _page_url(base_url: str, page: int) -> str:
+    separator = '&' if '?' in base_url else '?'
+    return f'{base_url}{separator}page={page}'
 
+
+def _get_json(url: str, api_key: str) -> object:
+    request = urllib.request.Request(
+        url,
+        headers={'x-api-key': api_key, 'User-Agent': USER_AGENT, 'Accept': 'application/json'},
+    )
+    with urllib.request.urlopen(request, timeout=REQUEST_TIMEOUT_SECONDS) as resp:
+        return json.loads(resp.read().decode('utf-8'))
+
+
+def _models_from_payload(payload: object) -> list | None:
     # The API wraps the list under "data"; accept a bare list defensively.
     if isinstance(payload, dict):
         models = payload.get('data') or payload.get('models') or payload.get('results')
     else:
         models = payload
-    if not isinstance(models, list):
-        logger.warning('Unexpected leaderboard payload shape: %s', type(payload).__name__)
-        return None
+    return models if isinstance(models, list) else None
+
+
+def _has_more(payload: object, page: int) -> bool:
+    if not isinstance(payload, dict):
+        return False
+    pagination = payload.get('pagination')
+    if not isinstance(pagination, dict):
+        return False
+    if pagination.get('has_more') is True:
+        return True
+    total_pages = pagination.get('total_pages')
+    return isinstance(total_pages, int) and page < total_pages
+
+
+def fetch_models(api_key: str, base_url: str = DEFAULT_MODELS_URL, fetch=_get_json) -> list | None:
+    """GET every page of the models list from the Artificial Analysis API.
+    Returns the combined list of model records, or None if the first page
+    fails. A failure on a later page keeps the pages already fetched."""
+    models: list = []
+    for page in range(1, MAX_PAGES + 1):
+        url = base_url if page == 1 else _page_url(base_url, page)
+        try:
+            payload = fetch(url, api_key)
+        except (urllib.error.URLError, TimeoutError, json.JSONDecodeError) as err:
+            logger.warning('Failed to fetch leaderboard page %d (%s): %s', page, url, err)
+            return models or None
+
+        page_models = _models_from_payload(payload)
+        if page_models is None:
+            logger.warning('Unexpected leaderboard payload shape on page %d: %s', page, type(payload).__name__)
+            return models or None
+        models.extend(page_models)
+
+        if not _has_more(payload, page):
+            break
+    else:
+        logger.warning('Stopped after %d pages (MAX_PAGES)', MAX_PAGES)
     return models
 
 
@@ -174,25 +221,27 @@ def main() -> int:
         logger.warning('ARTIFICIAL_ANALYSIS_API_KEY not set - skipping leaderboard update')
         return 0
 
-    models = fetch_models(api_key)
+    base_url = os.getenv('ARTIFICIAL_ANALYSIS_MODELS_URL') or DEFAULT_MODELS_URL
+    models = fetch_models(api_key, base_url)
     if not models:
-        logger.warning('No leaderboard data fetched - leaving existing leaderboard.json untouched')
-        return 0
+        logger.error('No leaderboard data fetched - keeping the last good leaderboard.json')
+        return 1
 
     rows = build_rows(models)
     if not rows:
-        logger.warning('No models parsed from leaderboard payload - leaving existing leaderboard.json untouched')
-        return 0
+        logger.error('No scored models in leaderboard payload - keeping the last good leaderboard.json')
+        return 1
 
     OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT_PATH.write_text(json.dumps({
         'generated_at': datetime.now(timezone.utc).isoformat(),
         'metric': CHART_METRIC,
         'chip': CHART_CHIP,
+        'source': {'label': SOURCE_LABEL, 'url': SOURCE_URL},
         'models': rows,
     }, indent=2) + '\n')
 
-    logger.info('Wrote %d models to %s', len(rows), OUTPUT_PATH)
+    logger.info('Wrote %d models (from %d records) to %s', len(rows), len(models), OUTPUT_PATH)
     return 0
 
 
