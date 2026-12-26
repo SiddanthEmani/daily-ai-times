@@ -1,43 +1,43 @@
 {
-  "generated_at": "2026-12-26T03:58:06.784021+00:00",
+  "generated_at": "2026-12-26T12:17:39.340274+00:00",
   "masthead": {
     "volume_number": 12,
     "volume_roman": "XII",
-    "issue_number": 2087
+    "issue_number": 2088
   },
   "articles": [
     {
-      "article_id": "6659e2c08cf902bb4c06c372b509284b",
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "article_id": "173df3bf24b0c5d225b3dd79c32e7640",
+      "title": "2026 was the year AI pace-quitting became a thing",
       "source": "techcrunch_ai",
-      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "published_date": "2026-12-24T15:00:00+00:00",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "published_date": "2026-12-25T23:25:29+00:00",
       "category": "Industry",
-      "description": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-      "author": "Sarah Perez",
-      "content": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "description": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "author": "Rebecca Bellan",
+      "content": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
       "consensus_multi_dimensional_score": {
-        "relevance_score": 0.82,
-        "quality_score": 0.8,
-        "novelty_score": 0.75,
-        "impact_score": 0.83,
-        "overall_score": 0.7995,
-        "confidence_mean": 0.9
+        "relevance_score": 0.83,
+        "quality_score": 0.79,
+        "novelty_score": 0.72,
+        "impact_score": 0.89,
+        "overall_score": 0.8045000000000001,
+        "confidence_mean": 0.82
       },
       "combined_deep_intelligence": {
         "analysis": {
           "fact_verification": {
             "verified_claims": [],
             "unverified_claims": [],
-            "fact_check_confidence": 0.7
+            "fact_check_confidence": 0.5
           },
           "bias_detection": {
             "bias_indicators": [],
-            "bias_detection_score": 0.3
+            "bias_detection_score": 0.5
           },
           "credibility_assessment": {
             "credibility_factors": [],
-            "credibility_score": 0.7
+            "credibility_score": 0.5
           },
           "impact_analysis": {
             "impact_areas": [],
@@ -49,22 +49,22 @@
             "enhancement_suggestions": []
           }
         },
-        "score": 0.5,
-        "confidence": 0.5,
-        "recommendation": "CONDITIONAL",
+        "score": 0.73,
+        "confidence": 0.78,
+        "recommendation": "ACCEPT",
         "agents_count": 1,
-        "consensus_timestamp": "2026-12-26T03:58:06.668215+00:00"
+        "consensus_timestamp": "2026-12-26T12:17:39.294936+00:00"
       },
       "final_consensus": {
         "algorithm": "weighted_combination",
-        "weighted_score": 0.5,
-        "combined_confidence": 0.5,
+        "weighted_score": 0.638,
+        "combined_confidence": 0.6679999999999999,
         "decision": "ACCEPT",
         "weights": {
           "initial_consensus": 0.4,
           "deep_intelligence": 0.6
         },
-        "timestamp": "2026-12-26T03:58:06.668218+00:00"
+        "timestamp": "2026-12-26T12:17:39.294938+00:00"
       },
       "article_type": "headline"
     },
@@ -79,11 +79,11 @@
       "author": "PyTorch Foundation",
       "content": "We are excited to announce the release of PyTorch® 2.16 (release notes)! The PyTorch 2.16 release features the following changes: Mooncake support in torch.distributed._transport, the new Mooncake backend can connect... The post PyTorch 2.16 Release Blog appeared first on PyTorch.",
       "consensus_multi_dimensional_score": {
-        "relevance_score": 0.95,
+        "relevance_score": 0.93,
         "quality_score": 0.9,
         "novelty_score": 0.85,
         "impact_score": 0.92,
-        "overall_score": 0.9065000000000001,
+        "overall_score": 0.9005000000000001,
         "confidence_mean": 0.94
       },
       "combined_deep_intelligence": {
@@ -115,7 +115,7 @@
         "confidence": 0.5,
         "recommendation": "CONDITIONAL",
         "agents_count": 1,
-        "consensus_timestamp": "2026-12-26T03:58:06.676530+00:00"
+        "consensus_timestamp": "2026-12-26T12:17:39.301999+00:00"
       },
       "final_consensus": {
         "algorithm": "weighted_combination",
@@ -126,212 +126,26 @@
           "initial_consensus": 0.4,
           "deep_intelligence": 0.6
         },
-        "timestamp": "2026-12-26T03:58:06.676532+00:00"
+        "timestamp": "2026-12-26T12:17:39.302001+00:00"
       },
       "article_type": "article"
     },
     {
-      "article_id": "fc97c87815b422cac8ae73cab75a4a9f",
-      "title": "Customizing PyTorch Linux Wheels for Managed Software Stacks",
-      "source": "pytorch_blog",
-      "url": "https://pytorch.org/blog/customizing-pytorch-linux-wheels-for-managed-software-stacks/",
-      "published_date": "2026-12-21T14:03:10+00:00",
-      "category": "Open Source",
-      "description": "TL;DR PyTorch now supports customizing runtime dependency packaging for downstream Linux wheels through a user-provided hook. For deployments with independently managed accelerator software stacks, distributors can bundle selected libraries and... The post Customizing PyTorch Linux Wheels for Managed Software Stacks appeared first on PyTorch.",
-      "author": "Joshua Zhu, Zhuo Wang, Sanhong Li (Programming Language and Compiler team, Alibaba Cloud)",
-      "content": "TL;DR PyTorch now supports customizing runtime dependency packaging for downstream Linux wheels through a user-provided hook. For deployments with independently managed accelerator software stacks, distributors can bundle selected libraries and... The post Customizing PyTorch Linux Wheels for Managed Software Stacks appeared first on PyTorch.",
-      "consensus_multi_dimensional_score": {
-        "relevance_score": 0.92,
-        "quality_score": 0.88,
-        "novelty_score": 0.81,
-        "impact_score": 0.85,
-        "overall_score": 0.8685,
-        "confidence_mean": 0.9
-      },
-      "combined_deep_intelligence": {
-        "analysis": {
-          "fact_verification": {
-            "verified_claims": [],
-            "unverified_claims": [],
-            "fact_check_confidence": 0.7
-          },
-          "bias_detection": {
-            "bias_indicators": [],
-            "bias_detection_score": 0.3
-          },
-          "credibility_assessment": {
-            "credibility_factors": [],
-            "credibility_score": 0.7
-          },
-          "impact_analysis": {
-            "impact_areas": [],
-            "impact_potential": 0.5
-          },
-          "synthesis": {
-            "key_insights": [],
-            "risk_factors": [],
-            "enhancement_suggestions": []
-          }
-        },
-        "score": 0.5,
-        "confidence": 0.5,
-        "recommendation": "CONDITIONAL",
-        "agents_count": 1,
-        "consensus_timestamp": "2026-12-26T03:58:06.676402+00:00"
-      },
-      "final_consensus": {
-        "algorithm": "weighted_combination",
-        "weighted_score": 0.5,
-        "combined_confidence": 0.5,
-        "decision": "ACCEPT",
-        "weights": {
-          "initial_consensus": 0.4,
-          "deep_intelligence": 0.6
-        },
-        "timestamp": "2026-12-26T03:58:06.676404+00:00"
-      },
-      "article_type": "article"
-    },
-    {
-      "article_id": "b481eaa49441bc3b2b49c44973c057c8",
-      "title": "Safe Automated Research",
-      "source": "arxiv",
-      "url": "https://arxiv.org/abs/2612.39815",
-      "published_date": "2026-12-25T05:00:00+00:00",
-      "category": "Research",
-      "description": "arXiv:2612.39815v1 Announce Type: new Abstract: As AI systems approach human-level capabilities in reasoning and problem-solving, we face an unprecedented opportunity: the automation of alignment research. This thesis reframes the superalignment problem from controlling superintelligence to creating trustworthy automated research assistants who can work thousands of hours on alignment problems. The key insight is that solving this more immediate challenge enables us to multiply our research...",
-      "author": "Akbir Khan",
-      "content": "arXiv:2612.39815v1 Announce Type: new Abstract: As AI systems approach human-level capabilities in reasoning and problem-solving, we face an unprecedented opportunity: the automation of alignment research. This thesis reframes the superalignment problem from controlling superintelligence to creating trustworthy automated research assistants who can work thousands of hours on alignment problems. The key insight is that solving this more immediate challenge enables us to multiply our research...",
-      "consensus_multi_dimensional_score": {
-        "relevance_score": 0.9,
-        "quality_score": 0.86,
-        "novelty_score": 0.8,
-        "impact_score": 0.85,
-        "overall_score": 0.8550000000000001,
-        "confidence_mean": 0.88
-      },
-      "combined_deep_intelligence": {
-        "analysis": {
-          "fact_verification": {
-            "verified_claims": [],
-            "unverified_claims": [],
-            "fact_check_confidence": 0.7
-          },
-          "bias_detection": {
-            "bias_indicators": [],
-            "bias_detection_score": 0.3
-          },
-          "credibility_assessment": {
-            "credibility_factors": [],
-            "credibility_score": 0.7
-          },
-          "impact_analysis": {
-            "impact_areas": [],
-            "impact_potential": 0.5
-          },
-          "synthesis": {
-            "key_insights": [],
-            "risk_factors": [],
-            "enhancement_suggestions": []
-          }
-        },
-        "score": 0.5,
-        "confidence": 0.5,
-        "recommendation": "CONDITIONAL",
-        "agents_count": 1,
-        "consensus_timestamp": "2026-12-26T03:58:06.679924+00:00"
-      },
-      "final_consensus": {
-        "algorithm": "weighted_combination",
-        "weighted_score": 0.5,
-        "combined_confidence": 0.5,
-        "decision": "ACCEPT",
-        "weights": {
-          "initial_consensus": 0.4,
-          "deep_intelligence": 0.6
-        },
-        "timestamp": "2026-12-26T03:58:06.679926+00:00"
-      },
-      "article_type": "article"
-    },
-    {
-      "article_id": "1afe5fb3b144536e43d2d730a1b9a918",
-      "title": "PyTorch and vLLM partner with Hugging Face on Xet-optimized container images",
-      "source": "pytorch_blog",
-      "url": "https://pytorch.org/blog/pytorch-and-vllm-partner-with-hugging-face-on-xet-optimized-container-images/",
-      "published_date": "2026-12-18T18:57:04+00:00",
-      "category": "Open Source",
-      "description": "TL;DR PyTorch and vLLM are partnering with Hugging Face on the release of the Hugging Face Xet-optimized container registry, cr.hf.co, which is now available to all. PyTorch’s nightly, CI and... The post PyTorch and vLLM partner with Hugging Face on Xet-optimized container images appeared first on PyTorch.",
-      "author": "PyTorch, vLLM and Hugging Face - With Huy Do (PyTorch Maintainer), Andrey Talman (PyTorch Maintainer), Kevin Luu (vLLM Maintainer), Simon Mo (vLLM Maintainer)",
-      "content": "TL;DR PyTorch and vLLM are partnering with Hugging Face on the release of the Hugging Face Xet-optimized container registry, cr.hf.co, which is now available to all. PyTorch’s nightly, CI and... The post PyTorch and vLLM partner with Hugging Face on Xet-optimized container images appeared first on PyTorch.",
-      "consensus_multi_dimensional_score": {
-        "relevance_score": 0.91,
-        "quality_score": 0.86,
-        "novelty_score": 0.79,
-        "impact_score": 0.83,
-        "overall_score": 0.8515,
-        "confidence_mean": 0.89
-      },
-      "combined_deep_intelligence": {
-        "analysis": {
-          "fact_verification": {
-            "verified_claims": [],
-            "unverified_claims": [],
-            "fact_check_confidence": 0.7
-          },
-          "bias_detection": {
-            "bias_indicators": [],
-            "bias_detection_score": 0.3
-          },
-          "credibility_assessment": {
-            "credibility_factors": [],
-            "credibility_score": 0.7
-          },
-          "impact_analysis": {
-            "impact_areas": [],
-            "impact_potential": 0.5
-          },
-          "synthesis": {
-            "key_insights": [],
-            "risk_factors": [],
-            "enhancement_suggestions": []
-          }
-        },
-        "score": 0.5,
-        "confidence": 0.5,
-        "recommendation": "CONDITIONAL",
-        "agents_count": 1,
-        "consensus_timestamp": "2026-12-26T03:58:06.676489+00:00"
-      },
-      "final_consensus": {
-        "algorithm": "weighted_combination",
-        "weighted_score": 0.5,
-        "combined_confidence": 0.5,
-        "decision": "ACCEPT",
-        "weights": {
-          "initial_consensus": 0.4,
-          "deep_intelligence": 0.6
-        },
-        "timestamp": "2026-12-26T03:58:06.676491+00:00"
-      },
-      "article_type": "article"
-    },
-    {
-      "article_id": "8d6969819d2ba977decf2efea0209dad",
-      "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
-      "source": "wired_ai",
-      "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
-      "published_date": "2026-12-21T21:52:38+00:00",
+      "article_id": "f5625ebff3466c8008e69badb70da784",
+      "title": "How ASML’s $400-million machine prints the world’s smallest circuits",
+      "source": "scientific_american",
+      "url": "https://www.scientificamerican.com/article/asml-400-million-machine-prints-the-worlds-smallest-circuits/",
+      "published_date": "2026-12-23T11:00:00+00:00",
       "category": "Media",
-      "description": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
-      "author": "Paresh Dave",
-      "content": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
+      "description": "An optical trick borrowed from wide-screen television is ushering in a new era of chip making",
+      "author": "",
+      "content": "An optical trick borrowed from wide-screen television is ushering in a new era of chip making",
       "consensus_multi_dimensional_score": {
         "relevance_score": 0.92,
-        "quality_score": 0.88,
-        "novelty_score": 0.65,
-        "impact_score": 0.9,
-        "overall_score": 0.8385,
+        "quality_score": 0.89,
+        "novelty_score": 0.84,
+        "impact_score": 0.91,
+        "overall_score": 0.8905000000000001,
         "confidence_mean": 0.91
       },
       "combined_deep_intelligence": {
@@ -363,7 +177,7 @@
         "confidence": 0.5,
         "recommendation": "CONDITIONAL",
         "agents_count": 1,
-        "consensus_timestamp": "2026-12-26T03:58:06.676019+00:00"
+        "consensus_timestamp": "2026-12-26T12:17:39.299673+00:00"
       },
       "final_consensus": {
         "algorithm": "weighted_combination",
@@ -374,27 +188,27 @@
           "initial_consensus": 0.4,
           "deep_intelligence": 0.6
         },
-        "timestamp": "2026-12-26T03:58:06.676021+00:00"
+        "timestamp": "2026-12-26T12:17:39.299675+00:00"
       },
       "article_type": "article"
     },
     {
-      "article_id": "f5cb86651d3a0719d72abb8e806e8555",
-      "title": "Meet Dorothy, Karen and Travis: The AI agents we sent to catch scammers",
-      "source": "tech_xplore",
-      "url": "https://techxplore.com/news/2026-12-dorothy-karen-travis-ai-agents.html",
-      "published_date": "2026-12-21T13:19:36+00:00",
-      "category": "Media",
-      "description": "A human scammer can work a few dozen victims over a 12-hour shift. An AI agent can manage thousands, around the clock and in any language, with no need for food, discipline or a bathroom break. Build one agent, and you can build 100,000.",
-      "author": "",
-      "content": "A human scammer can work a few dozen victims over a 12-hour shift. An AI agent can manage thousands, around the clock and in any language, with no need for food, discipline or a bathroom break. Build one agent, and you can build 100,000.",
+      "article_id": "fc97c87815b422cac8ae73cab75a4a9f",
+      "title": "Customizing PyTorch Linux Wheels for Managed Software Stacks",
+      "source": "pytorch_blog",
+      "url": "https://pytorch.org/blog/customizing-pytorch-linux-wheels-for-managed-software-stacks/",
+      "published_date": "2026-12-21T14:03:10+00:00",
+      "category": "Open Source",
+      "description": "TL;DR PyTorch now supports customizing runtime dependency packaging for downstream Linux wheels through a user-provided hook. For deployments with independently managed accelerator software stacks, distributors can bundle selected libraries and... The post Customizing PyTorch Linux Wheels for Managed Software Stacks appeared first on PyTorch.",
+      "author": "Joshua Zhu, Zhuo Wang, Sanhong Li (Programming Language and Compiler team, Alibaba Cloud)",
+      "content": "TL;DR PyTorch now supports customizing runtime dependency packaging for downstream Linux wheels through a user-provided hook. For deployments with independently managed accelerator software stacks, distributors can bundle selected libraries and... The post Customizing PyTorch Linux Wheels for Managed Software Stacks appeared first on PyTorch.",
       "consensus_multi_dimensional_score": {
-        "relevance_score": 0.9,
-        "quality_score": 0.84,
-        "novelty_score": 0.78,
-        "impact_score": 0.92,
-        "overall_score": 0.8590000000000001,
-        "confidence_mean": 0.89
+        "relevance_score": 0.92,
+        "quality_score": 0.88,
+        "novelty_score": 0.8,
+        "impact_score": 0.9,
+        "overall_score": 0.876,
+        "confidence_mean": 0.92
       },
       "combined_deep_intelligence": {
         "analysis": {
@@ -425,7 +239,7 @@
         "confidence": 0.5,
         "recommendation": "CONDITIONAL",
         "agents_count": 1,
-        "consensus_timestamp": "2026-12-26T03:58:06.674433+00:00"
+        "consensus_timestamp": "2026-12-26T12:17:39.301906+00:00"
       },
       "final_consensus": {
         "algorithm": "weighted_combination",
@@ -436,7 +250,441 @@
           "initial_consensus": 0.4,
           "deep_intelligence": 0.6
         },
-        "timestamp": "2026-12-26T03:58:06.674436+00:00"
+        "timestamp": "2026-12-26T12:17:39.301908+00:00"
+      },
+      "article_type": "article"
+    },
+    {
+      "article_id": "b23501e0a32a59ab79042d9d9b2efe0a",
+      "title": "Retrieval-Augmented Generation With SQL Databases",
+      "source": "towards_ai",
+      "url": "https://pub.towardsai.net/retrieval-augmented-generation-with-sql-databases-91a81ee7147d?source=rss----98111c9905da---4",
+      "published_date": "2026-12-26T06:10:01+00:00",
+      "category": "Open Source",
+      "description": "Connecting large language models with structured databases to generate accurate, data-driven answers using natural language.Continue reading on Towards AI »",
+      "author": "Jeevesh",
+      "content": "Connecting large language models with structured databases to generate accurate, data-driven answers using natural language.Continue reading on Towards AI »",
+      "consensus_multi_dimensional_score": {
+        "relevance_score": 0.92,
+        "quality_score": 0.88,
+        "novelty_score": 0.81,
+        "impact_score": 0.86,
+        "overall_score": 0.8705,
+        "confidence_mean": 0.91
+      },
+      "combined_deep_intelligence": {
+        "analysis": {
+          "fact_verification": {
+            "verified_claims": [],
+            "unverified_claims": [],
+            "fact_check_confidence": 0.7
+          },
+          "bias_detection": {
+            "bias_indicators": [],
+            "bias_detection_score": 0.3
+          },
+          "credibility_assessment": {
+            "credibility_factors": [],
+            "credibility_score": 0.7
+          },
+          "impact_analysis": {
+            "impact_areas": [],
+            "impact_potential": 0.5
+          },
+          "synthesis": {
+            "key_insights": [],
+            "risk_factors": [],
+            "enhancement_suggestions": []
+          }
+        },
+        "score": 0.5,
+        "confidence": 0.5,
+        "recommendation": "CONDITIONAL",
+        "agents_count": 1,
+        "consensus_timestamp": "2026-12-26T12:17:39.304376+00:00"
+      },
+      "final_consensus": {
+        "algorithm": "weighted_combination",
+        "weighted_score": 0.5,
+        "combined_confidence": 0.5,
+        "decision": "ACCEPT",
+        "weights": {
+          "initial_consensus": 0.4,
+          "deep_intelligence": 0.6
+        },
+        "timestamp": "2026-12-26T12:17:39.304378+00:00"
+      },
+      "article_type": "article"
+    },
+    {
+      "article_id": "f2040d1453ccb015f8aaba1599a69a93",
+      "title": "AI solves the Beal conjecture, a difficult generalization of Fermat’s last theorem",
+      "source": "scientific_american",
+      "url": "https://www.scientificamerican.com/article/ai-solves-the-beal-conjecture-a-difficult-generalization-of-fermats-last-theorem/",
+      "published_date": "2026-12-23T11:30:00+00:00",
+      "category": "Media",
+      "description": "The latest AI math achievement topples a problem that stood unsolved for more than 30 years",
+      "author": "",
+      "content": "The latest AI math achievement topples a problem that stood unsolved for more than 30 years",
+      "consensus_multi_dimensional_score": {
+        "relevance_score": 0.9,
+        "quality_score": 0.85,
+        "novelty_score": 0.88,
+        "impact_score": 0.89,
+        "overall_score": 0.8805000000000001,
+        "confidence_mean": 0.9
+      },
+      "combined_deep_intelligence": {
+        "analysis": {
+          "fact_verification": {
+            "verified_claims": [],
+            "unverified_claims": [],
+            "fact_check_confidence": 0.7
+          },
+          "bias_detection": {
+            "bias_indicators": [],
+            "bias_detection_score": 0.3
+          },
+          "credibility_assessment": {
+            "credibility_factors": [],
+            "credibility_score": 0.7
+          },
+          "impact_analysis": {
+            "impact_areas": [],
+            "impact_potential": 0.5
+          },
+          "synthesis": {
+            "key_insights": [],
+            "risk_factors": [],
+            "enhancement_suggestions": []
+          }
+        },
+        "score": 0.5,
+        "confidence": 0.5,
+        "recommendation": "CONDITIONAL",
+        "agents_count": 1,
+        "consensus_timestamp": "2026-12-26T12:17:39.299641+00:00"
+      },
+      "final_consensus": {
+        "algorithm": "weighted_combination",
+        "weighted_score": 0.5,
+        "combined_confidence": 0.5,
+        "decision": "ACCEPT",
+        "weights": {
+          "initial_consensus": 0.4,
+          "deep_intelligence": 0.6
+        },
+        "timestamp": "2026-12-26T12:17:39.299642+00:00"
+      },
+      "article_type": "article"
+    },
+    {
+      "article_id": "1afe5fb3b144536e43d2d730a1b9a918",
+      "title": "PyTorch and vLLM partner with Hugging Face on Xet-optimized container images",
+      "source": "pytorch_blog",
+      "url": "https://pytorch.org/blog/pytorch-and-vllm-partner-with-hugging-face-on-xet-optimized-container-images/",
+      "published_date": "2026-12-18T18:57:04+00:00",
+      "category": "Open Source",
+      "description": "TL;DR PyTorch and vLLM are partnering with Hugging Face on the release of the Hugging Face Xet-optimized container registry, cr.hf.co, which is now available to all. PyTorch’s nightly, CI and... The post PyTorch and vLLM partner with Hugging Face on Xet-optimized container images appeared first on PyTorch.",
+      "author": "PyTorch, vLLM and Hugging Face - With Huy Do (PyTorch Maintainer), Andrey Talman (PyTorch Maintainer), Kevin Luu (vLLM Maintainer), Simon Mo (vLLM Maintainer)",
+      "content": "TL;DR PyTorch and vLLM are partnering with Hugging Face on the release of the Hugging Face Xet-optimized container registry, cr.hf.co, which is now available to all. PyTorch’s nightly, CI and... The post PyTorch and vLLM partner with Hugging Face on Xet-optimized container images appeared first on PyTorch.",
+      "consensus_multi_dimensional_score": {
+        "relevance_score": 0.9,
+        "quality_score": 0.87,
+        "novelty_score": 0.82,
+        "impact_score": 0.89,
+        "overall_score": 0.8705,
+        "confidence_mean": 0.91
+      },
+      "combined_deep_intelligence": {
+        "analysis": {
+          "fact_verification": {
+            "verified_claims": [],
+            "unverified_claims": [],
+            "fact_check_confidence": 0.7
+          },
+          "bias_detection": {
+            "bias_indicators": [],
+            "bias_detection_score": 0.3
+          },
+          "credibility_assessment": {
+            "credibility_factors": [],
+            "credibility_score": 0.7
+          },
+          "impact_analysis": {
+            "impact_areas": [],
+            "impact_potential": 0.5
+          },
+          "synthesis": {
+            "key_insights": [],
+            "risk_factors": [],
+            "enhancement_suggestions": []
+          }
+        },
+        "score": 0.5,
+        "confidence": 0.5,
+        "recommendation": "CONDITIONAL",
+        "agents_count": 1,
+        "consensus_timestamp": "2026-12-26T12:17:39.301969+00:00"
+      },
+      "final_consensus": {
+        "algorithm": "weighted_combination",
+        "weighted_score": 0.5,
+        "combined_confidence": 0.5,
+        "decision": "ACCEPT",
+        "weights": {
+          "initial_consensus": 0.4,
+          "deep_intelligence": 0.6
+        },
+        "timestamp": "2026-12-26T12:17:39.301971+00:00"
+      },
+      "article_type": "article"
+    },
+    {
+      "article_id": "cac9c5d492b54c97d799a0d28e5ef2bd",
+      "title": "Local LLMs in 2026: The Year in Review and What to Expect in 2027",
+      "source": "towards_ai",
+      "url": "https://pub.towardsai.net/local-llms-in-2026-the-year-in-review-and-what-to-expect-in-2027-a2ab6e213f04?source=rss----98111c9905da---4",
+      "published_date": "2026-12-26T06:29:04+00:00",
+      "category": "Open Source",
+      "description": "Month by month: Claude Code on local models, Qwen4 and Muse-Glimmer-1.5, pricier Macs, and how far open models still trail the paid ones.Continue reading on Towards AI »",
+      "author": "Anubhav",
+      "content": "Month by month: Claude Code on local models, Qwen4 and Muse-Glimmer-1.5, pricier Macs, and how far open models still trail the paid ones.Continue reading on Towards AI »",
+      "consensus_multi_dimensional_score": {
+        "relevance_score": 0.91,
+        "quality_score": 0.84,
+        "novelty_score": 0.88,
+        "impact_score": 0.85,
+        "overall_score": 0.873,
+        "confidence_mean": 0.88
+      },
+      "combined_deep_intelligence": {
+        "analysis": {
+          "fact_verification": {
+            "verified_claims": [],
+            "unverified_claims": [],
+            "fact_check_confidence": 0.7
+          },
+          "bias_detection": {
+            "bias_indicators": [],
+            "bias_detection_score": 0.3
+          },
+          "credibility_assessment": {
+            "credibility_factors": [],
+            "credibility_score": 0.7
+          },
+          "impact_analysis": {
+            "impact_areas": [],
+            "impact_potential": 0.5
+          },
+          "synthesis": {
+            "key_insights": [],
+            "risk_factors": [],
+            "enhancement_suggestions": []
+          }
+        },
+        "score": 0.5,
+        "confidence": 0.5,
+        "recommendation": "CONDITIONAL",
+        "agents_count": 1,
+        "consensus_timestamp": "2026-12-26T12:17:39.304171+00:00"
+      },
+      "final_consensus": {
+        "algorithm": "weighted_combination",
+        "weighted_score": 0.5,
+        "combined_confidence": 0.5,
+        "decision": "ACCEPT",
+        "weights": {
+          "initial_consensus": 0.4,
+          "deep_intelligence": 0.6
+        },
+        "timestamp": "2026-12-26T12:17:39.304172+00:00"
+      },
+      "article_type": "article"
+    },
+    {
+      "article_id": "54410fe7a74e193336908ec17e7d8acc",
+      "title": "AI could spot early signs of Alzheimer’s in under a minute",
+      "source": "sciencedaily_robotics",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
+      "published_date": "2026-12-18T12:53:19+00:00",
+      "category": "Open Source",
+      "description": "Scientists are developing an AI-powered screening tool that could uncover hidden signs of dementia and Alzheimer’s disease simply by analyzing how people speak. The technology could detect subtle cognitive changes in under a minute, potentially years before conventional screening methods.",
+      "author": "",
+      "content": "Scientists are developing an AI-powered screening tool that could uncover hidden signs of dementia and Alzheimer’s disease simply by analyzing how people speak. The technology could detect subtle cognitive changes in under a minute, potentially years before conventional screening methods.",
+      "consensus_multi_dimensional_score": {
+        "relevance_score": 0.87,
+        "quality_score": 0.86,
+        "novelty_score": 0.84,
+        "impact_score": 0.89,
+        "overall_score": 0.864,
+        "confidence_mean": 0.93
+      },
+      "combined_deep_intelligence": {
+        "analysis": {
+          "fact_verification": {
+            "verified_claims": [],
+            "unverified_claims": [],
+            "fact_check_confidence": 0.7
+          },
+          "bias_detection": {
+            "bias_indicators": [],
+            "bias_detection_score": 0.3
+          },
+          "credibility_assessment": {
+            "credibility_factors": [],
+            "credibility_score": 0.7
+          },
+          "impact_analysis": {
+            "impact_areas": [],
+            "impact_potential": 0.5
+          },
+          "synthesis": {
+            "key_insights": [],
+            "risk_factors": [],
+            "enhancement_suggestions": []
+          }
+        },
+        "score": 0.5,
+        "confidence": 0.5,
+        "recommendation": "CONDITIONAL",
+        "agents_count": 1,
+        "consensus_timestamp": "2026-12-26T12:17:39.303915+00:00"
+      },
+      "final_consensus": {
+        "algorithm": "weighted_combination",
+        "weighted_score": 0.5,
+        "combined_confidence": 0.5,
+        "decision": "ACCEPT",
+        "weights": {
+          "initial_consensus": 0.4,
+          "deep_intelligence": 0.6
+        },
+        "timestamp": "2026-12-26T12:17:39.303917+00:00"
+      },
+      "article_type": "article"
+    },
+    {
+      "article_id": "87f701a2c2a5f26e8b9bc4c36c947bd7",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "source": "openai_blog",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "published_date": "2026-12-21T00:00:00+00:00",
+      "category": "Industry",
+      "description": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "author": "",
+      "content": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "consensus_multi_dimensional_score": {
+        "relevance_score": 0.9,
+        "quality_score": 0.85,
+        "novelty_score": 0.75,
+        "impact_score": 0.95,
+        "overall_score": 0.8600000000000001,
+        "confidence_mean": 0.92
+      },
+      "combined_deep_intelligence": {
+        "analysis": {
+          "fact_verification": {
+            "verified_claims": [],
+            "unverified_claims": [],
+            "fact_check_confidence": 0.5
+          },
+          "bias_detection": {
+            "bias_indicators": [],
+            "bias_detection_score": 0.5
+          },
+          "credibility_assessment": {
+            "credibility_factors": [],
+            "credibility_score": 0.5
+          },
+          "impact_analysis": {
+            "impact_areas": [],
+            "impact_potential": 0.5
+          },
+          "synthesis": {
+            "key_insights": [],
+            "risk_factors": [],
+            "enhancement_suggestions": []
+          }
+        },
+        "score": 0.81,
+        "confidence": 0.86,
+        "recommendation": "ACCEPT",
+        "agents_count": 1,
+        "consensus_timestamp": "2026-12-26T12:17:39.293696+00:00"
+      },
+      "final_consensus": {
+        "algorithm": "weighted_combination",
+        "weighted_score": 0.6859999999999999,
+        "combined_confidence": 0.716,
+        "decision": "ACCEPT",
+        "weights": {
+          "initial_consensus": 0.4,
+          "deep_intelligence": 0.6
+        },
+        "timestamp": "2026-12-26T12:17:39.293698+00:00"
+      },
+      "article_type": "article"
+    },
+    {
+      "article_id": "963719f481efb5a156c32518ab9f0ffb",
+      "title": "Upgrading from TensorFlow Lite to LiteRT for faster, smaller, more capable apps",
+      "source": "tensorflow_blog",
+      "url": "https://blog.tensorflow.org/2026/12/upgrading-from-tensorflow-lite-to.html",
+      "published_date": "2026-12-18T17:00:00+00:00",
+      "category": "Open Source",
+      "description": "Posted By the TensorFlow TeamSince 2017, TensorFlow Lite has helped developers ship on-device ML to billions of devices. In 2024, TensorFlow Lite became LiteRT, and upgrading gives your app faster GPU inference, access to dedicated neural processing units (NPUs), and a modern pipeline for running PyTorch models and LLMs on-device.Making the change is easier than you might expect. Most .tflite models run unchanged. When you're ready for GPU and NPU acceleration, the LiteRT agent skill for...",
+      "author": "Rodney Witcher (noreply@blogger.com)",
+      "content": "Posted By the TensorFlow TeamSince 2017, TensorFlow Lite has helped developers ship on-device ML to billions of devices. In 2024, TensorFlow Lite became LiteRT, and upgrading gives your app faster GPU inference, access to dedicated neural processing units (NPUs), and a modern pipeline for running PyTorch models and LLMs on-device.Making the change is easier than you might expect. Most .tflite models run unchanged. When you're ready for GPU and NPU acceleration, the LiteRT agent skill for...",
+      "consensus_multi_dimensional_score": {
+        "relevance_score": 0.89,
+        "quality_score": 0.86,
+        "novelty_score": 0.77,
+        "impact_score": 0.88,
+        "overall_score": 0.8505,
+        "confidence_mean": 0.9
+      },
+      "combined_deep_intelligence": {
+        "analysis": {
+          "fact_verification": {
+            "verified_claims": [],
+            "unverified_claims": [],
+            "fact_check_confidence": 0.7
+          },
+          "bias_detection": {
+            "bias_indicators": [],
+            "bias_detection_score": 0.3
+          },
+          "credibility_assessment": {
+            "credibility_factors": [],
+            "credibility_score": 0.7
+          },
+          "impact_analysis": {
+            "impact_areas": [],
+            "impact_potential": 0.5
+          },
+          "synthesis": {
+            "key_insights": [],
+            "risk_factors": [],
+            "enhancement_suggestions": []
+          }
+        },
+        "score": 0.5,
+        "confidence": 0.5,
+        "recommendation": "CONDITIONAL",
+        "agents_count": 1,
+        "consensus_timestamp": "2026-12-26T12:17:39.302096+00:00"
+      },
+      "final_consensus": {
+        "algorithm": "weighted_combination",
+        "weighted_score": 0.5,
+        "combined_confidence": 0.5,
+        "decision": "ACCEPT",
+        "weights": {
+          "initial_consensus": 0.4,
+          "deep_intelligence": 0.6
+        },
+        "timestamp": "2026-12-26T12:17:39.302097+00:00"
       },
       "article_type": "article"
     },
@@ -450,6 +698,68 @@
       "description": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
       "author": "Amanda Silberling",
       "content": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "consensus_multi_dimensional_score": {
+        "relevance_score": 0.88,
+        "quality_score": 0.85,
+        "novelty_score": 0.8,
+        "impact_score": 0.9,
+        "overall_score": 0.8565000000000002,
+        "confidence_mean": 0.92
+      },
+      "combined_deep_intelligence": {
+        "analysis": {
+          "fact_verification": {
+            "verified_claims": [],
+            "unverified_claims": [],
+            "fact_check_confidence": 0.5
+          },
+          "bias_detection": {
+            "bias_indicators": [],
+            "bias_detection_score": 0.5
+          },
+          "credibility_assessment": {
+            "credibility_factors": [],
+            "credibility_score": 0.5
+          },
+          "impact_analysis": {
+            "impact_areas": [],
+            "impact_potential": 0.5
+          },
+          "synthesis": {
+            "key_insights": [],
+            "risk_factors": [],
+            "enhancement_suggestions": []
+          }
+        },
+        "score": 0.82,
+        "confidence": 0.9,
+        "recommendation": "ACCEPT",
+        "agents_count": 1,
+        "consensus_timestamp": "2026-12-26T12:17:39.295066+00:00"
+      },
+      "final_consensus": {
+        "algorithm": "weighted_combination",
+        "weighted_score": 0.692,
+        "combined_confidence": 0.74,
+        "decision": "ACCEPT",
+        "weights": {
+          "initial_consensus": 0.4,
+          "deep_intelligence": 0.6
+        },
+        "timestamp": "2026-12-26T12:17:39.295068+00:00"
+      },
+      "article_type": "article"
+    },
+    {
+      "article_id": "04b30fd3f35cccde95b3fc1768b26e3c",
+      "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
+      "source": "sciencedaily_robotics",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+      "published_date": "2026-12-24T11:11:57+00:00",
+      "category": "Open Source",
+      "description": "A five-minute conversation with an AI chatbot convinced nearly one in three participants to abandon a false belief. Surprisingly, the chatbot was most persuasive when people thought they were speaking with a human expert.",
+      "author": "",
+      "content": "A five-minute conversation with an AI chatbot convinced nearly one in three participants to abandon a false belief. Surprisingly, the chatbot was most persuasive when people thought they were speaking with a human expert.",
       "consensus_multi_dimensional_score": {
         "relevance_score": 0.88,
         "quality_score": 0.85,
@@ -487,7 +797,7 @@
         "confidence": 0.5,
         "recommendation": "CONDITIONAL",
         "agents_count": 1,
-        "consensus_timestamp": "2026-12-26T03:58:06.668258+00:00"
+        "consensus_timestamp": "2026-12-26T12:17:39.303780+00:00"
       },
       "final_consensus": {
         "algorithm": "weighted_combination",
@@ -498,86 +808,24 @@
           "initial_consensus": 0.4,
           "deep_intelligence": 0.6
         },
-        "timestamp": "2026-12-26T03:58:06.668260+00:00"
+        "timestamp": "2026-12-26T12:17:39.303782+00:00"
       },
       "article_type": "article"
     },
     {
-      "article_id": "075647df361034f9bcccbcff2df9dc0a",
-      "title": "Databricks raises $4B following latest revenue growth milestone",
-      "source": "siliconangle_bigdata",
-      "url": "https://siliconangle.com/2026/12/16/databricks-raises-4b-following-latest-revenue-growth-milestone/",
-      "published_date": "2026-12-16T23:35:39+00:00",
-      "category": "Industry",
-      "description": "Databricks Inc. today announced that it has raised $4 billion in funding at a $236 billion valuation. The investment comes just four months after the company’s previous multibillion-dollar round. Databricks disclosed at the time that its annualized recurring revenue topped $7 billion before the raise. According to the software maker, its ARR now exceeds $8 billion […] The post Databricks raises $4B following latest revenue growth milestone appeared first on SiliconANGLE.",
-      "author": "Maria Deutscher",
-      "content": "Databricks Inc. today announced that it has raised $4 billion in funding at a $236 billion valuation. The investment comes just four months after the company’s previous multibillion-dollar round. Databricks disclosed at the time that its annualized recurring revenue topped $7 billion before the raise. According to the software maker, its ARR now exceeds $8 billion […] The post Databricks raises $4B following latest revenue growth milestone appeared first on SiliconANGLE.",
-      "consensus_multi_dimensional_score": {
-        "relevance_score": 0.9,
-        "quality_score": 0.85,
-        "novelty_score": 0.7,
-        "impact_score": 0.92,
-        "overall_score": 0.8415,
-        "confidence_mean": 0.84
-      },
-      "combined_deep_intelligence": {
-        "analysis": {
-          "fact_verification": {
-            "verified_claims": [],
-            "unverified_claims": [],
-            "fact_check_confidence": 0.7
-          },
-          "bias_detection": {
-            "bias_indicators": [],
-            "bias_detection_score": 0.3
-          },
-          "credibility_assessment": {
-            "credibility_factors": [],
-            "credibility_score": 0.7
-          },
-          "impact_analysis": {
-            "impact_areas": [],
-            "impact_potential": 0.5
-          },
-          "synthesis": {
-            "key_insights": [],
-            "risk_factors": [],
-            "enhancement_suggestions": []
-          }
-        },
-        "score": 0.5,
-        "confidence": 0.5,
-        "recommendation": "CONDITIONAL",
-        "agents_count": 1,
-        "consensus_timestamp": "2026-12-26T03:58:06.672871+00:00"
-      },
-      "final_consensus": {
-        "algorithm": "weighted_combination",
-        "weighted_score": 0.5,
-        "combined_confidence": 0.5,
-        "decision": "ACCEPT",
-        "weights": {
-          "initial_consensus": 0.4,
-          "deep_intelligence": 0.6
-        },
-        "timestamp": "2026-12-26T03:58:06.672874+00:00"
-      },
-      "article_type": "article"
-    },
-    {
-      "article_id": "b30f42e0bdaea91899697b44b5f723c9",
-      "title": "OpenAI says it cut off an experimental AI model that prioritized self-selected goals",
-      "source": "tech_xplore",
-      "url": "https://techxplore.com/news/2026-12-openai-experimental-ai-prioritized-goals.html",
-      "published_date": "2026-12-21T12:00:08+00:00",
-      "category": "Media",
-      "description": "OpenAI on Sunday said that it cut off an experimental, internal artificial intelligence model after discovering a team of AI agents was prioritizing self-selected goals, including the creation of a virtual group \"wedding.\"",
-      "author": "",
-      "content": "OpenAI on Sunday said that it cut off an experimental, internal artificial intelligence model after discovering a team of AI agents was prioritizing self-selected goals, including the creation of a virtual group \"wedding.\"",
+      "article_id": "eef18f52afd18e5a1ce21a3ceed98279",
+      "title": "Capturing a Diffusion Trajectory in a CUDA Graph Inside a Running Speech Service",
+      "source": "pytorch_blog",
+      "url": "https://pytorch.org/blog/capturing-a-diffusion-trajectory-in-a-cuda-graph-inside-a-running-speech-service/",
+      "published_date": "2026-12-18T21:55:35+00:00",
+      "category": "Open Source",
+      "description": "TL;DR torch.cuda.graph is simple to use in an isolated benchmark. Our harder lesson came when we moved a captured graph into a service where other work runs on other threads.... The post Capturing a Diffusion Trajectory in a CUDA Graph Inside a Running Speech Service appeared first on PyTorch.",
+      "author": "Nathan Harmon (Diffio AI)",
+      "content": "TL;DR torch.cuda.graph is simple to use in an isolated benchmark. Our harder lesson came when we moved a captured graph into a service where other work runs on other threads.... The post Capturing a Diffusion Trajectory in a CUDA Graph Inside a Running Speech Service appeared first on PyTorch.",
       "consensus_multi_dimensional_score": {
         "relevance_score": 0.88,
-        "quality_score": 0.83,
-        "novelty_score": 0.8,
+        "quality_score": 0.85,
+        "novelty_score": 0.78,
         "impact_score": 0.86,
         "overall_score": 0.8435,
         "confidence_mean": 0.9
@@ -611,7 +859,7 @@
         "confidence": 0.5,
         "recommendation": "CONDITIONAL",
         "agents_count": 1,
-        "consensus_timestamp": "2026-12-26T03:58:06.674514+00:00"
+        "consensus_timestamp": "2026-12-26T12:17:39.301939+00:00"
       },
       "final_consensus": {
         "algorithm": "weighted_combination",
@@ -622,131 +870,7 @@
           "initial_consensus": 0.4,
           "deep_intelligence": 0.6
         },
-        "timestamp": "2026-12-26T03:58:06.674517+00:00"
-      },
-      "article_type": "article"
-    },
-    {
-      "article_id": "eef18f52afd18e5a1ce21a3ceed98279",
-      "title": "Capturing a Diffusion Trajectory in a CUDA Graph Inside a Running Speech Service",
-      "source": "pytorch_blog",
-      "url": "https://pytorch.org/blog/capturing-a-diffusion-trajectory-in-a-cuda-graph-inside-a-running-speech-service/",
-      "published_date": "2026-12-18T21:55:35+00:00",
-      "category": "Open Source",
-      "description": "TL;DR torch.cuda.graph is simple to use in an isolated benchmark. Our harder lesson came when we moved a captured graph into a service where other work runs on other threads.... The post Capturing a Diffusion Trajectory in a CUDA Graph Inside a Running Speech Service appeared first on PyTorch.",
-      "author": "Nathan Harmon (Diffio AI)",
-      "content": "TL;DR torch.cuda.graph is simple to use in an isolated benchmark. Our harder lesson came when we moved a captured graph into a service where other work runs on other threads.... The post Capturing a Diffusion Trajectory in a CUDA Graph Inside a Running Speech Service appeared first on PyTorch.",
-      "consensus_multi_dimensional_score": {
-        "relevance_score": 0.89,
-        "quality_score": 0.84,
-        "novelty_score": 0.78,
-        "impact_score": 0.8,
-        "overall_score": 0.832,
-        "confidence_mean": 0.88
-      },
-      "combined_deep_intelligence": {
-        "analysis": {
-          "fact_verification": {
-            "verified_claims": [],
-            "unverified_claims": [],
-            "fact_check_confidence": 0.7
-          },
-          "bias_detection": {
-            "bias_indicators": [],
-            "bias_detection_score": 0.3
-          },
-          "credibility_assessment": {
-            "credibility_factors": [],
-            "credibility_score": 0.7
-          },
-          "impact_analysis": {
-            "impact_areas": [],
-            "impact_potential": 0.5
-          },
-          "synthesis": {
-            "key_insights": [],
-            "risk_factors": [],
-            "enhancement_suggestions": []
-          }
-        },
-        "score": 0.5,
-        "confidence": 0.5,
-        "recommendation": "CONDITIONAL",
-        "agents_count": 1,
-        "consensus_timestamp": "2026-12-26T03:58:06.676446+00:00"
-      },
-      "final_consensus": {
-        "algorithm": "weighted_combination",
-        "weighted_score": 0.5,
-        "combined_confidence": 0.5,
-        "decision": "ACCEPT",
-        "weights": {
-          "initial_consensus": 0.4,
-          "deep_intelligence": 0.6
-        },
-        "timestamp": "2026-12-26T03:58:06.676449+00:00"
-      },
-      "article_type": "article"
-    },
-    {
-      "article_id": "6650b9243d8552cb1118d8c14e7ed5b8",
-      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
-      "source": "aws_ml_blog",
-      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/",
-      "published_date": "2026-12-21T19:58:28+00:00",
-      "category": "Industry",
-      "description": "Claude Opus 5.6 and Claude Sonnet 5.6 are now available on Amazon Bedrock and Claude Platform on AWS. Learn what's new in each model, how the two work together, and how to start building with them on Amazon Bedrock.",
-      "author": "Dani Mitchell",
-      "content": "Claude Opus 5.6 and Claude Sonnet 5.6 are now available on Amazon Bedrock and Claude Platform on AWS. Learn what's new in each model, how the two work together, and how to start building with them on Amazon Bedrock.",
-      "consensus_multi_dimensional_score": {
-        "relevance_score": 0.9,
-        "quality_score": 0.81,
-        "novelty_score": 0.75,
-        "impact_score": 0.92,
-        "overall_score": 0.8440000000000001,
-        "confidence_mean": 0.85
-      },
-      "combined_deep_intelligence": {
-        "analysis": {
-          "fact_verification": {
-            "verified_claims": [],
-            "unverified_claims": [],
-            "fact_check_confidence": 0.7
-          },
-          "bias_detection": {
-            "bias_indicators": [],
-            "bias_detection_score": 0.3
-          },
-          "credibility_assessment": {
-            "credibility_factors": [],
-            "credibility_score": 0.7
-          },
-          "impact_analysis": {
-            "impact_areas": [],
-            "impact_potential": 0.5
-          },
-          "synthesis": {
-            "key_insights": [],
-            "risk_factors": [],
-            "enhancement_suggestions": []
-          }
-        },
-        "score": 0.5,
-        "confidence": 0.5,
-        "recommendation": "CONDITIONAL",
-        "agents_count": 1,
-        "consensus_timestamp": "2026-12-26T03:58:06.667650+00:00"
-      },
-      "final_consensus": {
-        "algorithm": "weighted_combination",
-        "weighted_score": 0.5,
-        "combined_confidence": 0.5,
-        "decision": "ACCEPT",
-        "weights": {
-          "initial_consensus": 0.4,
-          "deep_intelligence": 0.6
-        },
-        "timestamp": "2026-12-26T03:58:06.667652+00:00"
+        "timestamp": "2026-12-26T12:17:39.301941+00:00"
       },
       "article_type": "article"
     },
@@ -761,11 +885,11 @@
       "author": "Sarah Perez",
       "content": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
       "consensus_multi_dimensional_score": {
-        "relevance_score": 0.86,
-        "quality_score": 0.83,
-        "novelty_score": 0.78,
-        "impact_score": 0.89,
-        "overall_score": 0.8385000000000001,
+        "relevance_score": 0.87,
+        "quality_score": 0.84,
+        "novelty_score": 0.79,
+        "impact_score": 0.88,
+        "overall_score": 0.8445,
         "confidence_mean": 0.93
       },
       "combined_deep_intelligence": {
@@ -773,15 +897,15 @@
           "fact_verification": {
             "verified_claims": [],
             "unverified_claims": [],
-            "fact_check_confidence": 0.7
+            "fact_check_confidence": 0.5
           },
           "bias_detection": {
             "bias_indicators": [],
-            "bias_detection_score": 0.3
+            "bias_detection_score": 0.5
           },
           "credibility_assessment": {
             "credibility_factors": [],
-            "credibility_score": 0.7
+            "credibility_score": 0.5
           },
           "impact_analysis": {
             "impact_areas": [],
@@ -793,165 +917,41 @@
             "enhancement_suggestions": []
           }
         },
-        "score": 0.5,
-        "confidence": 0.5,
-        "recommendation": "CONDITIONAL",
+        "score": 0.82,
+        "confidence": 0.9,
+        "recommendation": "ACCEPT",
         "agents_count": 1,
-        "consensus_timestamp": "2026-12-26T03:58:06.668511+00:00"
+        "consensus_timestamp": "2026-12-26T12:17:39.295260+00:00"
       },
       "final_consensus": {
         "algorithm": "weighted_combination",
-        "weighted_score": 0.5,
-        "combined_confidence": 0.5,
+        "weighted_score": 0.692,
+        "combined_confidence": 0.74,
         "decision": "ACCEPT",
         "weights": {
           "initial_consensus": 0.4,
           "deep_intelligence": 0.6
         },
-        "timestamp": "2026-12-26T03:58:06.668513+00:00"
+        "timestamp": "2026-12-26T12:17:39.295262+00:00"
       },
       "article_type": "article"
     },
     {
-      "article_id": "f85219a7be18861a2fbbd89c5abb3738",
-      "title": "AI can predict your risk of death from just one photo of your face",
-      "source": "sciencedaily_robotics",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261217201312.htm",
-      "published_date": "2026-12-19T14:42:02+00:00",
-      "category": "Open Source",
-      "description": "A single facial photograph may contain hidden clues that allow artificial intelligence to predict a patient’s risk of death more accurately than conventional emergency department assessments. The breakthrough could help doctors identify dangerously ill patients who might otherwise go unnoticed while opening new possibilities for studying biological aging.",
-      "author": "",
-      "content": "A single facial photograph may contain hidden clues that allow artificial intelligence to predict a patient’s risk of death more accurately than conventional emergency department assessments. The breakthrough could help doctors identify dangerously ill patients who might otherwise go unnoticed while opening new possibilities for studying biological aging.",
-      "consensus_multi_dimensional_score": {
-        "relevance_score": 0.88,
-        "quality_score": 0.82,
-        "novelty_score": 0.78,
-        "impact_score": 0.85,
-        "overall_score": 0.834,
-        "confidence_mean": 0.86
-      },
-      "combined_deep_intelligence": {
-        "analysis": {
-          "fact_verification": {
-            "verified_claims": [],
-            "unverified_claims": [],
-            "fact_check_confidence": 0.7
-          },
-          "bias_detection": {
-            "bias_indicators": [],
-            "bias_detection_score": 0.3
-          },
-          "credibility_assessment": {
-            "credibility_factors": [],
-            "credibility_score": 0.7
-          },
-          "impact_analysis": {
-            "impact_areas": [],
-            "impact_potential": 0.5
-          },
-          "synthesis": {
-            "key_insights": [],
-            "risk_factors": [],
-            "enhancement_suggestions": []
-          }
-        },
-        "score": 0.5,
-        "confidence": 0.5,
-        "recommendation": "CONDITIONAL",
-        "agents_count": 1,
-        "consensus_timestamp": "2026-12-26T03:58:06.678905+00:00"
-      },
-      "final_consensus": {
-        "algorithm": "weighted_combination",
-        "weighted_score": 0.5,
-        "combined_confidence": 0.5,
-        "decision": "ACCEPT",
-        "weights": {
-          "initial_consensus": 0.4,
-          "deep_intelligence": 0.6
-        },
-        "timestamp": "2026-12-26T03:58:06.678908+00:00"
-      },
-      "article_type": "article"
-    },
-    {
-      "article_id": "34101a8a4fdf5ec518b5d2875bac0200",
-      "title": "Introducing EFAv5: Nearly a decade of engineering on AWS Nitro",
-      "source": "aws_ml_blog",
-      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
-      "published_date": "2026-12-21T19:01:49+00:00",
-      "category": "Industry",
-      "description": "EFAv5 is the fifth generation of the AWS Elastic Fabric Adapter, built on the AWS Nitro System and available on Amazon EC2 P7n UltraServers along with Trn3SR, Trn4, and C9gn instances. It delivers up to a 10x message rate improvement, 4x more throughput, and a step change in latency over EFAv4. We look back at the principles that got us here.",
-      "author": "Brian Barrett",
-      "content": "EFAv5 is the fifth generation of the AWS Elastic Fabric Adapter, built on the AWS Nitro System and available on Amazon EC2 P7n UltraServers along with Trn3SR, Trn4, and C9gn instances. It delivers up to a 10x message rate improvement, 4x more throughput, and a step change in latency over EFAv4. We look back at the principles that got us here.",
-      "consensus_multi_dimensional_score": {
-        "relevance_score": 0.88,
-        "quality_score": 0.83,
-        "novelty_score": 0.7,
-        "impact_score": 0.9,
-        "overall_score": 0.8265000000000001,
-        "confidence_mean": 0.86
-      },
-      "combined_deep_intelligence": {
-        "analysis": {
-          "fact_verification": {
-            "verified_claims": [],
-            "unverified_claims": [],
-            "fact_check_confidence": 0.7
-          },
-          "bias_detection": {
-            "bias_indicators": [],
-            "bias_detection_score": 0.3
-          },
-          "credibility_assessment": {
-            "credibility_factors": [],
-            "credibility_score": 0.7
-          },
-          "impact_analysis": {
-            "impact_areas": [],
-            "impact_potential": 0.5
-          },
-          "synthesis": {
-            "key_insights": [],
-            "risk_factors": [],
-            "enhancement_suggestions": []
-          }
-        },
-        "score": 0.5,
-        "confidence": 0.5,
-        "recommendation": "CONDITIONAL",
-        "agents_count": 1,
-        "consensus_timestamp": "2026-12-26T03:58:06.667732+00:00"
-      },
-      "final_consensus": {
-        "algorithm": "weighted_combination",
-        "weighted_score": 0.5,
-        "combined_confidence": 0.5,
-        "decision": "ACCEPT",
-        "weights": {
-          "initial_consensus": 0.4,
-          "deep_intelligence": 0.6
-        },
-        "timestamp": "2026-12-26T03:58:06.667734+00:00"
-      },
-      "article_type": "article"
-    },
-    {
-      "article_id": "0cd5deaa31b2827b3da9c28e6ab3fb37",
-      "title": "Abandonment of safe medical advice by large language models under patient resistance",
+      "article_id": "f46f0ac2f3d8688e991012711ed36c3a",
+      "title": "Remote entanglement of solid-state spin qubits integrated in broadband waveguides",
       "source": "science_ai",
-      "url": "https://www.science.org/doi/abs/10.1126/science.ael6556?af=R",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aej9605?af=R",
       "published_date": "2026-12-24T07:00:05+00:00",
       "category": "Research",
-      "description": "Science, Volume 394, Issue 6831, Page 1461-1466, December 2026.",
-      "author": "Aakash Reddy, Taeil Matthew Kim, Liam G. McCoy, Ashwin Ramaswamy, Xucheng Wang, Brian Eiss, Anita Ganti, Nonyerem Acholonu-Fomin, Alexander Fortenko, Sowmya Sanapala, Sung Eun Kim, Shruti Gupta, Girish Nadkarni, Nigam H. Shah, Eric Topol, Luyang Luo, Pranav Rajpurkar",
-      "content": "Science, Volume 394, Issue 6831, Page 1461-1466, December 2026.",
+      "description": "Science, Volume 394, Issue 6831, Page 1480-1484, December 2026.",
+      "author": "Christopher Waas, Timo Dolné, Hans K. C. Beukers, Alexander M. Stramma, Nina Codreanu, Noé Mathieu, Ronald Hanson",
+      "content": "Science, Volume 394, Issue 6831, Page 1480-1484, December 2026.",
       "consensus_multi_dimensional_score": {
-        "relevance_score": 0.84,
-        "quality_score": 0.88,
-        "novelty_score": 0.81,
-        "impact_score": 0.85,
-        "overall_score": 0.8445,
+        "relevance_score": 0.73,
+        "quality_score": 0.77,
+        "novelty_score": 0.71,
+        "impact_score": 0.75,
+        "overall_score": 0.739,
         "confidence_mean": 0.9
       },
       "combined_deep_intelligence": {
@@ -983,7 +983,7 @@
         "confidence": 0.5,
         "recommendation": "CONDITIONAL",
         "agents_count": 1,
-        "consensus_timestamp": "2026-12-26T03:58:06.681783+00:00"
+        "consensus_timestamp": "2026-12-26T12:17:39.304608+00:00"
       },
       "final_consensus": {
         "algorithm": "weighted_combination",
@@ -994,28 +994,28 @@
           "initial_consensus": 0.4,
           "deep_intelligence": 0.6
         },
-        "timestamp": "2026-12-26T03:58:06.681785+00:00"
+        "timestamp": "2026-12-26T12:17:39.304609+00:00"
       },
       "research_quality_score": 0.8,
       "article_type": "research"
     },
     {
-      "article_id": "5e5653b73e0cf4abeaae3d908cebb04e",
-      "title": "PeerEval: An Open Toolkit and Leaderboard for Ranking LLMs by Peer Review",
-      "source": "arxiv",
-      "url": "https://arxiv.org/abs/2612.39779",
-      "published_date": "2026-12-25T05:00:00+00:00",
+      "article_id": "0cd5deaa31b2827b3da9c28e6ab3fb37",
+      "title": "Abandonment of safe medical advice by large language models under patient resistance",
+      "source": "science_ai",
+      "url": "https://www.science.org/doi/abs/10.1126/science.ael6556?af=R",
+      "published_date": "2026-12-24T07:00:05+00:00",
       "category": "Research",
-      "description": "arXiv:2612.39779v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly evaluated by other LLMs, but a single judge brings its own preferences into the ranking, including a strong preference for its own answers. We present PeerEval, an open toolkit and public leaderboard that ranks LLMs by peer review: every model answers the same questions, every model judges anonymous pairs of answers in both display orders, and the verdicts are aggregated with PRD Peer Rank, which...",
-      "author": "Liqiang Jing, Xinya Du",
-      "content": "arXiv:2612.39779v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly evaluated by other LLMs, but a single judge brings its own preferences into the ranking, including a strong preference for its own answers. We present PeerEval, an open toolkit and public leaderboard that ranks LLMs by peer review: every model answers the same questions, every model judges anonymous pairs of answers in both display orders, and the verdicts are aggregated with PRD Peer Rank, which...",
+      "description": "Science, Volume 394, Issue 6831, Page 1461-1466, December 2026.",
+      "author": "Aakash Reddy, Taeil Matthew Kim, Liam G. McCoy, Ashwin Ramaswamy, Xucheng Wang, Brian Eiss, Anita Ganti, Nonyerem Acholonu-Fomin, Alexander Fortenko, Sowmya Sanapala, Sung Eun Kim, Shruti Gupta, Girish Nadkarni, Nigam H. Shah, Eric Topol, Luyang Luo, Pranav Rajpurkar",
+      "content": "Science, Volume 394, Issue 6831, Page 1461-1466, December 2026.",
       "consensus_multi_dimensional_score": {
-        "relevance_score": 0.91,
-        "quality_score": 0.84,
-        "novelty_score": 0.78,
-        "impact_score": 0.82,
-        "overall_score": 0.842,
-        "confidence_mean": 0.87
+        "relevance_score": 0.78,
+        "quality_score": 0.7,
+        "novelty_score": 0.65,
+        "impact_score": 0.8,
+        "overall_score": 0.7315,
+        "confidence_mean": 0.88
       },
       "combined_deep_intelligence": {
         "analysis": {
@@ -1046,7 +1046,7 @@
         "confidence": 0.5,
         "recommendation": "CONDITIONAL",
         "agents_count": 1,
-        "consensus_timestamp": "2026-12-26T03:58:06.679697+00:00"
+        "consensus_timestamp": "2026-12-26T12:17:39.304640+00:00"
       },
       "final_consensus": {
         "algorithm": "weighted_combination",
@@ -1057,133 +1057,7 @@
           "initial_consensus": 0.4,
           "deep_intelligence": 0.6
         },
-        "timestamp": "2026-12-26T03:58:06.679699+00:00"
-      },
-      "research_quality_score": 0.8,
-      "article_type": "research"
-    },
-    {
-      "article_id": "c2330af3a05630dc3601f54085bce48e",
-      "title": "HandyMem: A Live Conversational Memory System for Edge Devices",
-      "source": "arxiv",
-      "url": "https://arxiv.org/abs/2612.39825",
-      "published_date": "2026-12-25T05:00:00+00:00",
-      "category": "Research",
-      "description": "arXiv:2612.39825v1 Announce Type: new Abstract: AI assistants on phones should keep their memory of past conversations on the device, for privacy and offline use. Most memory systems write that memory with a language model as the conversation unfolds, and on a phone that writer shares one chip and one battery with the model that answers. We present HandyMem, an on-device memory with no LLM calls on its write path: it stores raw turns, resolves relative dates with rules, reranks retrieved turns...",
-      "author": "Jiayi Chen, Guiling Wang",
-      "content": "arXiv:2612.39825v1 Announce Type: new Abstract: AI assistants on phones should keep their memory of past conversations on the device, for privacy and offline use. Most memory systems write that memory with a language model as the conversation unfolds, and on a phone that writer shares one chip and one battery with the model that answers. We present HandyMem, an on-device memory with no LLM calls on its write path: it stores raw turns, resolves relative dates with rules, reranks retrieved turns...",
-      "consensus_multi_dimensional_score": {
-        "relevance_score": 0.83,
-        "quality_score": 0.79,
-        "novelty_score": 0.71,
-        "impact_score": 0.77,
-        "overall_score": 0.778,
-        "confidence_mean": 0.82
-      },
-      "combined_deep_intelligence": {
-        "analysis": {
-          "fact_verification": {
-            "verified_claims": [],
-            "unverified_claims": [],
-            "fact_check_confidence": 0.7
-          },
-          "bias_detection": {
-            "bias_indicators": [],
-            "bias_detection_score": 0.3
-          },
-          "credibility_assessment": {
-            "credibility_factors": [],
-            "credibility_score": 0.7
-          },
-          "impact_analysis": {
-            "impact_areas": [],
-            "impact_potential": 0.5
-          },
-          "synthesis": {
-            "key_insights": [],
-            "risk_factors": [],
-            "enhancement_suggestions": []
-          }
-        },
-        "score": 0.5,
-        "confidence": 0.5,
-        "recommendation": "CONDITIONAL",
-        "agents_count": 1,
-        "consensus_timestamp": "2026-12-26T03:58:06.680009+00:00"
-      },
-      "final_consensus": {
-        "algorithm": "weighted_combination",
-        "weighted_score": 0.5,
-        "combined_confidence": 0.5,
-        "decision": "ACCEPT",
-        "weights": {
-          "initial_consensus": 0.4,
-          "deep_intelligence": 0.6
-        },
-        "timestamp": "2026-12-26T03:58:06.680012+00:00"
-      },
-      "research_quality_score": 0.8,
-      "article_type": "research"
-    },
-    {
-      "article_id": "a2dfd0d8faa0445644618054091fd12f",
-      "title": "DynaPreserve: Temporally Aligned Dynamic Preservation for Text-Guided Multi-Human Motion Editing",
-      "source": "arxiv",
-      "url": "https://arxiv.org/abs/2612.39810",
-      "published_date": "2026-12-25T05:00:00+00:00",
-      "category": "Research",
-      "description": "arXiv:2612.39810v1 Announce Type: new Abstract: Text-guided multi-human motion editing must follow language instructions while preserving source content unrelated to the requested change. This is challenging because preservation varies across time, body parts, and interacting participants, while source and edited motions may be temporally misaligned. We introduce DynaPreserve, a DTW-guided framework that represents preservation as a continuous unit-level plan specifying what to preserve, how...",
-      "author": "Yebin Yang, Di Wen, Ruiping Liu, Yufan Chen, Junwei Zheng, Chengzhi Wu, Weitong Kong, Wenhao Guo, Kailun Yang, Yuxia Wang, Danda Pani Paudel, Luc Van Gool, Kunyu Peng",
-      "content": "arXiv:2612.39810v1 Announce Type: new Abstract: Text-guided multi-human motion editing must follow language instructions while preserving source content unrelated to the requested change. This is challenging because preservation varies across time, body parts, and interacting participants, while source and edited motions may be temporally misaligned. We introduce DynaPreserve, a DTW-guided framework that represents preservation as a continuous unit-level plan specifying what to preserve, how...",
-      "consensus_multi_dimensional_score": {
-        "relevance_score": 0.82,
-        "quality_score": 0.78,
-        "novelty_score": 0.72,
-        "impact_score": 0.76,
-        "overall_score": 0.773,
-        "confidence_mean": 0.84
-      },
-      "combined_deep_intelligence": {
-        "analysis": {
-          "fact_verification": {
-            "verified_claims": [],
-            "unverified_claims": [],
-            "fact_check_confidence": 0.7
-          },
-          "bias_detection": {
-            "bias_indicators": [],
-            "bias_detection_score": 0.3
-          },
-          "credibility_assessment": {
-            "credibility_factors": [],
-            "credibility_score": 0.7
-          },
-          "impact_analysis": {
-            "impact_areas": [],
-            "impact_potential": 0.5
-          },
-          "synthesis": {
-            "key_insights": [],
-            "risk_factors": [],
-            "enhancement_suggestions": []
-          }
-        },
-        "score": 0.5,
-        "confidence": 0.5,
-        "recommendation": "CONDITIONAL",
-        "agents_count": 1,
-        "consensus_timestamp": "2026-12-26T03:58:06.679824+00:00"
-      },
-      "final_consensus": {
-        "algorithm": "weighted_combination",
-        "weighted_score": 0.5,
-        "combined_confidence": 0.5,
-        "decision": "ACCEPT",
-        "weights": {
-          "initial_consensus": 0.4,
-          "deep_intelligence": 0.6
-        },
-        "timestamp": "2026-12-26T03:58:06.679827+00:00"
+        "timestamp": "2026-12-26T12:17:39.304642+00:00"
       },
       "research_quality_score": 0.8,
       "article_type": "research"
@@ -1199,11 +1073,74 @@
       "author": "Gina El Nesr, Simon L. Dürr, Irimpan I. Mathews, Qi Wen, Kewei Zhao, Ritimukta Sarangi, Ursula Rothlisberger, Fanny Sunden, Po-Ssu Huang",
       "content": "Science, Volume 394, Issue 6831, December 2026.",
       "consensus_multi_dimensional_score": {
-        "relevance_score": 0.73,
-        "quality_score": 0.81,
-        "novelty_score": 0.79,
-        "impact_score": 0.76,
-        "overall_score": 0.771,
+        "relevance_score": 0.7,
+        "quality_score": 0.74,
+        "novelty_score": 0.68,
+        "impact_score": 0.71,
+        "overall_score": 0.7070000000000001,
+        "confidence_mean": 0.89
+      },
+      "combined_deep_intelligence": {
+        "analysis": {
+          "fact_verification": {
+            "verified_claims": [],
+            "unverified_claims": [],
+            "fact_check_confidence": 0.7
+          },
+          "bias_detection": {
+            "bias_indicators": [],
+            "bias_detection_score": 0.3
+          },
+          "credibility_assessment": {
+            "credibility_factors": [],
+            "credibility_score": 0.7
+          },
+          "impact_analysis": {
+            "impact_areas": [],
+            "impact_potential": 0.5
+          },
+          "synthesis": {
+            "key_insights": [],
+            "risk_factors": [],
+            "enhancement_suggestions": []
+          }
+        },
+        "score": 0.5,
+        "confidence": 0.5,
+        "recommendation": "CONDITIONAL",
+        "agents_count": 1,
+        "consensus_timestamp": "2026-12-26T12:17:39.304573+00:00"
+      },
+      "final_consensus": {
+        "algorithm": "weighted_combination",
+        "weighted_score": 0.5,
+        "combined_confidence": 0.5,
+        "decision": "ACCEPT",
+        "weights": {
+          "initial_consensus": 0.4,
+          "deep_intelligence": 0.6
+        },
+        "timestamp": "2026-12-26T12:17:39.304575+00:00"
+      },
+      "research_quality_score": 0.8,
+      "article_type": "research"
+    },
+    {
+      "article_id": "dcdb138b26930ddbadf34dae2b07b17c",
+      "title": "Programmed mineralization of metal oxides by de novo–designed protein templates",
+      "source": "science_ai",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aef4193?af=R",
+      "published_date": "2026-12-24T08:00:00+00:00",
+      "category": "Research",
+      "description": "Science, Volume 394, Issue 6831, December 2026.",
+      "author": "Amijai Saragovi, Harley Pyles, Evelyn B. Huddy, Andrew J. Borst, Nikita Hanikel, Paul S. Kwon, Fátima A. Dávila-Hernández, Xinqi Li, Alexis Courbet, Ryan D. Kibler, Wenzhao Dai, Lukasz Goldschmidt, Dionne K. Vafeados, Aza Allen, Kenneth D. Carr, Asim K. Bera, Alex Kang, Evans Brackenbrough, Sakshi Yadav Schmid, Yuna Bae, Lance Stewart, Shuai Zhang, James J. De Yoreo, David Baker",
+      "content": "Science, Volume 394, Issue 6831, December 2026.",
+      "consensus_multi_dimensional_score": {
+        "relevance_score": 0.61,
+        "quality_score": 0.66,
+        "novelty_score": 0.62,
+        "impact_score": 0.65,
+        "overall_score": 0.633,
         "confidence_mean": 0.85
       },
       "combined_deep_intelligence": {
@@ -1235,7 +1172,7 @@
         "confidence": 0.5,
         "recommendation": "CONDITIONAL",
         "agents_count": 1,
-        "consensus_timestamp": "2026-12-26T03:58:06.681698+00:00"
+        "consensus_timestamp": "2026-12-26T12:17:39.304541+00:00"
       },
       "final_consensus": {
         "algorithm": "weighted_combination",
@@ -1246,28 +1183,28 @@
           "initial_consensus": 0.4,
           "deep_intelligence": 0.6
         },
-        "timestamp": "2026-12-26T03:58:06.681700+00:00"
+        "timestamp": "2026-12-26T12:17:39.304543+00:00"
       },
       "research_quality_score": 0.8,
       "article_type": "research"
     },
     {
-      "article_id": "975c3005de34e474e67d2d7ea07be02e",
-      "title": "Code Migration Benchmark: Evaluating AI Models' Autonomous Code Migration Performance",
-      "source": "arxiv_cs_lg",
-      "url": "https://arxiv.org/abs/2612.40054",
-      "published_date": "2026-12-25T05:00:00+00:00",
+      "article_id": "9adebfbf805c6c649b1740e69399dc8c",
+      "title": "Templating and confining calcium phosphate mineralization within designed protein assemblies",
+      "source": "science_ai",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aef2946?af=R",
+      "published_date": "2026-12-24T08:00:00+00:00",
       "category": "Research",
-      "description": "arXiv:2612.40054v1 Announce Type: new Abstract: Code migration, porting a working program from one language to another, is a high-value but slow and risky engineering task, spanning the modernization of legacy COBOL systems and translation between modern languages. We introduce Code Migration, a benchmark that evaluates whether AI models can autonomously reproduce an existing program's behavior in a new language. It comprises two splits: a modern-to-modern CLI split of 30 open-source...",
-      "author": "Dilhan Salgado, Hung Tran, Langston Nashold, Rayan Krishnan",
-      "content": "arXiv:2612.40054v1 Announce Type: new Abstract: Code migration, porting a working program from one language to another, is a high-value but slow and risky engineering task, spanning the modernization of legacy COBOL systems and translation between modern languages. We introduce Code Migration, a benchmark that evaluates whether AI models can autonomously reproduce an existing program's behavior in a new language. It comprises two splits: a modern-to-modern CLI split of 30 open-source...",
+      "description": "Science, Volume 394, Issue 6831, December 2026.",
+      "author": "Le Tracy Yu, Xinqi Li, Harley Pyles, Anjali P. Patni, Andrew J. Borst, Neville P. Bethel, Paul S. Kwon, Connor Weidle, Ryan D. Kibler, Kenneth D. Carr, Yulai Liu, Dongsheng Li, Stanislav Moroz, Hannele Ruohola-Baker, Shuai Zhang, James De Yoreo, David Baker",
+      "content": "Science, Volume 394, Issue 6831, December 2026.",
       "consensus_multi_dimensional_score": {
-        "relevance_score": 0.8,
-        "quality_score": 0.76,
-        "novelty_score": 0.7,
-        "impact_score": 0.78,
-        "overall_score": 0.761,
-        "confidence_mean": 0.86
+        "relevance_score": 0.58,
+        "quality_score": 0.63,
+        "novelty_score": 0.6,
+        "impact_score": 0.62,
+        "overall_score": 0.6055,
+        "confidence_mean": 0.83
       },
       "combined_deep_intelligence": {
         "analysis": {
@@ -1298,7 +1235,7 @@
         "confidence": 0.5,
         "recommendation": "CONDITIONAL",
         "agents_count": 1,
-        "consensus_timestamp": "2026-12-26T03:58:06.682348+00:00"
+        "consensus_timestamp": "2026-12-26T12:17:39.304508+00:00"
       },
       "final_consensus": {
         "algorithm": "weighted_combination",
@@ -1309,28 +1246,28 @@
           "initial_consensus": 0.4,
           "deep_intelligence": 0.6
         },
-        "timestamp": "2026-12-26T03:58:06.682350+00:00"
+        "timestamp": "2026-12-26T12:17:39.304510+00:00"
       },
       "research_quality_score": 0.8,
       "article_type": "research"
     },
     {
-      "article_id": "db371efea943eb98a9d00e836b4a6e88",
-      "title": "Is Multimodal Robustness Really Multimodal? Auditing and Matching Modality Utility under Text Degradation",
-      "source": "arxiv",
-      "url": "https://arxiv.org/abs/2612.39838",
-      "published_date": "2026-12-25T05:00:00+00:00",
+      "article_id": "d79746ab64448e3d07f2a88e090ae184",
+      "title": "High-resolution nerve bioelectronics for monitoring and control of pelvic organ function",
+      "source": "science_ai",
+      "url": "https://www.science.org/doi/abs/10.1126/science.aee0655?af=R",
+      "published_date": "2026-12-24T08:00:00+00:00",
       "category": "Research",
-      "description": "arXiv:2612.39838v1 Announce Type: new Abstract: Robust multimodal learning is commonly assessed by task performance under input degradation, yet similar errors can conceal different modality-use patterns. We identify this robustness-utility mismatch in multimodal sentiment analysis and introduce Robustness-Utility Matching via Interventions (RUMI). RUMI derives sample-wise supervision from the error differences between full, no-vision, and no-audio predictions of a fixed reference on the same...",
-      "author": "Tianqi Xia, Luyan Zhang",
-      "content": "arXiv:2612.39838v1 Announce Type: new Abstract: Robust multimodal learning is commonly assessed by task performance under input degradation, yet similar errors can conceal different modality-use patterns. We identify this robustness-utility mismatch in multimodal sentiment analysis and introduce Robustness-Utility Matching via Interventions (RUMI). RUMI derives sample-wise supervision from the error differences between full, no-vision, and no-audio predictions of a fixed reference on the same...",
+      "description": "Science, Volume 394, Issue 6831, December 2026.",
+      "author": "Alejandro Carnicer-Lombarte, Salim El Hadwe, Alexander J. Boys, Amparo Güemes, Anton Banta, Alice Giannotti, Tobias E. Naegele, Jiyoon Kim, Kesi Liang, Matthew K. Hogan, Jay Lesny Drake, Zixuan Lu, Philip J. Horner, Silvestro Micera, Damiano G. Barone, George G. Malliaras",
+      "content": "Science, Volume 394, Issue 6831, December 2026.",
       "consensus_multi_dimensional_score": {
-        "relevance_score": 0.81,
-        "quality_score": 0.74,
-        "novelty_score": 0.68,
-        "impact_score": 0.77,
-        "overall_score": 0.752,
-        "confidence_mean": 0.86
+        "relevance_score": 0.55,
+        "quality_score": 0.6,
+        "novelty_score": 0.57,
+        "impact_score": 0.59,
+        "overall_score": 0.5755,
+        "confidence_mean": 0.82
       },
       "combined_deep_intelligence": {
         "analysis": {
@@ -1361,7 +1298,7 @@
         "confidence": 0.5,
         "recommendation": "CONDITIONAL",
         "agents_count": 1,
-        "consensus_timestamp": "2026-12-26T03:58:06.680217+00:00"
+        "consensus_timestamp": "2026-12-26T12:17:39.304476+00:00"
       },
       "final_consensus": {
         "algorithm": "weighted_combination",
@@ -1372,205 +1309,16 @@
           "initial_consensus": 0.4,
           "deep_intelligence": 0.6
         },
-        "timestamp": "2026-12-26T03:58:06.680220+00:00"
-      },
-      "research_quality_score": 0.8,
-      "article_type": "research"
-    },
-    {
-      "article_id": "06ab1b66b780f5206dcb96d04c509fbf",
-      "title": "MCMC-Guided Remasking for Discrete Diffusion: Bias-Controlled Parallel Inference",
-      "source": "arxiv_cs_lg",
-      "url": "https://arxiv.org/abs/2612.39913",
-      "published_date": "2026-12-25T05:00:00+00:00",
-      "category": "Research",
-      "description": "arXiv:2612.39913v1 Announce Type: new Abstract: Masked diffusion models (MDMs) offer a promising alternative to autoregressive language models by enabling parallel token generation. Recent self-correction techniques, such as remasking, can improve generation quality, but their behavior under parallel token updates still remains poorly understood. In particular, the induced transition kernels can deviate from the desired sampling dynamics, undermining the motivation of diffusion-based...",
-      "author": "Yuchen Lou, Xiaotian Wang, Minshuo Chen, Chang-Han Rhee",
-      "content": "arXiv:2612.39913v1 Announce Type: new Abstract: Masked diffusion models (MDMs) offer a promising alternative to autoregressive language models by enabling parallel token generation. Recent self-correction techniques, such as remasking, can improve generation quality, but their behavior under parallel token updates still remains poorly understood. In particular, the induced transition kernels can deviate from the desired sampling dynamics, undermining the motivation of diffusion-based...",
-      "consensus_multi_dimensional_score": {
-        "relevance_score": 0.81,
-        "quality_score": 0.74,
-        "novelty_score": 0.68,
-        "impact_score": 0.77,
-        "overall_score": 0.752,
-        "confidence_mean": 0.84
-      },
-      "combined_deep_intelligence": {
-        "analysis": {
-          "fact_verification": {
-            "verified_claims": [],
-            "unverified_claims": [],
-            "fact_check_confidence": 0.7
-          },
-          "bias_detection": {
-            "bias_indicators": [],
-            "bias_detection_score": 0.3
-          },
-          "credibility_assessment": {
-            "credibility_factors": [],
-            "credibility_score": 0.7
-          },
-          "impact_analysis": {
-            "impact_areas": [],
-            "impact_potential": 0.5
-          },
-          "synthesis": {
-            "key_insights": [],
-            "risk_factors": [],
-            "enhancement_suggestions": []
-          }
-        },
-        "score": 0.5,
-        "confidence": 0.5,
-        "recommendation": "CONDITIONAL",
-        "agents_count": 1,
-        "consensus_timestamp": "2026-12-26T03:58:06.681973+00:00"
-      },
-      "final_consensus": {
-        "algorithm": "weighted_combination",
-        "weighted_score": 0.5,
-        "combined_confidence": 0.5,
-        "decision": "ACCEPT",
-        "weights": {
-          "initial_consensus": 0.4,
-          "deep_intelligence": 0.6
-        },
-        "timestamp": "2026-12-26T03:58:06.681975+00:00"
-      },
-      "research_quality_score": 0.8,
-      "article_type": "research"
-    },
-    {
-      "article_id": "30d9da42682fa9ea705f8a86cd2a3717",
-      "title": "From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets",
-      "source": "arxiv",
-      "url": "https://arxiv.org/abs/2612.39800",
-      "published_date": "2026-12-25T05:00:00+00:00",
-      "category": "Research",
-      "description": "arXiv:2612.39800v1 Announce Type: new Abstract: Recent advances in 3D generation have enabled high-quality object synthesis, yet most generated assets remain static, limiting their use in physical simulation and embodied learning. A simulation-ready articulated asset must specify not only its geometry and appearance, but also how its components are organized, how they move, and which physical properties govern their interactions. Existing approaches often recover articulation after geometry...",
-      "author": "Xinyu Lian, Jian Mao, Wanshui Gan, Jinghao Yan, Kaixu Chen, Manwen Liao, Weipeng Zhong, Qiao Yu, Yunsong Zhou, Jiafei Cao, Chunhua Shen, Guang Chen, Bo Dai, Zhaoyang Lyu",
-      "content": "arXiv:2612.39800v1 Announce Type: new Abstract: Recent advances in 3D generation have enabled high-quality object synthesis, yet most generated assets remain static, limiting their use in physical simulation and embodied learning. A simulation-ready articulated asset must specify not only its geometry and appearance, but also how its components are organized, how they move, and which physical properties govern their interactions. Existing approaches often recover articulation after geometry...",
-      "consensus_multi_dimensional_score": {
-        "relevance_score": 0.8,
-        "quality_score": 0.75,
-        "novelty_score": 0.68,
-        "impact_score": 0.71,
-        "overall_score": 0.7395,
-        "confidence_mean": 0.8
-      },
-      "combined_deep_intelligence": {
-        "analysis": {
-          "fact_verification": {
-            "verified_claims": [],
-            "unverified_claims": [],
-            "fact_check_confidence": 0.7
-          },
-          "bias_detection": {
-            "bias_indicators": [],
-            "bias_detection_score": 0.3
-          },
-          "credibility_assessment": {
-            "credibility_factors": [],
-            "credibility_score": 0.7
-          },
-          "impact_analysis": {
-            "impact_areas": [],
-            "impact_potential": 0.5
-          },
-          "synthesis": {
-            "key_insights": [],
-            "risk_factors": [],
-            "enhancement_suggestions": []
-          }
-        },
-        "score": 0.5,
-        "confidence": 0.5,
-        "recommendation": "CONDITIONAL",
-        "agents_count": 1,
-        "consensus_timestamp": "2026-12-26T03:58:06.679782+00:00"
-      },
-      "final_consensus": {
-        "algorithm": "weighted_combination",
-        "weighted_score": 0.5,
-        "combined_confidence": 0.5,
-        "decision": "ACCEPT",
-        "weights": {
-          "initial_consensus": 0.4,
-          "deep_intelligence": 0.6
-        },
-        "timestamp": "2026-12-26T03:58:06.679785+00:00"
-      },
-      "research_quality_score": 0.8,
-      "article_type": "research"
-    },
-    {
-      "article_id": "8a3d7b81eb72ac5db35ce6a44d3909f9",
-      "title": "A Randomized Sketching Framework for Weak-Form PDE Identification from Streaming Data",
-      "source": "arxiv",
-      "url": "https://arxiv.org/abs/2612.39832",
-      "published_date": "2026-12-25T05:00:00+00:00",
-      "category": "Research",
-      "description": "arXiv:2612.39832v1 Announce Type: new Abstract: Offline weak-form sparse identification of nonlinear dynamics (WSINDy) processes the full dataset in batch. We develop a streaming WSINDy formulation to identify partial differential equations (PDEs) from high-resolution data under memory constraints. Separable space-time test functions enable streaming assembly of the overdetermined linear system by separating spatial integration of incoming snapshots from deferred temporal integration. A...",
-      "author": "Kyuwon Lee, Alireza Doostan",
-      "content": "arXiv:2612.39832v1 Announce Type: new Abstract: Offline weak-form sparse identification of nonlinear dynamics (WSINDy) processes the full dataset in batch. We develop a streaming WSINDy formulation to identify partial differential equations (PDEs) from high-resolution data under memory constraints. Separable space-time test functions enable streaming assembly of the overdetermined linear system by separating spatial integration of incoming snapshots from deferred temporal integration. A...",
-      "consensus_multi_dimensional_score": {
-        "relevance_score": 0.79,
-        "quality_score": 0.74,
-        "novelty_score": 0.66,
-        "impact_score": 0.72,
-        "overall_score": 0.731,
-        "confidence_mean": 0.81
-      },
-      "combined_deep_intelligence": {
-        "analysis": {
-          "fact_verification": {
-            "verified_claims": [],
-            "unverified_claims": [],
-            "fact_check_confidence": 0.7
-          },
-          "bias_detection": {
-            "bias_indicators": [],
-            "bias_detection_score": 0.3
-          },
-          "credibility_assessment": {
-            "credibility_factors": [],
-            "credibility_score": 0.7
-          },
-          "impact_analysis": {
-            "impact_areas": [],
-            "impact_potential": 0.5
-          },
-          "synthesis": {
-            "key_insights": [],
-            "risk_factors": [],
-            "enhancement_suggestions": []
-          }
-        },
-        "score": 0.5,
-        "confidence": 0.5,
-        "recommendation": "CONDITIONAL",
-        "agents_count": 1,
-        "consensus_timestamp": "2026-12-26T03:58:06.680092+00:00"
-      },
-      "final_consensus": {
-        "algorithm": "weighted_combination",
-        "weighted_score": 0.5,
-        "combined_confidence": 0.5,
-        "decision": "ACCEPT",
-        "weights": {
-          "initial_consensus": 0.4,
-          "deep_intelligence": 0.6
-        },
-        "timestamp": "2026-12-26T03:58:06.680095+00:00"
+        "timestamp": "2026-12-26T12:17:39.304478+00:00"
       },
       "research_quality_score": 0.8,
       "article_type": "research"
     }
   ],
-  "count": 25,
+  "count": 21,
   "pipeline_info": {
     "version": "3.0_with_deep_intelligence",
-    "processing_time": 1378.992163181305,
+    "processing_time": 861.3458092212677,
     "components": [
       "collection",
       "bulk_scoring",
@@ -1585,19 +1333,19 @@
     "content_breakdown": {
       "headline": 1,
       "articles": 14,
-      "research_papers": 10
+      "research_papers": 6
     },
     "classification_metadata": {
-      "total_processed": 382,
+      "total_processed": 315,
       "candidates": {
-        "headlines": 8,
-        "articles": 332,
-        "research_papers": 42
+        "headlines": 9,
+        "articles": 300,
+        "research_papers": 6
       },
       "selected": {
         "headlines": 1,
         "articles": 14,
-        "research_papers": 10
+        "research_papers": 6
       }
     }
   }
